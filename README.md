@@ -21,7 +21,7 @@
 
 <h3 align="center">
   <a href="https://affordcraft.github.io/">Project Page</a> |
-  <a href="https://affordcraft.github.io/static/paper/AffordCraft.pdf">Paper</a> |
+  <a href="https://arxiv.org/abs/2610.06643">Paper</a> |
   <a href="https://affordcraft.github.io/#film">Film</a> |
   <a href="https://affordcraft.github.io/#library">Library Explorer</a>
 </h3>
@@ -37,6 +37,7 @@
 
 ## 📰 News
 
+- **2026-10-05** — The paper is on arXiv: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
 - **2026-09-29** — Released the code, the evaluation harness, the external baselines and the analysis scripts; the [project page](https://affordcraft.github.io/) is online.
 
 ## ✨ Highlights
