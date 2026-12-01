@@ -9,12 +9,12 @@ the group), E2E = total_wall_seconds, GPU minutes per pass = sum(E2E) / passes. 
 per-case file: this reproduces its 31.6 / 67.3 / 6.5 / 85.0.
 External methods: the campaign aggregator (evaluation/aggregate/aggregate_external.py) is imported and pointed at this
 run root, so stage medians, E2E (native / adapted path), peak memory and verdict precedence follow the same definitions;
-gate verdicts come from gates/<machine>/<method>/cases. Lane walls (lane.wall.json, model loading included) give the
+gate verdicts come from gates/<worker>/<method>/cases. Lane walls (lane.wall.json, model loading included) give the
 worker seconds per input of one exclusive GPU. Campaign comparison: the same 32 inputs in the campaign records.
 GPU memory and energy: 1-s nvidia-smi samples monitor/<host>_gpu.csv of the machine named in each wall record.
 Throughput for the paper: passes per worker-hour = campaign pass rate x 3600 / clean mean seconds per input.
 usage: summarize_clean_timing.py --root <run root> --campaign-per-case <exp1_per_case.jsonl>
-       --campaign-aggregate <aggregate of the external runs> [--gate-machines m1 m2 ...] [--finalization FIN.json]"""
+       --campaign-aggregate <aggregate of the external runs> [--gate-workers w1 w2 ...] [--finalization FIN.json]"""
 import argparse, json, glob, os, sys, math, statistics as st, time, csv
 from pathlib import Path
 
@@ -36,8 +36,8 @@ EXT = {
     "partcrafter-v0.1": "partcrafter",
     "trellis2-4b-v0.1": "trellis2",
 }
-# gate machine directories gates/<machine>/ in verdict precedence order (--gate-machines); default: sorted names
-GATE_MACHINES = ()
+# gate worker directories gates/<worker>/ in verdict precedence order (--gate-workers); default: sorted names
+GATE_WORKERS = ()
 
 
 def med(v):
@@ -194,9 +194,7 @@ def collect_omni72():
                 "stages": {k: float(v) for k, v in d.items() if k.endswith("_seconds") and isinstance(v, (int, float))},
             },
         )
-    gates = AX.collect_gates(
-        [f"gates/{n}/physx-omni" for n in GATE_MACHINES if (RT / f"gates/{n}/physx-omni").is_dir()]
-    )
+    gates = AX.collect_gates([f"gates/{n}/physx-omni" for n in GATE_WORKERS if (RT / f"gates/{n}/physx-omni").is_dir()])
     return rep, geo, gates
 
 
@@ -344,7 +342,7 @@ def monitor_peaks():
 
 
 def main():
-    global RT, SAMPLE, GATE_MACHINES, CAMPAIGN_PER_CASE, CAMPAIGN_AGGREGATE
+    global RT, SAMPLE, GATE_WORKERS, CAMPAIGN_PER_CASE, CAMPAIGN_AGGREGATE
     a = argparse.ArgumentParser()
     a.add_argument(
         "--root",
@@ -356,7 +354,7 @@ def main():
         "--campaign-aggregate", required=True, help="aggregate of the external runs over the registered inputs"
     )
     a.add_argument(
-        "--gate-machines", nargs="*", default=None, help="gates/<machine> directories in verdict precedence order"
+        "--gate-workers", nargs="*", default=None, help="gates/<worker> directories in verdict precedence order"
     )
     a.add_argument(
         "--finalization", default=None, help="finalization record passed to the aggregator (see evaluation/aggregate)"
@@ -366,9 +364,9 @@ def main():
     CAMPAIGN_PER_CASE = Path(args.campaign_per_case)
     CAMPAIGN_AGGREGATE = Path(args.campaign_aggregate)
     SAMPLE = [c["input_id"] for c in json.load(open(RT / "inputs/sample32.json"))["inputs"]]
-    GATE_MACHINES = (
-        tuple(args.gate_machines)
-        if args.gate_machines
+    GATE_WORKERS = (
+        tuple(args.gate_workers)
+        if args.gate_workers
         else tuple(
             sorted(
                 p.name
@@ -393,7 +391,7 @@ def main():
         AX.METHODS = {
             mid: (
                 meth,
-                [f"gates/{n}/{meth}" for n in GATE_MACHINES if (RT / f"gates/{n}/{meth}").is_dir()],
+                [f"gates/{n}/{meth}" for n in GATE_WORKERS if (RT / f"gates/{n}/{meth}").is_dir()],
                 "clean timing, exclusive RTX 5090",
             )
         }

@@ -9,8 +9,11 @@ resources, and the time-to-pass figure (the table and figure generators themselv
 |---|---|---|
 | `gate/` | the physical gate for one external output, native and adapted condition; the native-manifest contract | Table 1 (Export / Native / Adapted / Artic.), external appendix |
 | `aggregate/` | verdict aggregation per method and track, finalization rules | Table 1, resource table |
-| `timing/` | clean-GPU timing run (32-input sample, one worker per exclusive RTX 5090) and its summarizer | Table 1 per-input columns, resource table, time-to-pass figure |
+| `timing/` | clean-GPU timing runs, one worker per exclusive GPU: the 200-input timing run, the 32-input clean timing run and the memory run, with their summarizers | Table 1 time columns and the time-to-pass figure (200-input run); resource table (stage rows: 32-input run; memory rows: memory run) |
 | `api_cost/` | API cost per input at official list prices | resource table (API cost row) |
+| `gate/regate_upright.py`, `aggregate/regate_collect.py`, `aggregate/counting_rules.md` | evaluation of PAct, TRELLIS.2 and PartCrafter with their native up axis, and the counting of the re-evaluated verdicts | Table 1, appendix table `correction` |
+| `task_readiness/annotation/` | protocol and scoring of the human annotation of the 200 labeled inputs | Table 1 (Corr., Ready), appendix table `task-ready` |
+| `task_readiness/actuation/` | two-stage actuation test of every accepted asset with a movable joint (Isaac Sim 5.1) | appendix table `task-ready` (Moves, Opens, Ready), actuation results |
 
 ## Protocol
 

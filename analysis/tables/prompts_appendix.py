@@ -65,9 +65,45 @@ def prompt_expr(src, func=None):
         and len(n.targets) == 1
         and isinstance(n.targets[0], ast.Name)
         and n.targets[0].id == "prompt"
+        and not isinstance(n.value, ast.Call)  # prompt.replace(...) of the image-only selector
     ]
     assert len(hits) == 1, (func, len(hits))
     return hits[0].value
+
+
+def selection_check_sentences():
+    """the two sentences that the configuration with selection checks adds to the ranking prompt (rank(): the string
+    added when movable_parts is on), read from this repository's affordcraft/vision.py whatever --code is"""
+    src = (Path(__file__).resolve().parents[2] / "affordcraft/vision.py").read_text(encoding="utf-8")
+    rank = [n for n in ast.walk(ast.parse(src)) if isinstance(n, ast.FunctionDef) and n.name == "rank"]
+    assert len(rank) == 1
+    hits = [
+        n
+        for n in ast.walk(rank[0])
+        if isinstance(n, ast.IfExp)
+        and ast.unparse(n.test) == "movable_parts"
+        and isinstance(n.body, ast.Constant)
+        and isinstance(n.orelse, ast.Constant)
+        and n.orelse.value == ""
+    ]
+    assert len(hits) == 1, len(hits)
+    return hits[0].body.value.lstrip("\n")
+
+
+NAMES = {}  # module-level string constants a prompt expression refers to by name (the repository's detection script)
+
+
+def module_strings(src):
+    """top-level `NAME = <string constant>` assignments of a source file"""
+    return {
+        n.targets[0].id: n.value
+        for n in ast.parse(src).body
+        if isinstance(n, ast.Assign)
+        and len(n.targets) == 1
+        and isinstance(n.targets[0], ast.Name)
+        and isinstance(n.value, ast.Constant)
+        and isinstance(n.value.value, str)
+    }
 
 
 def render(node):
@@ -76,6 +112,8 @@ def render(node):
         return render(node.left) + render(node.right)
     if isinstance(node, ast.Constant) and isinstance(node.value, str):
         return [("text", node.value)]
+    if isinstance(node, ast.Name) and node.id in NAMES:
+        return render(NAMES[node.id])
     key = ast.unparse(node)
     assert key in PLACEHOLDER, key
     return [("field", PLACEHOLDER[key])]
@@ -114,6 +152,7 @@ def tex(parts):
 def main():
     vision = source("method/affordcraft/vision.py")
     detect = source("tools/detect_scene_objects.py")
+    NAMES.update(module_strings(detect))
     prompts = [
         ("Grounding (single-object inputs).", "ground", prompt_expr(vision, "ground"), "the full photograph"),
         (
@@ -137,6 +176,19 @@ def main():
         L.append(r"\begin{quote}\small\ttfamily\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000")
         L.append(tex(parts))
         L.append(r"\end{quote}")
+        if name == "rank":
+            L.append(
+                r"{\revcolor When the selector also reads movable parts (Section~\ref{sec:retrieval}), the candidate list"
+                r" gives each"
+                + "\n"
+                + r"candidate\textquoteright s movable parts whatever the instruction, and these two"
+                r" sentences follow the grounded"
+                + "\n"
+                + r"part and motion whenever the selector reads the instruction:"
+            )
+            L.append(r"\begin{quote}\small\ttfamily\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000")
+            L.append(tex([("text", selection_check_sentences())]).replace("'", r"\textquotesingle "))
+            L.append(r"\end{quote}}")
     (OUT / "sections").mkdir(parents=True, exist_ok=True)
     (OUT / "sections/appendix_prompts.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
     rec = {
@@ -145,6 +197,10 @@ def main():
             "source_member": "method/affordcraft/vision.py" if name != "detect" else "tools/detect_scene_objects.py",
         }
         for _, name, expr, _ in prompts
+    }
+    rec["rank_selection_checks"] = {
+        "parts": [("text", selection_check_sentences())],
+        "source_member": "affordcraft/vision.py (rank, movable_parts)",
     }
     (OUT / "facts").mkdir(parents=True, exist_ok=True)
     (OUT / "facts/prompts.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")

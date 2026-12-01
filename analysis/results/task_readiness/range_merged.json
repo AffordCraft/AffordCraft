@@ -1,0 +1,6184 @@
+{
+ "stage": "range",
+ "annotators": [
+  "annotator_1",
+  "annotator_3"
+ ],
+ "items": {
+  "r_028272a2d154": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:45271:7f700146",
+    "check_key": "door",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_0524553415d9": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:47926:7f700146",
+    "check_key": "drawer",
+    "legend_index": 5,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_053557e5e046": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:45636:fc10f607",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_057b9d796e3a": {
+   "key": {
+    "input_id": "openimages_1b4704f8c90a884c",
+    "render_key": "lib:103044:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_06a9e795ef21": {
+   "key": {
+    "input_id": "openimages_136486a8ec13f164",
+    "render_key": "lib:102456:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_07db2ffcc47a": {
+   "key": {
+    "input_id": "openimages_4fe2fb3816b91c44",
+    "render_key": "lib:103699:261226f9",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "unsure"
+   },
+   "status": "agree"
+  },
+  "r_07f2e957aea8": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:48721:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_0838c97cede6": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:48855:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_0a611c817b80": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:47443:5eb47c77",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "unsure"
+   },
+   "status": "adjudicated"
+  },
+  "r_0b0c93e60e15": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:47817:3cb54a49",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_0b4ba57f2fe0": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "render_key": "lib:9003:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_0f6a62bcc400": {
+   "key": {
+    "input_id": "openimages_2c79c6e855e43a45",
+    "render_key": "gen:gpt6-astra-agent:openimages_2c79c6e855e43a45",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_10d38c7c0fcf": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45963:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_127aa674ad76": {
+   "key": {
+    "input_id": "openimages_9151418a44240085",
+    "render_key": "lib:102394:f0d8fb0e",
+    "check_key": "button",
+    "legend_index": 6,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_12a2c9d81399": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:45247:3cb54a49",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_145290972020": {
+   "key": {
+    "input_id": "openimages_a10ea74b5eb3c47d",
+    "render_key": "lib:10905:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_147f00548742": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_16724179bb27": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:23372:fc10f607",
+    "check_key": "door",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_16c8005156e1": {
+   "key": {
+    "input_id": "openimages_032779c7949fd4ab",
+    "render_key": "gen:articulate-anything:openimages_032779c7949fd4ab",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_1799fe29a443": {
+   "key": {
+    "input_id": "openimages_293d859331b7f36d",
+    "render_key": "lib:103684:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_18972373623e": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "gen:gpt6-astra-agent:openimages_0cc863049519f490",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_19abc602713a": {
+   "key": {
+    "input_id": "openimages_74142e7a66727260",
+    "render_key": "gen:articulate-anything:openimages_74142e7a66727260",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_19e284b49d17": {
+   "key": {
+    "input_id": "openimages_2c79c6e855e43a45",
+    "render_key": "lib:103916:fc10f607",
+    "check_key": "lid",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1a2c43a120e4": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "gen:articulate-anything:openimages_001bdfc9d80eead2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1a6fbdc8b6ae": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "lib:7366:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1b02cae141b2": {
+   "key": {
+    "input_id": "openimages_dbcf1866b9c54b9c",
+    "render_key": "lib:11691:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1b1f76a627f9": {
+   "key": {
+    "input_id": "openimages_23a4a86fcab629c5",
+    "render_key": "lib:11229:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_1b518bfcdde0": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "gen:gpt6-astra-agent:openimages_1c9ce9cbca587916",
+    "check_key": "door",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1ba3a104c647": {
+   "key": {
+    "input_id": "openimages_23a4a86fcab629c5",
+    "render_key": "lib:100189:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1bd68eb48236": {
+   "key": {
+    "input_id": "openimages_4b00a3af27c5b2c6",
+    "render_key": "lib:103572:d5e77f61",
+    "check_key": "blade",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1c214ffccc5a": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "gen:gpt6-astra-agent:openimages_58b5c1b5a4add461",
+    "check_key": "door",
+    "legend_index": 8,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1c6a2ef03676": {
+   "key": {
+    "input_id": "openimages_12d448f904b53f32",
+    "render_key": "lib:102645:c5d4360d",
+    "check_key": "lid",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_1dffb619e01e": {
+   "key": {
+    "input_id": "openimages_c6d29ba9e0714789",
+    "render_key": "gen:gpt6-astra-agent:openimages_c6d29ba9e0714789",
+    "check_key": "lid",
+    "legend_index": 5,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_202195274496": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "render_key": "lib:11156:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_209f4387a5e9": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "render_key": "lib:103070:c5d4360d",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_210d977a870c": {
+   "key": {
+    "input_id": "openimages_f0066ab0c5db60cc",
+    "render_key": "lib:101060:d0639252",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_21b987623a91": {
+   "key": {
+    "input_id": "openimages_bfc02e93790bddb8",
+    "render_key": "lib:102539:ba2b5277",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_223983a243ca": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:47088:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_232736cdf94d": {
+   "key": {
+    "input_id": "openimages_06e90333a82a8361",
+    "render_key": "lib:101051:4331d776",
+    "check_key": "handle",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_262a08ac6935": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "render_key": "gen:gpt6-astra-agent:openimages_a7e5d2727af4299d",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_265a7af49405": {
+   "key": {
+    "input_id": "openimages_9179c65d79619957",
+    "render_key": "gen:articulate-anything:openimages_9179c65d79619957",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_266f546a95df": {
+   "key": {
+    "input_id": "openimages_bfc02e93790bddb8",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_287fbd7ae4a1": {
+   "key": {
+    "input_id": "openimages_00bf3b7340ae0a9f",
+    "render_key": "gen:gpt6-astra-agent:openimages_00bf3b7340ae0a9f",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2919d38db0a9": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "gen:physx-omni:openimages_71037fe3d8da73aa",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_2938c9b14fa8": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "lib:11395:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2af553cf50d0": {
+   "key": {
+    "input_id": "openimages_9179c65d79619957",
+    "render_key": "lib:11876:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2b049549ea7f": {
+   "key": {
+    "input_id": "openimages_87fc9b26afb5b4f2",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2b841d952477": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:23372:fc10f607",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2c8e72d63771": {
+   "key": {
+    "input_id": "openimages_9179c65d79619957",
+    "render_key": "lib:11395:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_2e514ca1e8fc": {
+   "key": {
+    "input_id": "openimages_416573cfa754789f",
+    "render_key": "gen:articulate-anything:openimages_416573cfa754789f",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_2fd422125f24": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:45689:d0639252",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_30e917024f85": {
+   "key": {
+    "input_id": "openimages_0b06b1b0df30c863",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_30f7ae61eee0": {
+   "key": {
+    "input_id": "openimages_bfc02e93790bddb8",
+    "render_key": "gen:gpt6-astra-agent:openimages_bfc02e93790bddb8",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_31842f8941c9": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "gen:articulate-anything:openimages_05042cfa44abe4f6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_323f3e5a1171": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:47235:7f700146",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_32880ac2cd00": {
+   "key": {
+    "input_id": "openimages_b91dfaaa4182d2a4",
+    "render_key": "lib:102985:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_332d8c0e4d49": {
+   "key": {
+    "input_id": "openimages_3243876480654953",
+    "render_key": "lib:103490:4331d776",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_3447711cd1fa": {
+   "key": {
+    "input_id": "openimages_3d203d69d6211265",
+    "render_key": "lib:100426:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_34ae8376231c": {
+   "key": {
+    "input_id": "openimages_3d203d69d6211265",
+    "render_key": "gen:gpt6-astra-agent:openimages_3d203d69d6211265",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_35818e3b7096": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "gen:pact:openimages_aea23ba36c9007e2:up-90d7f91d",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_35d9c7e77f60": {
+   "key": {
+    "input_id": "openimages_bef1d1b7146ead5d",
+    "render_key": "lib:101943:f0d8fb0e",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_363e1ac2d450": {
+   "key": {
+    "input_id": "openimages_4aeacd5097937b8a",
+    "render_key": "gen:articulate-anything:openimages_4aeacd5097937b8a",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_367ffd7282d4": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "lib:9386:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_369439ea4af3": {
+   "key": {
+    "input_id": "openimages_739f06c22d1f1edb",
+    "render_key": "gen:physx-omni:openimages_739f06c22d1f1edb",
+    "check_key": "handle",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_36e447f6cdd2": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "render_key": "lib:9107:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_377307490a8e": {
+   "key": {
+    "input_id": "openimages_fa4d75b0728a87cc",
+    "render_key": "lib:100664:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_37e6d9282666": {
+   "key": {
+    "input_id": "openimages_7ed083073a0ed613",
+    "render_key": "lib:12592:3cb54a49",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_3b1a17c80f21": {
+   "key": {
+    "input_id": "openimages_db2aeba7cb3c8eea",
+    "render_key": "lib:103253:f7748427",
+    "check_key": "sash",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_3fae9e6ab6eb": {
+   "key": {
+    "input_id": "openimages_90cc837d2f74f851",
+    "render_key": "gen:gpt6-astra-agent:openimages_90cc837d2f74f851",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_40c987548c73": {
+   "key": {
+    "input_id": "openimages_32ec4cc7b95ce746",
+    "render_key": "lib:103332:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_417854d8989c": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:47315:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_42d3bb081cc3": {
+   "key": {
+    "input_id": "openimages_292c1ae06208c267",
+    "render_key": "gen:articulate-anything:openimages_292c1ae06208c267",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_42f5bf47d596": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "render_key": "lib:103052:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_43796e31b4b5": {
+   "key": {
+    "input_id": "openimages_74142e7a66727260",
+    "render_key": "lib:9386:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_43961d7e46a1": {
+   "key": {
+    "input_id": "openimages_7ed083073a0ed613",
+    "render_key": "lib:12583:3cb54a49",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_44747c5290a7": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:47252:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_44bf721380cb": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "lib:101378:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4647b2d679db": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "lib:100129:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4868677c85db": {
+   "key": {
+    "input_id": "openimages_b79ee19cc605140a",
+    "render_key": "gen:gpt6-astra-agent:openimages_b79ee19cc605140a",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4ac310529f54": {
+   "key": {
+    "input_id": "openimages_136486a8ec13f164",
+    "render_key": "gen:articulate-anything:openimages_136486a8ec13f164",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4b554fe66522": {
+   "key": {
+    "input_id": "openimages_a52f6f3295c54667",
+    "render_key": "lib:103916:fc10f607",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_4bb9d8f81ef8": {
+   "key": {
+    "input_id": "openimages_1fd45dbdf423e354",
+    "render_key": "lib:19898:f0d8fb0e",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4d2f155bfbe9": {
+   "key": {
+    "input_id": "openimages_2623415850b406cf",
+    "render_key": "lib:46130:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4d9594834d4b": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "lib:7290:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_4e6c3080ddc8": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "lib:11141:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_4fa7f94c063f": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "render_key": "gen:physx-omni:openimages_b7dfec9ddcdf6210",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_50aa97ef4862": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "render_key": "lib:103044:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_50bde7b0e833": {
+   "key": {
+    "input_id": "openimages_15b23c508fc8b710",
+    "render_key": "lib:9107:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_511211effd9f": {
+   "key": {
+    "input_id": "openimages_24a6868d667dffe8",
+    "render_key": "lib:102803:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_51e37bfa3b7e": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "lib:102905:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_52691ce35320": {
+   "key": {
+    "input_id": "openimages_44f6da86951211ce",
+    "render_key": "lib:103361:0169e2ef",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_529e48f34c32": {
+   "key": {
+    "input_id": "openimages_024093e576fdba61",
+    "render_key": "lib:48876:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_54bd0ae8ab4f": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:7179:bff9eb7d",
+    "check_key": "door",
+    "legend_index": 4,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_55f4b3f8fd70": {
+   "key": {
+    "input_id": "openimages_24a6868d667dffe8",
+    "render_key": "lib:100982:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_56a018553fc5": {
+   "key": {
+    "input_id": "openimages_12d448f904b53f32",
+    "render_key": "lib:102622:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_56cedafd4494": {
+   "key": {
+    "input_id": "openimages_db2aeba7cb3c8eea",
+    "render_key": "lib:102977:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_571ed2ea74cd": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:31601:09b2e454",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_57d318f18c30": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:32086:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_584ba8ec2380": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "render_key": "lib:9070:805c95ed",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5a2b7b41db36": {
+   "key": {
+    "input_id": "openimages_db2aeba7cb3c8eea",
+    "render_key": "lib:103332:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_5a3af7799f1a": {
+   "key": {
+    "input_id": "openimages_a17f85e33b8bbeb5",
+    "render_key": "gen:gpt6-astra-agent:openimages_a17f85e33b8bbeb5",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5cf4cfebbf2f": {
+   "key": {
+    "input_id": "openimages_8617bac4c133b7f4",
+    "render_key": "lib:103325:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5d7a793c6b7a": {
+   "key": {
+    "input_id": "openimages_74142e7a66727260",
+    "render_key": "lib:9281:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5e20a6c9b33f": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:48517:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5f5af2aa7347": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_5f7e937fb89c": {
+   "key": {
+    "input_id": "openimages_9179c65d79619957",
+    "render_key": "lib:10280:d5e77f61",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6013743bdd28": {
+   "key": {
+    "input_id": "openimages_00bf3b7340ae0a9f",
+    "render_key": "lib:103234:5eb47c77",
+    "check_key": "lid",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_61290ff79d69": {
+   "key": {
+    "input_id": "openimages_23a4a86fcab629c5",
+    "render_key": "lib:100224:fc10f607",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_61658f089aff": {
+   "key": {
+    "input_id": "openimages_45a57476bc5ff4a8",
+    "render_key": "gen:articulate-anything:openimages_45a57476bc5ff4a8",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_6188e1741266": {
+   "key": {
+    "input_id": "openimages_293d859331b7f36d",
+    "render_key": "lib:103669:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_624242912c49": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "lib:102906:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_63a1dbfdf272": {
+   "key": {
+    "input_id": "openimages_9268b2e1b1192f3c",
+    "render_key": "lib:101102:d5e77f61",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_64db7e08d2e8": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:45687:d0639252",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_64f4abe8c7a1": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "gen:gpt6-astra-agent:openimages_2ace7ed94cce89ee",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_65ea5069f9d4": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "render_key": "lib:9070:805c95ed",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_66470653bf2b": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "gen:gpt6-astra-agent:openimages_1c9ce9cbca587916",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_665777073047": {
+   "key": {
+    "input_id": "openimages_dbcf1866b9c54b9c",
+    "render_key": "lib:11876:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_669a33a01120": {
+   "key": {
+    "input_id": "openimages_9151418a44240085",
+    "render_key": "gen:physx-omni:openimages_9151418a44240085",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_66b3cd75d4a8": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "lib:103042:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_66d897808dd3": {
+   "key": {
+    "input_id": "openimages_4519876dccf2ad06",
+    "render_key": "lib:102773:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_674495e66349": {
+   "key": {
+    "input_id": "openimages_15b23c508fc8b710",
+    "render_key": "lib:9070:805c95ed",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_679b48a92140": {
+   "key": {
+    "input_id": "openimages_8895948d050bcd3e",
+    "render_key": "gen:gpt6-astra-agent:openimages_8895948d050bcd3e",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_69a7f72c4149": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6aa3fcbfc20e": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:47926:7f700146",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6b8222aa6594": {
+   "key": {
+    "input_id": "openimages_a10ea74b5eb3c47d",
+    "render_key": "gen:gpt6-astra-agent:openimages_a10ea74b5eb3c47d",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6c1c5c9090a3": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:47252:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6d365fca4f84": {
+   "key": {
+    "input_id": "openimages_024093e576fdba61",
+    "render_key": "lib:49140:1c09b9e4",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6d66cc86aa61": {
+   "key": {
+    "input_id": "openimages_23a4a86fcab629c5",
+    "render_key": "lib:48492:fc10f607",
+    "check_key": "lid",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6ed24bdbed39": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:31249:3403551a",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6f3d420df7f0": {
+   "key": {
+    "input_id": "openimages_17d8ee713303e2d3",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_6f5cb6751ce4": {
+   "key": {
+    "input_id": "openimages_24a6868d667dffe8",
+    "render_key": "lib:103325:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7080adedff6d": {
+   "key": {
+    "input_id": "openimages_7ed083073a0ed613",
+    "render_key": "lib:12654:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_70ab2b54e92b": {
+   "key": {
+    "input_id": "openimages_2623415850b406cf",
+    "render_key": "gen:articulate-anything:openimages_2623415850b406cf",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_70fbecb7544b": {
+   "key": {
+    "input_id": "openimages_831ef1ed000ea182",
+    "render_key": "lib:47443:5eb47c77",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_715bb9d2c3f1": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "render_key": "lib:10280:d5e77f61",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_72a9b768e18d": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:45670:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_731919727402": {
+   "key": {
+    "input_id": "openimages_76376948b28a6889",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_745fc36d22e9": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "lib:100224:fc10f607",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_74e1d025d9d2": {
+   "key": {
+    "input_id": "openimages_9268b2e1b1192f3c",
+    "render_key": "lib:100509:d5e77f61",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_751d585f8900": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "render_key": "lib:9070:805c95ed",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_756a1406cda5": {
+   "key": {
+    "input_id": "openimages_f29697bc4f499883",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_75ce6497c9eb": {
+   "key": {
+    "input_id": "openimages_3243876480654953",
+    "render_key": "lib:103361:0169e2ef",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_764179293915": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:46236:d0639252",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_765e819212ce": {
+   "key": {
+    "input_id": "openimages_5597bfb29fcb9b51",
+    "render_key": "gen:articulate-anything:openimages_5597bfb29fcb9b51",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_77656c917072": {
+   "key": {
+    "input_id": "openimages_32ec4cc7b95ce746",
+    "render_key": "gen:articulate-anything:openimages_32ec4cc7b95ce746",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_7970d29e5ed4": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:47711:2036047b",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7aa12604c4e2": {
+   "key": {
+    "input_id": "openimages_9e705554bc356134",
+    "render_key": "gen:articulate-anything:openimages_9e705554bc356134",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7c06dc396cf8": {
+   "key": {
+    "input_id": "openimages_9af571de94e3883f",
+    "render_key": "lib:102163:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7c4ea36377dd": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "gen:physx-omni:openimages_58b5c1b5a4add461",
+    "check_key": "door",
+    "legend_index": 6,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7e77c40f6bdf": {
+   "key": {
+    "input_id": "openimages_483cda6a77505e11",
+    "render_key": "gen:articulate-anything:openimages_483cda6a77505e11",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_7ea41c20fa29": {
+   "key": {
+    "input_id": "openimages_fa4d75b0728a87cc",
+    "render_key": "lib:100671:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7eb064d6ddb1": {
+   "key": {
+    "input_id": "openimages_c6d29ba9e0714789",
+    "render_key": "lib:103361:0169e2ef",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7ef0d504e917": {
+   "key": {
+    "input_id": "openimages_bef1d1b7146ead5d",
+    "render_key": "lib:7290:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_7ff7205f45b3": {
+   "key": {
+    "input_id": "openimages_9af571de94e3883f",
+    "render_key": "lib:101384:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_805219fc0d60": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:47088:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_806215785a5a": {
+   "key": {
+    "input_id": "openimages_06e90333a82a8361",
+    "render_key": "lib:101050:f61a10a2",
+    "check_key": "handle",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_80cbede2017c": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:46145:7f700146",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_81391d1fb605": {
+   "key": {
+    "input_id": "openimages_310192cb7c99bd11",
+    "render_key": "gen:gpt6-astra-agent:openimages_310192cb7c99bd11",
+    "check_key": "blade",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_821117c0e769": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8229bae2acc6": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "render_key": "gen:articulate-anything:openimages_a7e5d2727af4299d",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_82373ea79936": {
+   "key": {
+    "input_id": "openimages_c6d29ba9e0714789",
+    "render_key": "lib:103490:4331d776",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8378ca802173": {
+   "key": {
+    "input_id": "openimages_fa4d75b0728a87cc",
+    "render_key": "lib:47645:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_83e13d2a8810": {
+   "key": {
+    "input_id": "openimages_47ab0e73c33bdefd",
+    "render_key": "lib:102698:5eb47c77",
+    "check_key": "lid",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_83e7f5e5bbb8": {
+   "key": {
+    "input_id": "openimages_76376948b28a6889",
+    "render_key": "lib:102539:ba2b5277",
+    "check_key": "button",
+    "legend_index": 3,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_841efa98ab43": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:47926:7f700146",
+    "check_key": "drawer",
+    "legend_index": 4,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_84366c91458e": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "gen:physx-anything:openimages_ff047e78ba9b3ecd",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_84478479c9a9": {
+   "key": {
+    "input_id": "openimages_87fc9b26afb5b4f2",
+    "render_key": "lib:9107:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_84ee41930d47": {
+   "key": {
+    "input_id": "openimages_8617bac4c133b7f4",
+    "render_key": "lib:103253:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_858dcf9ffa87": {
+   "key": {
+    "input_id": "openimages_9af571de94e3883f",
+    "render_key": "lib:101377:d0639252",
+    "check_key": "lid",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_85e20a50d1c7": {
+   "key": {
+    "input_id": "openimages_7c2c67df70055383",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "lens",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8733b728c95a": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "lib:9107:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_875f1971de2a": {
+   "key": {
+    "input_id": "openimages_023d647cfdaca6d1",
+    "render_key": "lib:103916:fc10f607",
+    "check_key": "button",
+    "legend_index": 3,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_88569b603c64": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:47133:3cb54a49",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_896f96bd91b0": {
+   "key": {
+    "input_id": "openimages_15b23c508fc8b710",
+    "render_key": "lib:9386:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8aebdc57f9cc": {
+   "key": {
+    "input_id": "openimages_b79ee19cc605140a",
+    "render_key": "lib:12917:9a2e77e9",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8afad0039ea8": {
+   "key": {
+    "input_id": "openimages_f29697bc4f499883",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "knob",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8c46214fdce2": {
+   "key": {
+    "input_id": "openimages_5597bfb29fcb9b51",
+    "render_key": "gen:gpt6-astra-agent:openimages_5597bfb29fcb9b51",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8cdac9b81275": {
+   "key": {
+    "input_id": "openimages_006af52d76f913db",
+    "render_key": "lib:103916:fc10f607",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_8d5d094c3036": {
+   "key": {
+    "input_id": "openimages_2c9c2d81fff100a2",
+    "render_key": "gen:gpt6-astra-agent:openimages_2c9c2d81fff100a2",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8e6655ae9d44": {
+   "key": {
+    "input_id": "openimages_24a6868d667dffe8",
+    "render_key": "lib:103044:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_8e67c5795b85": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:48063:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_90135718bf58": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45623:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_90fb1e58dbd2": {
+   "key": {
+    "input_id": "openimages_c533c5cf9e9558b5",
+    "render_key": "gen:articulate-anything:openimages_c533c5cf9e9558b5",
+    "check_key": "handle",
+    "legend_index": 6,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_911dfd8db4b6": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "render_key": "gen:physx-anything:openimages_a7e5d2727af4299d",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_924ffc885aca": {
+   "key": {
+    "input_id": "openimages_b91dfaaa4182d2a4",
+    "render_key": "lib:102977:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_92778b03445f": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:7179:bff9eb7d",
+    "check_key": "door",
+    "legend_index": 4,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_92b565b278ce": {
+   "key": {
+    "input_id": "openimages_045e545dd2c0b034",
+    "render_key": "lib:101408:f61a10a2",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_92d3807ecfa7": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "gen:gpt6-astra-agent:openimages_ff047e78ba9b3ecd",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_94a8363b0ef4": {
+   "key": {
+    "input_id": "openimages_15b23c508fc8b710",
+    "render_key": "gen:articulate-anything:openimages_15b23c508fc8b710",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_94d27785c915": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "lib:103052:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_983f3493754a": {
+   "key": {
+    "input_id": "openimages_a351fe3136692dcb",
+    "render_key": "lib:101408:f61a10a2",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_985dda742aee": {
+   "key": {
+    "input_id": "openimages_32ec4cc7b95ce746",
+    "render_key": "lib:102981:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_9897251608cb": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:47133:3cb54a49",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_98bc21b5985c": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "gen:gpt6-astra-agent:openimages_aea23ba36c9007e2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_9ad65e3348d3": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "render_key": "lib:9410:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_9bb303958f4f": {
+   "key": {
+    "input_id": "openimages_a29559e95000e3a3",
+    "render_key": "lib:103917:2f397b40",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_9c0164eaa292": {
+   "key": {
+    "input_id": "openimages_12d448f904b53f32",
+    "render_key": "lib:103234:5eb47c77",
+    "check_key": "lid",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_9e0485296409": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "gen:articulate-anything:openimages_71037fe3d8da73aa",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_9f0f0e366104": {
+   "key": {
+    "input_id": "openimages_90cc837d2f74f851",
+    "render_key": "lib:102539:ba2b5277",
+    "check_key": "button",
+    "legend_index": 4,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "unsure"
+   },
+   "status": "agree"
+  },
+  "r_9f17cc79a5fd": {
+   "key": {
+    "input_id": "openimages_024093e576fdba61",
+    "render_key": "lib:45261:4331d776",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a01055d2c97d": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45238:fc10f607",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a05a1aad0a3c": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "render_key": "lib:103255:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a19924a9fb1a": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:45271:7f700146",
+    "check_key": "door",
+    "legend_index": 3,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a39086eb9fa2": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7263:2f397b40",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a4632b0838b3": {
+   "key": {
+    "input_id": "openimages_831ef1ed000ea182",
+    "render_key": "lib:48497:f0d8fb0e",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a4995f7d6987": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:31249:3403551a",
+    "check_key": "door",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_a4b2ba7fb65c": {
+   "key": {
+    "input_id": "openimages_293d859331b7f36d",
+    "render_key": "gen:articulate-anything:openimages_293d859331b7f36d",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_a63ae34e6f9b": {
+   "key": {
+    "input_id": "openimages_024093e576fdba61",
+    "render_key": "lib:19179:d0639252",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_aaccd62d9831": {
+   "key": {
+    "input_id": "openimages_1fd45dbdf423e354",
+    "render_key": "lib:46230:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_aafd9d1c7a45": {
+   "key": {
+    "input_id": "openimages_c6d29ba9e0714789",
+    "render_key": "lib:103361:0169e2ef",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ab4f5389ee87": {
+   "key": {
+    "input_id": "openimages_4fe2fb3816b91c44",
+    "render_key": "gen:gpt6-astra-agent:openimages_4fe2fb3816b91c44",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ab6616c7620a": {
+   "key": {
+    "input_id": "openimages_db2aeba7cb3c8eea",
+    "render_key": "lib:103063:e1457032",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ab80e4e7fd30": {
+   "key": {
+    "input_id": "openimages_212f8c09d85217f3",
+    "render_key": "gen:physx-omni:openimages_212f8c09d85217f3",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_abb69bda2ded": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:46981:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_acd7331823ad": {
+   "key": {
+    "input_id": "openimages_47ab0e73c33bdefd",
+    "render_key": "gen:articulate-anything:openimages_47ab0e73c33bdefd",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_acdbe24ae371": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "gen:physx-anything:openimages_d8ae9d468540bf23",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ad0967bf4116": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "lib:11156:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ae85f335f720": {
+   "key": {
+    "input_id": "openimages_2908288f0c371f1f",
+    "render_key": "lib:4564:d5e77f61",
+    "check_key": "stand",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ae88ee528392": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "lib:102018:7f700146",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_afcc53942fab": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "gen:articulate-anything:openimages_1f74ce3e07a2ffd4",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b196a3945d4d": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:48253:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b19bcb0a6cc4": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:48063:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b1b025b7a3cc": {
+   "key": {
+    "input_id": "openimages_310192cb7c99bd11",
+    "render_key": "lib:10622:d5e77f61",
+    "check_key": "blade",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b1b2f2f08ffa": {
+   "key": {
+    "input_id": "openimages_293d859331b7f36d",
+    "render_key": "lib:100982:f7748427",
+    "check_key": "sash",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_b2d5f499559e": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "lib:100426:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b5a4282d3762": {
+   "key": {
+    "input_id": "openimages_310192cb7c99bd11",
+    "render_key": "lib:10894:d5e77f61",
+    "check_key": "blade",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b60d17987e1e": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:46236:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b6f14f9a90c9": {
+   "key": {
+    "input_id": "openimages_831ef1ed000ea182",
+    "render_key": "lib:46466:fc10f607",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b70b09b83870": {
+   "key": {
+    "input_id": "openimages_1fd45dbdf423e354",
+    "render_key": "lib:46130:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b72195fa8846": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "lib:102714:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_b8ab12b2b5a3": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b977aaa0489c": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:48855:f61a10a2",
+    "check_key": "door",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_b98d1ece5177": {
+   "key": {
+    "input_id": "openimages_58ed56842aedd9c7",
+    "render_key": "lib:100509:d5e77f61",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_ba6f138df4ab": {
+   "key": {
+    "input_id": "openimages_212f8c09d85217f3",
+    "render_key": "lib:101408:f61a10a2",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_baf8a3fdee8e": {
+   "key": {
+    "input_id": "openimages_2623415850b406cf",
+    "render_key": "lib:46230:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_bd026e15c76c": {
+   "key": {
+    "input_id": "openimages_bef1d1b7146ead5d",
+    "render_key": "lib:7290:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_bf76b023db6f": {
+   "key": {
+    "input_id": "openimages_024093e576fdba61",
+    "render_key": "lib:48517:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c014aa255822": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45238:fc10f607",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c1210e6d16dc": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "gen:articulate-anything:openimages_0c3acdb5c51c9dab",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c2d7b697e52d": {
+   "key": {
+    "input_id": "openimages_44f6da86951211ce",
+    "render_key": "gen:gpt6-astra-agent:openimages_44f6da86951211ce",
+    "check_key": "door",
+    "legend_index": 6,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c2f5db9f5915": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:46981:f61a10a2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c34de6a1e50e": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7128:4331d776",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c3616b45840a": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "gen:pact:openimages_0cc863049519f490:up-90d7f91d",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_c3bb8150910f": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:45636:fc10f607",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c3f90084af24": {
+   "key": {
+    "input_id": "openimages_76376948b28a6889",
+    "render_key": "lib:102542:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c4406232aa9e": {
+   "key": {
+    "input_id": "openimages_02186ead21c0e55a",
+    "render_key": "lib:103128:df821161",
+    "check_key": "handle",
+    "legend_index": 6,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c51f9341edcd": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:48452:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c534ab8da789": {
+   "key": {
+    "input_id": "openimages_6ee72e953b30a67b",
+    "render_key": "lib:101408:f61a10a2",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c5ce3b1e1f9e": {
+   "key": {
+    "input_id": "openimages_53336130a5b8f638",
+    "render_key": "gen:articulate-anything:openimages_53336130a5b8f638",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c5d875c5e634": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "render_key": "lib:9386:cbea6cc6",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c71e12ef81d4": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "lib:9065:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c77e17921a79": {
+   "key": {
+    "input_id": "openimages_969d53d50722a485",
+    "render_key": "lib:103916:fc10f607",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_c82c41658504": {
+   "key": {
+    "input_id": "openimages_74142e7a66727260",
+    "render_key": "gen:gpt6-astra-agent:openimages_74142e7a66727260",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c85c5562b056": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45523:09b2e454",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c85ee94df9c4": {
+   "key": {
+    "input_id": "openimages_136486a8ec13f164",
+    "render_key": "lib:47645:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c86468b742b4": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "render_key": "lib:48497:f0d8fb0e",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c869466e932b": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:46981:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c91e616d6ac7": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:46981:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c920f41d9062": {
+   "key": {
+    "input_id": "openimages_1b4704f8c90a884c",
+    "render_key": "lib:103669:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_c9f7ed62b025": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "render_key": "lib:9127:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_cae8c8c12562": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "lib:102786:d5e77f61",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_cb775b385cda": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:31249:3403551a",
+    "check_key": "door",
+    "legend_index": 2,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_cdb392154a96": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "render_key": "lib:9070:805c95ed",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_cdd25a07c901": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "gen:articulate-anything:openimages_2ace7ed94cce89ee",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_ce596710b6ad": {
+   "key": {
+    "input_id": "openimages_87fc9b26afb5b4f2",
+    "render_key": "gen:articulate-anything:openimages_87fc9b26afb5b4f2",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ce664a30b65f": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "render_key": "lib:103311:c5d4360d",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ceb27c0c4267": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7290:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_cf4db13ec504": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "render_key": "gen:gpt6-astra-agent:openimages_71037fe3d8da73aa",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d034a0d43ae4": {
+   "key": {
+    "input_id": "openimages_6330b50e38316f83",
+    "render_key": "lib:31249:3403551a",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d23e2d4be9d0": {
+   "key": {
+    "input_id": "openimages_8895948d050bcd3e",
+    "render_key": "lib:101060:d0639252",
+    "check_key": "wheel",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d3717d60d3a3": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:45271:7f700146",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d38458982973": {
+   "key": {
+    "input_id": "openimages_bd55ece1044ab937",
+    "render_key": "lib:103917:2f397b40",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "unsure"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_d415907cdbfa": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:46145:7f700146",
+    "check_key": "drawer",
+    "legend_index": 5,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d8247fe73108": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:45636:fc10f607",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_d946753322aa": {
+   "key": {
+    "input_id": "openimages_c533c5cf9e9558b5",
+    "render_key": "gen:gpt6-astra-agent:openimages_c533c5cf9e9558b5",
+    "check_key": "handle",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_d960594b5c01": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:47926:7f700146",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_dd7cba27228a": {
+   "key": {
+    "input_id": "openimages_90cc837d2f74f851",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "button",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_de5a073e4cbf": {
+   "key": {
+    "input_id": "openimages_8617bac4c133b7f4",
+    "render_key": "lib:102977:f7748427",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_de732c681aa8": {
+   "key": {
+    "input_id": "openimages_831ef1ed000ea182",
+    "render_key": "lib:46879:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_defc3073d05f": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "render_key": "lib:7220:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_df75d571cd7c": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:48876:f61a10a2",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_dfd86465c11b": {
+   "key": {
+    "input_id": "openimages_b8676463cd3f5dbe",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "knob",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e02a941658d8": {
+   "key": {
+    "input_id": "openimages_02c356661aee6501",
+    "render_key": "lib:7104:f61a10a2",
+    "check_key": "hand",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_e0d4358d884e": {
+   "key": {
+    "input_id": "openimages_3d203d69d6211265",
+    "render_key": "lib:100129:d0639252",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e1b4c425f6d7": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "gen:articulate-anything:openimages_58b5c1b5a4add461",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_e242c6197bf7": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "render_key": "lib:8936:5eb47c77",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "unsure"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_e418d2362b41": {
+   "key": {
+    "input_id": "openimages_2623415850b406cf",
+    "render_key": "lib:31601:09b2e454",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e45c5d95d38f": {
+   "key": {
+    "input_id": "openimages_a3196fa577444985",
+    "render_key": "lib:13062:36d04365",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e4aadaff18e4": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "render_key": "lib:100676:fc10f607",
+    "check_key": "lid",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e702e66eb044": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7366:f61a10a2",
+    "check_key": "door",
+    "legend_index": 1,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_e80ae916c709": {
+   "key": {
+    "input_id": "openimages_3d203d69d6211265",
+    "render_key": "lib:100676:fc10f607",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_eb324a421a1b": {
+   "key": {
+    "input_id": "openimages_136486a8ec13f164",
+    "render_key": "gen:gpt6-astra-agent:openimages_136486a8ec13f164",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ebf801ed5339": {
+   "key": {
+    "input_id": "openimages_739f06c22d1f1edb",
+    "render_key": "gen:gpt6-astra-agent:openimages_739f06c22d1f1edb",
+    "check_key": "handle",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ec1afa20cd4f": {
+   "key": {
+    "input_id": "openimages_58ed56842aedd9c7",
+    "render_key": "lib:101102:d5e77f61",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ec40bb4a461f": {
+   "key": {
+    "input_id": "openimages_87fc9b26afb5b4f2",
+    "render_key": "lib:9016:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ef048b97149c": {
+   "key": {
+    "input_id": "openimages_fa4d75b0728a87cc",
+    "render_key": "gen:gpt6-astra-agent:openimages_fa4d75b0728a87cc",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ef07edc0444a": {
+   "key": {
+    "input_id": "openimages_32ec4cc7b95ce746",
+    "render_key": "gen:gpt6-astra-agent:openimages_32ec4cc7b95ce746",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_ef0a39f47cd3": {
+   "key": {
+    "input_id": "openimages_1b4704f8c90a884c",
+    "render_key": "lib:103052:5eb47c77",
+    "check_key": "sash",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f0b7b56788d8": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "lib:9065:36c8ff04",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f1b3d1e2ef3a": {
+   "key": {
+    "input_id": "openimages_6270e63bf8e7714f",
+    "render_key": "gen:articulate-anything:openimages_6270e63bf8e7714f",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  },
+  "r_f1fc4a37b84c": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7236:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f29f79a76f1c": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:45776:d0639252",
+    "check_key": "drawer",
+    "legend_index": 1,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f3202f4643fb": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:45689:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f32621c6287d": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:45271:7f700146",
+    "check_key": "drawer",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f436de253fee": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "gen:articulate-anything:openimages_0cc863049519f490",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_f465b58edb49": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:45159:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f5297c625016": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "render_key": "gen:articulate-anything:openimages_61fe4d72b966141e",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_f5bef6e322d8": {
+   "key": {
+    "input_id": "openimages_4fe2fb3816b91c44",
+    "render_key": "lib:101131:4331d776",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f6b473f3994f": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "render_key": "lib:45621:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f821c9408fc6": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "lib:45687:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f841bcfdc273": {
+   "key": {
+    "input_id": "openimages_9f596808ed3a82ac",
+    "render_key": "lib:102852:d0639252",
+    "check_key": "lens",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f8df96bc961b": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "render_key": "lib:45636:fc10f607",
+    "check_key": "drawer",
+    "legend_index": 2,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f8f3ce2608e7": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "render_key": "lib:101943:f0d8fb0e",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_f92f14874713": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "lib:8936:5eb47c77",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "agree"
+  },
+  "r_fabeca443e74": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "gen:articulate-anything:openimages_011a6221017dd3f4",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "no"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "no"
+   },
+   "status": "adjudicated"
+  },
+  "r_fb247143e0ec": {
+   "key": {
+    "input_id": "openimages_dbcf1866b9c54b9c",
+    "render_key": "lib:11406:3cb54a49",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fb7d46fa78ea": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "render_key": "gen:articulate-anything:openimages_21b246ca3da40334",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fc35e02f2353": {
+   "key": {
+    "input_id": "openimages_47ab0e73c33bdefd",
+    "render_key": "lib:102634:5eb47c77",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fc378b443e45": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "render_key": "lib:7310:d5e77f61",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fc6c636a6650": {
+   "key": {
+    "input_id": "openimages_1c83d79add8d8797",
+    "render_key": "gen:articulate-anything:openimages_1c83d79add8d8797",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fc8b20870f5c": {
+   "key": {
+    "input_id": "openimages_9af571de94e3883f",
+    "render_key": "gen:physx-omni:openimages_9af571de94e3883f",
+    "check_key": "lid",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fc9e229c5a8d": {
+   "key": {
+    "input_id": "openimages_9179c65d79619957",
+    "render_key": "gen:gpt6-astra-agent:openimages_9179c65d79619957",
+    "check_key": "screen",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fd70b206aa40": {
+   "key": {
+    "input_id": "openimages_9268b2e1b1192f3c",
+    "render_key": "lib:102551:fc10f607",
+    "check_key": "wheel",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_fdae1d3a26ac": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "render_key": "lib:45776:d0639252",
+    "check_key": "door",
+    "legend_index": 0,
+    "package_id": "range-02"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "yes"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "agree"
+  },
+  "r_ff74764ccba9": {
+   "key": {
+    "input_id": "openimages_c61fbb3b55f656be",
+    "render_key": "lib:103859:0169e2ef",
+    "check_key": "button",
+    "legend_index": 0,
+    "package_id": "range-01"
+   },
+   "annotator_1": {
+    "range": "yes"
+   },
+   "annotator_3": {
+    "range": "no"
+   },
+   "final": {
+    "range": "yes"
+   },
+   "status": "adjudicated"
+  }
+ }
+}

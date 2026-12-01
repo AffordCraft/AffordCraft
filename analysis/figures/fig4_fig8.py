@@ -1,12 +1,12 @@
-"""Figures 4 and the appendix category figure, from the main campaign's evidence export (formal-code-009,
-campaign/evidence_v2_20260920-181120.json). The category axes fill the canvas, and the region no
-bar reaches (right of Phone, above the 100-input gridline) holds an inset panel with the stacked-bar key and two 100 %
-composition bars, which replace the earlier lower row of thin bar lists. Panel headings, the total and the repair footnote
-live in the caption.
+"""Figure 4 and the appendix category figure, from the per-input records of the run of Table 1 (all 2,000 inputs,
+timed-out decompositions cached; campaign_cached_timeouts/per_input.jsonl), summarized with the outcome definitions of
+analysis/export_paper_evidence.py. The category axes fill the canvas, and the region no bar reaches (right of Phone,
+above the 100-input gridline) holds an inset panel with the stacked-bar key and two 100 % composition bars. Panel
+headings, the total and the repair footnote live in the caption.
 
-f04_physical_counts_013: all 2,000 inputs by category, stacked physical pass / no structured export (the campaign scores
+f04_physical_counts_t1: all 2,000 inputs by category, stacked physical pass / no structured export (the method scores
 physical checks per candidate inside the construction loop, so no input ends in a 'failed checks' state); inset: terminal
-reasons of the 297 inputs without an asset and the outcome of every candidate attempt. s01_all_categories_013: per-category
+reasons of the 287 inputs without an asset and the outcome of every candidate attempt. s01_all_categories_t1: per-category
 pass rate with Wilson 95% intervals for all 31 categories."""
 
 import json, math
@@ -33,10 +33,47 @@ import style
 style.OUT = OUT
 from style import Canvas, INK, TEAL, GRAY, LIGHT, PALE, AMBER, RED, NOEXPORT, INDIGO
 
-EV = IN / "campaign/evidence_v2_20260920-181120.json"
-E = json.load(open(EV, encoding="utf-8"))
-X1 = E["main_campaign"]["exp1"]
-CAT = X1["by_category"]
+EV = IN / "campaign_cached_timeouts/per_input.jsonl"
+
+
+def run_summary(path):
+    """by-category outcomes, terminal reasons and attempt outcomes of one run (export_paper_evidence.summarize)"""
+    from collections import Counter, defaultdict
+
+    rows = [json.loads(x) for x in open(path, encoding="utf-8") if x.strip()]
+    by_cat = defaultdict(Counter)
+    reasons, attempts = Counter(), Counter()
+    repairs = repaired_passes = 0
+    for r in rows:
+        by_cat[r["category"]][r["outcome"]] += 1
+        if r["outcome"] == "no_structured_export":
+            reasons[str(r["failure_reason"])] += 1
+        for a in r["attempts"]:
+            attempts[str(a["status"])] += 1
+            repairs += int(bool(a.get("repairs")))
+        selected = [a for a in r["attempts"] if a["status"] == "selected"]
+        if r["outcome"] == "physical_pass" and selected and selected[-1].get("repairs"):
+            repaired_passes += 1
+    cats = {}
+    for c, v in by_cat.items():
+        n = sum(v.values())
+        lo, hi = wilson(v["physical_pass"], n)
+        cats[c] = dict(
+            n=n,
+            **{o: v[o] for o in ("physical_pass", "physics_validation_failed", "no_structured_export")},
+            infrastructure_blocked=v["infrastructure_blocked"],
+            not_run=v["not_run"],
+            wilson95=dict(lower=lo, upper=hi),
+        )
+    return dict(
+        by_category=cats,
+        failure_reasons_nonexclusive=dict(reasons.most_common()),
+        attempt_status_counts=dict(attempts),
+        repairs_attempted=repairs,
+        passes_whose_selected_asset_was_repaired=repaired_passes,
+    )
+
+
 SHORT = {
     "StorageFurniture": "Storage",
     "Refrigerator": "Fridge",
@@ -55,6 +92,9 @@ def wilson(k, n, z=1.9599639845):
     h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
     return (c - h, c + h)
 
+
+X1 = run_summary(EV)
+CAT = X1["by_category"]
 
 from matplotlib.patches import Rectangle
 
@@ -154,15 +194,15 @@ def _keyline(c, a, x, y, limit, items):
         x = _key(c, a, x, y, fill, runs) + gap
 
 
-def physical(name="f04_physical_counts_013"):
+def physical(name="f04_physical_counts_t1"):
     cats = sorted(CAT, key=lambda k: -CAT[k]["n"])
     n = [CAT[k]["n"] for k in cats]
     p = [CAT[k]["physical_pass"] for k in cats]
     ne = [CAT[k]["no_structured_export"] for k in cats]
     assert (
         sum(n) == 2000
-        and sum(p) == 1703
-        and sum(ne) == 297
+        and sum(p) == 1713
+        and sum(ne) == 287
         and all(
             CAT[k]["physics_validation_failed"] == 0
             and CAT[k]["infrastructure_blocked"] == 0
@@ -219,10 +259,11 @@ def physical(name="f04_physical_counts_013"):
         ("candidate_budget_exhausted", "Candidate budget exhausted"),
         ("invalid_automatic_box", "Invalid automatic box"),
         ("model_output_not_object", "Model output not an object"),
+        ("invalid_model_json", "Model reply not valid JSON"),
     ]
     assert (
-        sum(reasons[k] for k, _ in rk) == 297
-        and reasons["invalid_automatic_box"] + reasons["model_output_not_object"] == 3
+        sum(reasons[k] for k, _ in rk) == 287
+        and reasons["invalid_automatic_box"] + reasons["model_output_not_object"] + reasons["invalid_model_json"] == 4
     )
     # one hue per bar, stepped dark to light in drawing order (largest share darkest); both ramps pass the dataviz palette
     # validator in --ordinal mode (monotone lightness, adjacent dL >= .06, light end >= 2:1 against the surface)
@@ -230,8 +271,8 @@ def physical(name="f04_physical_counts_013"):
         ("Target not localized", reasons["target_not_localized"], _shade(RED, 0.78)),
         ("Candidate budget exhausted", reasons["candidate_budget_exhausted"], RED),
         (
-            "Invalid box or non-object reply",
-            reasons["invalid_automatic_box"] + reasons["model_output_not_object"],
+            "Invalid box or model reply",
+            reasons["invalid_automatic_box"] + reasons["model_output_not_object"] + reasons["invalid_model_json"],
             _tint(RED, 0.6),
         ),
     ]
@@ -244,14 +285,14 @@ def physical(name="f04_physical_counts_013"):
         ("repair_not_exported", "Repair, no export"),
     ]
     total = sum(att.values())
-    assert att["selected"] == 1703 and total == 5874 and set(att) == {k for k, _ in ak}
+    assert att["selected"] == 1713 and total == 5657 and set(att) == {k for k, _ in ak}
     # selected = teal (the pass colour of the category bars); the four non-selected outcomes are one amber family
     fills = [TEAL, _shade(AMBER, 0.58), _shade(AMBER, 0.8), AMBER, _tint(AMBER, 0.7)]
     segB = [(lab, att[k], f) for (k, lab), f in zip(ak, fills)]
     keys = {}
     for title, segs, tag in [
-        ("297 inputs without an asset, by terminal reason", segA, "reasons"),
-        ("5,874 candidate attempts, by outcome", segB, "attempts"),
+        ("287 inputs without an asset, by terminal reason", segA, "reasons"),
+        ("5,657 candidate attempts, by outcome", segB, "attempts"),
     ]:
         y -= lh + 1
         _runs(c, ins, pad, y, [(title, "normal", INK)])
@@ -274,11 +315,11 @@ def physical(name="f04_physical_counts_013"):
             repairs_attempted=X1["repairs_attempted"],
             passes_whose_selected_asset_was_repaired=X1["passes_whose_selected_asset_was_repaired"],
             source=str(EV.name),
-            campaign="main campaign, formal-code-009",
+            campaign="run of Table 1, 2,000 inputs, timed-out decompositions cached",
             physics_failed_terminal_state_count=0,
             layout="category axes with an inset panel (bottom on the 100-input gridline, left of Phone) holding the stacked-bar key and two 100 % composition bars",
             composition_bars={"reasons": [(nm, v) for nm, v, _ in segA], "attempts": [(nm, v) for nm, v, _ in segB]},
-            merged_segment="Invalid box or non-object reply = invalid_automatic_box 2 + model_output_not_object 1",
+            merged_segment="Invalid box or model reply = invalid_automatic_box 2 + model_output_not_object 1 + invalid_model_json 1",
             segment_fills={"reasons": [f for _, _, f in segA], "attempts": fills},
             names_in_key_only={t: [r[0][0].strip() for _, r in ks] for t, ks in keys.items()},
             text_moved_to_caption=[
@@ -292,7 +333,7 @@ def physical(name="f04_physical_counts_013"):
     )
 
 
-def all_categories(name="s01_all_categories_013"):
+def all_categories(name="s01_all_categories_t1"):
     cats = sorted(CAT, key=lambda k: (-CAT[k]["n"], k))
     rows = []
     pitch = 8.9
@@ -324,16 +365,16 @@ def all_categories(name="s01_all_categories_013"):
                 wilson95=[lo, hi],
             )
         )
-    assert sum(x["n"] for x in rows) == 2000 and sum(x["physical_pass"] for x in rows) == 1703
+    assert sum(x["n"] for x in rows) == 2000 and sum(x["physical_pass"] for x in rows) == 1713
     c.save(
         name,
         "figures",
         dict(
             rows=rows,
             n=2000,
-            physical_pass=1703,
+            physical_pass=1713,
             source=str(EV.name),
-            campaign="main campaign, formal-code-009",
+            campaign="run of Table 1, 2,000 inputs, timed-out decompositions cached",
             sorted_by="input count, descending",
             text_moved_to_caption=["column headings"],
         ),

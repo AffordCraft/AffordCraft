@@ -1,0 +1,1327 @@
+{
+ "description": "Category-random control: per held-out object, the pool of same-category entries, the number of draws, the entry taken (built with a 1.25x decomposition cap and a 2,500 s budget), and draws skipped because their build failed.",
+ "first_15": {
+  "45091": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 491,
+   "draws": 1,
+   "cid": "46847",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "46847",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.5060725543569367,
+    "reason": null,
+    "build_s": 265.8,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46732": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 496,
+   "draws": 1,
+   "cid": "objaverse_bfcd1f32b812414bab95d3e54284ba53",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_bfcd1f32b812414bab95d3e54284ba53",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 0.008819329465962464,
+    "reason": null,
+    "build_s": 1.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "49140": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 495,
+   "draws": 1,
+   "cid": "45387",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "45387",
+    "size": "photo_estimate",
+    "max_dim": 1.0,
+    "exported": true,
+    "uniform_scale": 0.6056792116963924,
+    "reason": null,
+    "build_s": 364.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "41004": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 496,
+   "draws": 1,
+   "cid": "46057",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "46057",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.7847178808432054,
+    "reason": null,
+    "build_s": 187.5,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46563": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 502,
+   "draws": 1,
+   "cid": "45374",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "45374",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 1.007135893517536,
+    "reason": null,
+    "build_s": 934.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45676": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 501,
+   "draws": 1,
+   "cid": "objaverse_0fc4281624ec4fdfa8cb8476b6b939bb",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_0fc4281624ec4fdfa8cb8476b6b939bb",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.28609743063436627,
+    "reason": null,
+    "build_s": 3.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45783": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 499,
+   "draws": 1,
+   "cid": "48859",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "48859",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4684084826434164,
+    "reason": null,
+    "build_s": 204.9,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "30341": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_d149e60429574bacab6815132824c59b",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_d149e60429574bacab6815132824c59b",
+    "size": "photo_estimate",
+    "max_dim": 0.75,
+    "exported": true,
+    "uniform_scale": 19.21510722823835,
+    "reason": null,
+    "build_s": 2.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "34178": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_0a1b1a5cccdd4d1495cc0f01d9b2fc73",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_0a1b1a5cccdd4d1495cc0f01d9b2fc73",
+    "size": "photo_estimate",
+    "max_dim": 0.9,
+    "exported": true,
+    "uniform_scale": 0.09206639253779075,
+    "reason": null,
+    "build_s": 2.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "30238": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 345,
+   "draws": 1,
+   "cid": "objaverse_cee1570d79fb4114a8709fc1d08a05ac",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_cee1570d79fb4114a8709fc1d08a05ac",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.5999999998727482,
+    "reason": null,
+    "build_s": 1.8,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "11709": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_668e312f5e77442187871ccee75da012",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_668e312f5e77442187871ccee75da012",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.006846390153926512,
+    "reason": null,
+    "build_s": 1.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "12066": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "10347",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "10347",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.8041274252483145,
+    "reason": null,
+    "build_s": 448.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "7263": {
+   "category": "Microwave",
+   "kind": "close_door",
+   "pool": 52,
+   "draws": 2,
+   "cid": "objaverse_59b932c6bf7842d59830e1b45bc9c261",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_59b932c6bf7842d59830e1b45bc9c261",
+    "size": "photo_estimate",
+    "max_dim": 0.6,
+    "exported": true,
+    "uniform_scale": 0.00101010101010101,
+    "reason": null,
+    "build_s": 1.7,
+    "budget_s": 2500.0
+   },
+   "skipped": [
+    {
+     "cid": "7292",
+     "reason": "ValueError('decomposition_cascade_budget_exhausted')"
+    }
+   ]
+  },
+  "7119": {
+   "category": "Microwave",
+   "kind": "close_door",
+   "pool": 52,
+   "draws": 1,
+   "cid": "objaverse_ebbf71cb537c46228d7e8f220b8f9af9",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_ebbf71cb537c46228d7e8f220b8f9af9",
+    "size": "photo_estimate",
+    "max_dim": 0.5,
+    "exported": true,
+    "uniform_scale": 0.014209712402172848,
+    "reason": null,
+    "build_s": 1.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "7128": {
+   "category": "Microwave",
+   "kind": "close_door",
+   "pool": 52,
+   "draws": 1,
+   "cid": "7273",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "7273",
+    "size": "photo_estimate",
+    "max_dim": 0.5,
+    "exported": true,
+    "uniform_scale": 0.3203356092110582,
+    "reason": null,
+    "build_s": 166.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  }
+ },
+ "second_50": {
+  "45759": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 497,
+   "draws": 1,
+   "cid": "objaverse_3c782b0787cc41f1b5974dbd7a1f8f53",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_3c782b0787cc41f1b5974dbd7a1f8f53",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 0.712795367131708,
+    "reason": null,
+    "build_s": 2.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45504": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 498,
+   "draws": 1,
+   "cid": "objaverse_76cd51452a734f209d52c259ff39d1e4",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_76cd51452a734f209d52c259ff39d1e4",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.41414617087549693,
+    "reason": null,
+    "build_s": 1.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46966": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 501,
+   "draws": 1,
+   "cid": "objaverse_9e78f58c53f14f5881bac253a5ff0cef",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_9e78f58c53f14f5881bac253a5ff0cef",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.002773044970567196,
+    "reason": null,
+    "build_s": 1.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "48018": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 481,
+   "draws": 1,
+   "cid": "objaverse_bfcd1f32b812414bab95d3e54284ba53",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_bfcd1f32b812414bab95d3e54284ba53",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 0.008819329465962464,
+    "reason": null,
+    "build_s": 1.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "48467": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 498,
+   "draws": 1,
+   "cid": "48519",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "48519",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4450261925728466,
+    "reason": null,
+    "build_s": 458.8,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45189": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 481,
+   "draws": 1,
+   "cid": "45332",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "45332",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 1.2164973257333789,
+    "reason": null,
+    "build_s": 820.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45677": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 489,
+   "draws": 1,
+   "cid": "objaverse_7dabe5cbcbc94cbdb93a6afa83d9410e",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_7dabe5cbcbc94cbdb93a6afa83d9410e",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.0012861737061584195,
+    "reason": null,
+    "build_s": 2.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45159": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 501,
+   "draws": 1,
+   "cid": "objaverse_b3a99e956be64ab6958f7f5e1895f031",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_b3a99e956be64ab6958f7f5e1895f031",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.34568925332378686,
+    "reason": null,
+    "build_s": 9.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45746": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 499,
+   "draws": 1,
+   "cid": "48721",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "48721",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.41936699697059765,
+    "reason": null,
+    "build_s": 1670.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45007": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 498,
+   "draws": 1,
+   "cid": "48686",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "48686",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.5111945210171238,
+    "reason": null,
+    "build_s": 193.8,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45164": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 499,
+   "draws": 1,
+   "cid": "47711",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "47711",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.8734578010699855,
+    "reason": null,
+    "build_s": 374.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "35059": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 502,
+   "draws": 1,
+   "cid": "objaverse_caaf76f4506f4b01a2dffb553bae9342",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_caaf76f4506f4b01a2dffb553bae9342",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.15381922779013826,
+    "reason": null,
+    "build_s": 2.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "44853": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 490,
+   "draws": 1,
+   "cid": "objaverse_3049fcce9cfd4bf4a164398966b3fd7d",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_3049fcce9cfd4bf4a164398966b3fd7d",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.03827907343328321,
+    "reason": null,
+    "build_s": 2.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "47227": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 483,
+   "draws": 1,
+   "cid": "46762",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "46762",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.9580630264955521,
+    "reason": null,
+    "build_s": 1527.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45667": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 496,
+   "draws": 1,
+   "cid": "objaverse_dde20601f2cb495f92554efc9843a5a6",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_dde20601f2cb495f92554efc9843a5a6",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.0037472250598418085,
+    "reason": null,
+    "build_s": 2.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46741": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 498,
+   "draws": 1,
+   "cid": "objaverse_ae3079ea24a6489d9defbf4622daa943",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_ae3079ea24a6489d9defbf4622daa943",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.40465351581781256,
+    "reason": null,
+    "build_s": 3.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45948": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 493,
+   "draws": 1,
+   "cid": "45749",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "45749",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.5194730984362561,
+    "reason": null,
+    "build_s": 358.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "48490": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 500,
+   "draws": 2,
+   "cid": "45594",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "45594",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4525693208914484,
+    "reason": null,
+    "build_s": 226.7,
+    "budget_s": 2500.0
+   },
+   "skipped": [
+    {
+     "cid": "47514",
+     "reason": "ValueError('collision_decomposition_invalid')"
+    }
+   ]
+  },
+  "45092": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 496,
+   "draws": 1,
+   "cid": "45444",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "45444",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4719326882406762,
+    "reason": null,
+    "build_s": 7.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "48258": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 493,
+   "draws": 1,
+   "cid": "objaverse_36d68eab2641425c989460badbb79c0c",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_36d68eab2641425c989460badbb79c0c",
+    "size": "photo_estimate",
+    "max_dim": 1.0,
+    "exported": true,
+    "uniform_scale": 0.1650577947270836,
+    "reason": null,
+    "build_s": 2.9,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45964": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 499,
+   "draws": 1,
+   "cid": "47419",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "47419",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4758621879310642,
+    "reason": null,
+    "build_s": 251.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46544": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 496,
+   "draws": 1,
+   "cid": "45746",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "45746",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.6217315378762736,
+    "reason": null,
+    "build_s": 297.6,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46955": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 483,
+   "draws": 1,
+   "cid": "45687",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "45687",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 1.2626510621701323,
+    "reason": null,
+    "build_s": 483.6,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "26387": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_8983421696d54cecb10634a4115da469",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_8983421696d54cecb10634a4115da469",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.42119556039435263,
+    "reason": null,
+    "build_s": 1.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "33930": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_da8eee14e6aa499da34a93614ab38733",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_da8eee14e6aa499da34a93614ab38733",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.34531073916503247,
+    "reason": null,
+    "build_s": 1.6,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "32761": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 2,
+   "cid": "objaverse_41fa8e131cdd42b1bf371a620e312f22",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_41fa8e131cdd42b1bf371a620e312f22",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.9382080621691147,
+    "reason": null,
+    "build_s": 2.5,
+    "budget_s": 2500.0
+   },
+   "skipped": [
+    {
+     "cid": "26545",
+     "reason": "ValueError('decomposition_closes_source_accessible_space')"
+    }
+   ]
+  },
+  "19179": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_21c67e417ffe49c79c358b43df690a15",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_21c67e417ffe49c79c358b43df690a15",
+    "size": "photo_estimate",
+    "max_dim": 0.72,
+    "exported": true,
+    "uniform_scale": 0.08999999999999998,
+    "reason": null,
+    "build_s": 1.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "23472": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_8dcac6d785b342cfacb24816250c25b9",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_8dcac6d785b342cfacb24816250c25b9",
+    "size": "photo_estimate",
+    "max_dim": 0.72,
+    "exported": true,
+    "uniform_scale": 0.0013841806998077,
+    "reason": null,
+    "build_s": 1.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "27267": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "32761",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "32761",
+    "size": "photo_estimate",
+    "max_dim": 0.85,
+    "exported": true,
+    "uniform_scale": 0.5936699418622517,
+    "reason": null,
+    "build_s": 158.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "31601": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_1d41e84fd76241e7a8929a314052269c",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_1d41e84fd76241e7a8929a314052269c",
+    "size": "photo_estimate",
+    "max_dim": 0.7,
+    "exported": true,
+    "uniform_scale": 0.0067379044112687875,
+    "reason": null,
+    "build_s": 1.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "22367": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_195c945078684c24bb3de3f069d84118",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_195c945078684c24bb3de3f069d84118",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.0034431477480683466,
+    "reason": null,
+    "build_s": 1.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "25913": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 344,
+   "draws": 1,
+   "cid": "objaverse_3e03c696c45443a5a7add048ad9cba47",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_3e03c696c45443a5a7add048ad9cba47",
+    "size": "photo_estimate",
+    "max_dim": 0.9,
+    "exported": true,
+    "uniform_scale": 0.08108108177770221,
+    "reason": null,
+    "build_s": 1.6,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "25493": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_12cfdfbfaf134692b500ff34991b60e9",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_12cfdfbfaf134692b500ff34991b60e9",
+    "size": "photo_estimate",
+    "max_dim": 0.75,
+    "exported": true,
+    "uniform_scale": 0.001986872946523761,
+    "reason": null,
+    "build_s": 1.4,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "12250": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_bd384d46514548cf8c4202f1ae6ea551",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_bd384d46514548cf8c4202f1ae6ea551",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.012701348616282948,
+    "reason": null,
+    "build_s": 1.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "10143": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_535425b7c36f4e58a1df42ad41356860",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_535425b7c36f4e58a1df42ad41356860",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.31709725884223183,
+    "reason": null,
+    "build_s": 1.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "10036": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_a9c802979664448c808745ace2d70dc3",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_a9c802979664448c808745ace2d70dc3",
+    "size": "photo_estimate",
+    "max_dim": 1.8,
+    "exported": true,
+    "uniform_scale": 0.0003440755160417563,
+    "reason": null,
+    "build_s": 1.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "10685": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_51b1fdccb6bb40a181df054fcf8d2e31",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_51b1fdccb6bb40a181df054fcf8d2e31",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.8836281244140233,
+    "reason": null,
+    "build_s": 1.6,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "12059": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_2e0afa27358f4223b658e8351002d19f",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_2e0afa27358f4223b658e8351002d19f",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.008297103909486079,
+    "reason": null,
+    "build_s": 3.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "11178": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_66878d980a364b2db1a5cc44c67bb45d",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_66878d980a364b2db1a5cc44c67bb45d",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.02297269238035672,
+    "reason": null,
+    "build_s": 1.2,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "11846": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "10867",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "10867",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.8327504080477,
+    "reason": null,
+    "build_s": 122.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "7296": {
+   "category": "Microwave",
+   "kind": "close_door",
+   "pool": 52,
+   "draws": 1,
+   "cid": "objaverse_016957e17edb48edae14c59b005c2ad3",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_016957e17edb48edae14c59b005c2ad3",
+    "size": "photo_estimate",
+    "max_dim": 0.5,
+    "exported": true,
+    "uniform_scale": 0.007582527461095232,
+    "reason": null,
+    "build_s": 1.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "7349": {
+   "category": "Microwave",
+   "kind": "close_door",
+   "pool": 52,
+   "draws": 1,
+   "cid": "objaverse_77be541856b64754b90fed35c33862a0",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_77be541856b64754b90fed35c33862a0",
+    "size": "photo_estimate",
+    "max_dim": 0.5,
+    "exported": true,
+    "uniform_scale": 0.6011763576281214,
+    "reason": null,
+    "build_s": 9.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "46847": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 502,
+   "draws": 1,
+   "cid": "45178",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "45178",
+    "size": "photo_estimate",
+    "max_dim": 0.8,
+    "exported": true,
+    "uniform_scale": 0.4967540229314076,
+    "reason": null,
+    "build_s": 189.9,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "45374": {
+   "category": "StorageFurniture",
+   "kind": "close_drawer",
+   "pool": 487,
+   "draws": 2,
+   "cid": "45779",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "45779",
+    "size": "photo_estimate",
+    "max_dim": 1.0,
+    "exported": true,
+    "uniform_scale": 0.5809370165514764,
+    "reason": null,
+    "build_s": 239.4,
+    "budget_s": 2500.0
+   },
+   "skipped": [
+    {
+     "cid": "47021",
+     "reason": "ValueError('decomposition_cascade_budget_exhausted')"
+    }
+   ]
+  },
+  "47669": {
+   "category": "StorageFurniture",
+   "kind": "close_door",
+   "pool": 484,
+   "draws": 1,
+   "cid": "objaverse_b9d5c1b5497a4395a9f13224307f20bc",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_b9d5c1b5497a4395a9f13224307f20bc",
+    "size": "photo_estimate",
+    "max_dim": 2.0,
+    "exported": true,
+    "uniform_scale": 0.01941747455848962,
+    "reason": null,
+    "build_s": 1.1,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "23372": {
+   "category": "Table",
+   "kind": "close_drawer",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_b4cb920d8f2e4dc9b714062577be81e0",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_b4cb920d8f2e4dc9b714062577be81e0",
+    "size": "photo_estimate",
+    "max_dim": 0.75,
+    "exported": true,
+    "uniform_scale": 0.21723527703207474,
+    "reason": null,
+    "build_s": 1.7,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "19825": {
+   "category": "Table",
+   "kind": "close_door",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_1a82e3c24bff4051bb61dd7f737fe22d",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_1a82e3c24bff4051bb61dd7f737fe22d",
+    "size": "photo_estimate",
+    "max_dim": 0.85,
+    "exported": true,
+    "uniform_scale": 0.09941520800501978,
+    "reason": null,
+    "build_s": 1.9,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "32086": {
+   "category": "Table",
+   "kind": "close_door",
+   "pool": 346,
+   "draws": 1,
+   "cid": "objaverse_db9344bf45ca434fbdf4dcefab54e5c2",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_db9344bf45ca434fbdf4dcefab54e5c2",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.06519662304842953,
+    "reason": null,
+    "build_s": 1.9,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "11231": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "10900",
+   "has_mechanism": true,
+   "outcome": "built",
+   "taken": {
+    "cid": "10900",
+    "size": "photo_estimate",
+    "max_dim": 1.2,
+    "exported": true,
+    "uniform_scale": 0.6607238229480394,
+    "reason": null,
+    "build_s": 126.3,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  },
+  "10638": {
+   "category": "Refrigerator",
+   "kind": "close_door",
+   "pool": 84,
+   "draws": 1,
+   "cid": "objaverse_f46ac1cabc404c54a86f15d4aeb58901",
+   "has_mechanism": false,
+   "outcome": "built",
+   "taken": {
+    "cid": "objaverse_f46ac1cabc404c54a86f15d4aeb58901",
+    "size": "photo_estimate",
+    "max_dim": 1.5,
+    "exported": true,
+    "uniform_scale": 0.15,
+    "reason": null,
+    "build_s": 1.0,
+    "budget_s": 2500.0
+   },
+   "skipped": []
+  }
+ }
+}

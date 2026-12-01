@@ -1,0 +1,19 @@
+{
+ "out": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/eval_dev",
+ "seed": 2800,
+ "episodes": 4,
+ "job": 2,
+ "budget": 1000,
+ "policies": {
+  "V1_s100": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/dev_V1_s100/checkpoint_manifest.json",
+  "V2_s100": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/dev_V2_s100/checkpoint_manifest.json"
+ },
+ "services_per_policy": 4,
+ "max_per_gpu": 3,
+ "gpus": [
+  0,
+  1,
+  2,
+  3
+ ]
+}

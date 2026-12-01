@@ -1,0 +1,18 @@
+{
+ "out": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/handover/eval_dev",
+ "seed": 3000,
+ "episodes": 4,
+ "job": 2,
+ "budget": 1000,
+ "policies": {
+  "handover_s100": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/handover_V1_s100/checkpoint_manifest.json"
+ },
+ "services_per_policy": 2,
+ "max_per_gpu": 2,
+ "gpus": [
+  0,
+  1,
+  2,
+  3
+ ]
+}

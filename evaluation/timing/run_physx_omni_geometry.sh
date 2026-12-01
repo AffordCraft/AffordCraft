@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Clean-GPU timing: PhysX-Omni geometry+export, one lane on one exclusive RTX PRO 6000 (the stage peaks at 91 GiB, it does
-# not fit in a 5090). The frozen geometry runner of the registered subset run (its code and workspace, the command of its
-# lane script) over physx-omni/lane-<k>: representation from native_representation/ (computed on 5090s by
-# run_physx_omni_representation.sh), output native_geometry/; geo.wall.json. usage: run_physx_omni_geometry.sh <lane> <gpu>
+# Clean-GPU timing (32-input run and 200-input timing run): PhysX-Omni geometry+export, one lane on one exclusive RTX PRO
+# 6000 (the stage peaks at 91 GiB, it does not fit in a 5090). The geometry runner of the registered subset run (its
+# code and workspace, the command of its lane script) over physx-omni/lane-<k>: representation from native_representation/
+# (computed on 5090s by run_physx_omni_representation.sh), output native_geometry/; geo.wall.json.
+# usage: run_physx_omni_geometry.sh <lane> <gpu>
 # environment: TIMING_ROOT, PHYSX_OMNI_GEO_PYTHON, PHYSX_OMNI_GEO_RUNNER (the registered geometry runner; its directory
-# goes on PYTHONPATH), PHYSX_OMNI_GEO_WORKSPACE (its workspace with the links checked below)
+# goes on PYTHONPATH), PHYSX_OMNI_GEO_WORKSPACE (its workspace with the links checked below), TIMING_GPU_RULE
+# (timing_common.sh)
 set -u
+source "$(dirname "$0")/timing_common.sh"
 LANE=$1; GPU=$2
 RT=${TIMING_ROOT:-${AFFORDCRAFT_RUNS:-runs}/clean_timing}
 OUT=$RT/physx-omni/lane-$LANE; REP=$OUT/native_representation; QUERY=$OUT/input_manifest.jsonl; TAG=cleanomni$LANE
@@ -18,8 +21,9 @@ for x in physx-omni dinov2-7764ea0f912e53c92e82eb78a2a1631e92725fc8 dinov2_vitl1
 done
 mkdir -p $OUT/tmp; cd $OUT
 exec >> $OUT/geometry.log 2>&1
-USED=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i $GPU | tr -d ' ')
-{ [ -n "$USED" ] && [ "$USED" -lt 1024 ]; } || { echo "$(date -Is) gpu $GPU in use (${USED} MiB): refused, clean timing needs an exclusive GPU"; exit 3; }
+timing_done $OUT/geo.wall.json && { echo "$(date -Is) lane $LANE already has a wall record"; exit 0; }
+timing_set_aside $OUT native_geometry
+timing_gpu_check $GPU || exit $?
 export PYTHONPATH=$(dirname $RUNNER) CUDA_VISIBLE_DEVICES=$GPU HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=4 TMPDIR=$OUT/tmp
 CMD="$PY $RUNNER --workspace $W --representation-root $REP --query-manifest $QUERY --output $OUT/native_geometry --resource-lock-tag $TAG"
 echo "$(date -Is) host=$(hostname) gpu=$GPU lane=$LANE runner_sha256=$(sha256sum $RUNNER | cut -c1-64) register"
@@ -30,3 +34,4 @@ $CMD; rc=$?
 t2=$(date +%s.%N)
 echo "{\"stage\": \"physx-omni geometry+export\", \"lane\": $LANE, \"gpu\": $GPU, \"host\": \"$(hostname)\", \"gpu_name\": \"$(nvidia-smi --query-gpu=name,driver_version --format=csv,noheader -i $GPU)\", \"registration_start_unix\": $t0, \"run_start_unix\": $t1, \"end_unix\": $t2, \"exit_code\": $rc}" > $OUT/geo.wall.json
 echo "$(date -Is) lane exit $rc"
+exit $rc

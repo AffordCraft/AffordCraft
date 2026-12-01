@@ -37,6 +37,7 @@
 
 ## 📰 News
 
+- **2026-12-01** — Added the code, records and data of the updated paper: task readiness of every method (human annotation with its items, images and labels, and an actuation test), the evaluation of the external methods with their native up axis, the selection study, the policy studies on unseen assets, held-out objects and stronger learners, and the conversion used in the real-robot experiments.
 - **2026-10-05** — The paper is on arXiv: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
 - **2026-09-29** — Released the code, the evaluation harness, the external baselines and the analysis scripts; the [project page](https://affordcraft.github.io/) is online.
 
@@ -48,15 +49,16 @@
 
 <p align="center"><em>AffordCraft builds a task-ready simulation asset from one RGB image and a task instruction by retrieval instead of generation: it locates the object and the part to operate, selects a matching entry from a library of articulated assets, fits it to the image while keeping its parts and joints intact, and accepts the result only if it passes a physical test in simulation.</em></p>
 
-> **Grounding → retrieval → selection → adaptation → physical gate.** A multimodal model (Qwen3-VL-8B-Instruct) turns the full image and the instruction into the object category, the part to operate, the action and the motion family. DINOv2 features rank rendered library entries into a pool of up to twenty candidates. The multimodal model checks each candidate's category, mechanism and subtype against its recorded parts and joints, or abstains. Adaptation scales and places the chosen entry without changing its bodies or joints. The asset is accepted only if it passes `Export ∧ Inertia ∧ Settle ∧ Support ∧ Joint(part, motion)` in Isaac Sim; a failed candidate may receive one repair, then the next eligible candidate is tried.
+> **Grounding → retrieval → selection → adaptation → physical gate.** A multimodal model (Qwen3-VL-8B-Instruct) turns the full image and the instruction into the object category, the part to operate, the action and the motion family. DINOv2 features rank rendered library entries into a pool of up to twenty candidates. The multimodal model checks each candidate's category, mechanism and subtype against its recorded parts and joints, or abstains. Adaptation scales and places the chosen entry without changing its bodies or joints. The asset is accepted only if it passes `Export ∧ Inertia ∧ Settle ∧ Support ∧ Joint` in Isaac Sim; a failed candidate may receive one repair, then the next eligible candidate is tried.
 
 - 🧩 **Retrieval instead of generation** — parts, joints and physical parameters are modeled and checked once, in the library; construction selects among them instead of estimating them for every image. The image encoder and the multimodal model can be exchanged, and the library grows by adding entries.
-- 📸 **Full image, no box or mask** — AffordCraft produces a physically valid asset for **1,703 of 2,000** photographs from 31 categories (85.15%); 1,132 of its accepted assets have a movable joint.
-- ⏱️ **Built once, reused** — because it reuses collision geometry built once for its library, AffordCraft needs 40 s per input at the median on one RTX 5090 and 0.8 GPU-minutes per valid asset. Five generative methods pass on at most 45% of the same photographs and, at the median, need 10 to 78 times our GPU time per valid asset.
-- 🧪 **One physical test for every method** — an asset counts only if it exports, carries valid inertia, settles under gravity, rests on real support and moves at the requested part. Seven external methods are scored by the same test, five of them on all 2,000 inputs.
+- 📸 **Full image, no box or mask** — AffordCraft produces a physically valid asset for **1,713 of 2,000** photographs from 31 categories (85.65%); 1,125 of its accepted assets have a movable joint.
+- ✅ **Task-ready, checked by annotators and an actuation test** — annotators who are not authors and an actuation test with a Franka arm in simulation check what the physical test does not: **53.5%** of the labeled inputs yield a task-ready asset of AffordCraft, against 27.5% for the next best method. The annotation items, the images shown to the annotators and all labels are in [`analysis/results/task_readiness/`](analysis/results/task_readiness/).
+- ⏱️ **Built once, reused** — with the collision geometry of its library built once and timed-out decompositions cached (the configuration of Table 1), AffordCraft needs 44 s per input at the median on one RTX 5090 and 0.86 GPU-minutes per valid asset. Five generative methods pass on at most 47% of the same photographs and need 6 to 97 times our median GPU time per valid asset; counting every timed input in full, AffordCraft needs 3.5 GPU-minutes per valid asset, against at least 5.4.
+- 🧪 **One physical test for every method** — an asset counts only if it exports, carries valid inertia, settles under gravity, rests on real support and keeps valid joints (an entry with a movable joint keeps at least one enabled). Seven external methods are scored by the same test, five of them on all 2,000 inputs.
 - 🏙️ **Cluttered images** — on 50 cluttered COCO images, 162 of 237 annotated objects pass the same physical test after automatic detection.
-- 📚 **Scales with the library** — growing the library from 141 to 11,372 entries needs no change to the method and raises category coverage from 46% to 100% and the share of selections with the requested label from 18% to 51%, while retrieval stays near 50 ms.
-- 🤖 **Assets for robot learning** — we build manipulation tasks from the constructed assets, with single objects and in composed scenes; policies trained on scripted demonstrations complete both kinds of tasks from initial states unseen in training.
+- 📚 **Scales with the library** — growing the library from 141 to 11,372 entries needs no change to the method and raises category coverage from 46% to 100% and the label agreement of category-blind top-1 retrievals from 18% to 51%, while retrieval stays near 50 ms.
+- 🤖 **Assets for robot learning** — we build manipulation tasks from the constructed assets, with single objects and in composed scenes; policies trained on scripted demonstrations complete both kinds in simulation from initial states unseen in training. On seven real objects, a Franka Research 3 arm runs the motions taken from our assets and succeeds in 15 of 21 runs with the assets as built and 18 of 21 with the assets scaled to the measured size.
 
 ## 🚀 Installation
 
@@ -98,18 +100,20 @@ export AFFORDCRAFT_RUNS=runs                                         # outputs
 **1. CPU checks** (no GPU, no Isaac Sim), in the runtime environment:
 
 ```bash
-python -m unittest discover -s tests    # 104 tests: contracts, geometry, decomposition cascade, detection rules, recovery, study variants
+python -m unittest discover -s tests    # 140 tests: contracts, geometry, decomposition cascade, detection rules, recovery, study variants, cached timeouts, selection checks, task verification
+python -m pytest realrobot/tests        # conversion of the real-robot experiments, on synthetic data (needs numpy and pytest; pytest is in none of the requirements files)
 ```
 
-Three of the tests use the Unix-only `fork` start method and `resource` module, so run them on Linux.
+Some of the unit tests use the Unix-only `fork` start method and `resource` module, so run them on Linux.
 
 **2. Rebuild the paper's tables and figures** from the recorded results in [`analysis/results/`](analysis/results/). The table generators need only the standard library; the figures need `requirements/analysis.txt`. Outputs go to `analysis/out/`.
 
 ```bash
-python analysis/tables/tables_comparison.py    # main comparison, resource and development tables
+python analysis/tables/tables_main.py          # main comparison (Table 1) and the resource table
 python analysis/tables/tables_ablation.py      # one-factor study with exact McNemar tests
+python analysis/tables/tables_task_ready.py    # task readiness of every method
 python analysis/figures/fig_time_to_pass.py    # accepted assets against the time budget per input
-python analysis/stats.py                       # self-check: Wilson interval of 1,703/2,000 and 26 McNemar p-values
+python analysis/stats.py                       # self-check of the statistics against recorded values
 ```
 
 **3. Full pipeline** (GPU, Isaac Sim 5.1, models and library in place; `$SELECTOR` is the selector interpreter):
@@ -122,7 +126,7 @@ $SELECTOR scripts/run_pipeline.py --calibration --limit 3 --inputs runs/inputs/s
     --index runs/index/dinov2 --output runs/calibration/pipeline --gpu 0
 ```
 
-Formal runs first check the physics services on seven known positive and negative controls, freeze the experiment definition (`scripts/freeze_experiment.py`), run in shards, and are merged and scored by `scripts/merge_shards.py` and `scripts/export_final_results.py`. [docs/running.md](docs/running.md) gives the exact commands for the single-object experiment, the one-factor study and the cluttered images.
+Formal runs first check the physics services on seven known positive and negative controls, freeze the experiment definition (`scripts/freeze_experiment.py`), run in shards, and are merged and scored by `scripts/merge_shards.py` and `scripts/export_final_results.py`. [docs/running.md](docs/running.md) gives the exact commands for the single-object experiment (including the configuration of Table 1), the one-factor study, the selection study and the cluttered images.
 
 ## 📚 Documentation
 
@@ -130,29 +134,40 @@ Formal runs first check the physics services on seven known positive and negativ
 | :-- | :-- |
 | [Setup](docs/setup.md) | The three environments, environment variables, model checkpoints and CPU checks |
 | [Data](docs/data.md) | Input manifests (Open Images, COCO), the library index and catalog schema, the nested libraries of the scaling study |
-| [Running](docs/running.md) | Commands for every experiment: visual index, inputs, calibration and freezing, single-object run, one-factor study, cluttered images |
+| [Running](docs/running.md) | Commands for the method's runs: visual index, inputs, calibration and freezing, single-object run (with the configuration of Table 1), one-factor study, selection study, cluttered images; pointers to the external methods, timing and the other studies |
 | [Provenance](docs/provenance.md) | How the published code relates to the frozen code of the paper's runs, with the sha256 of every original file |
 | [Scripts](scripts/README.md) | Entry points of the method and the interpreter each one needs |
-| [Evaluation](evaluation/README.md) | The common physical gate for external outputs (native and adapted), aggregation, clean-GPU timing, API cost |
+| [Evaluation](evaluation/README.md) | The common physical gate for external outputs (native and adapted), aggregation, evaluation with the native up axis, clean-GPU timing, API cost, task readiness |
 | [Physical gate for external outputs](evaluation/gate/README.md) | Scoring one external method's outputs with the frozen gate; the native-manifest contract |
+| [Task readiness: human annotation](evaluation/task_readiness/annotation/README.md) | Scoring of the human annotation; the items, the images shown to the annotators and the labels are in [`analysis/results/task_readiness/`](analysis/results/task_readiness/README.md) |
+| [Task readiness: actuation test](evaluation/task_readiness/actuation/README.md) | Tests in simulation whether the movable parts of every accepted asset move and can be opened and closed by an arm |
 | [Baselines](baselines/README.md) | Run wrappers, exporters and compatibility changes for the seven external image-to-asset methods |
-| [Policy learning](policy/README.md) | Single-asset and composed-scene manipulation studies with action heads on frozen OpenVLA-OFT features |
-| [Analysis](analysis/README.md) | Generators of every table and data figure, and the recorded result summaries they read |
+| [Policy learning](policy/README.md) | Single-asset and composed-scene manipulation studies with action heads on frozen OpenVLA-OFT features; studies on unseen library assets, held-out objects and stronger learners |
+| [Structure study](scripts/structure_study/README.md) | Structure of the selector's first choice on held-out objects |
+| [Real-robot conversion](realrobot/README.md) | From a delivered asset to the numbers a robot program needs to open a door or drawer or to pick the object up; the scaling rule |
+| [Analysis](analysis/README.md) | Generators of Tables 1 to 19 and the data figures, and the recorded results they read; the other appendix tables come from the summarizers of their studies |
+
+In these documents and in the code of `evaluation/` and `analysis/`, *the submission* and *submitted* refer to the first version of the paper ([arXiv:2610.06643v1](https://arxiv.org/abs/2610.06643v1)) and its results, and *the revised manuscript* to the current version.
 
 ## 🗂️ Repository Structure
 
 ```text
 AffordCraft/
 ├── affordcraft/       # method package: grounding and selection, retrieval index, adaptation, physical gate
-├── scripts/           # entry points: visual index, inputs, calibration, pipeline runs, shard merging, scoring
+├── scripts/           # entry points: visual index, inputs, calibration, pipeline runs, shard merging, scoring;
+│                      # structure_study/ (structure of the first choice on held-out objects)
 ├── tests/             # CPU unit tests of the method
 ├── data/
 │   ├── inputs/        # 2,000 single-object inputs, 200-input subset, 50 cluttered COCO images (public ids)
 │   └── library/       # library_index.csv: the 11,372 library entries
-├── evaluation/        # physical gate for external outputs, aggregation, clean-GPU timing, API cost
+├── evaluation/        # physical gate for external outputs, aggregation, up-axis re-evaluation, clean-GPU timing,
+│                      # API cost; task readiness (human annotation, actuation test)
 ├── baselines/         # run wrappers and exporters of the seven external image-to-asset methods
-├── policy/            # single-asset and composed-scene manipulation studies
-├── analysis/          # table and figure generators, recorded result summaries (results/)
+├── policy/            # single-asset and composed-scene manipulation studies; unseen library assets,
+│                      # held-out objects, stronger learners
+├── realrobot/         # conversion of a delivered asset into the numbers of the real-robot tasks, scaling rule
+├── analysis/          # table and figure generators, recorded result summaries (results/), and the human
+│                      # annotation of task readiness (results/task_readiness/): items, images, labels
 ├── docs/              # setup, data, running, provenance
 ├── requirements/      # pinned requirements of each environment
 └── assets/            # images used by this README
@@ -160,22 +175,22 @@ AffordCraft/
 
 ## 📊 Results
 
-Single-photograph construction from the full image (Table 1 of the paper, all columns except peak GPU memory). The export and gate columns are percentages of the *N* inputs. *Native*: passes the physical gate as delivered; *Adapted*: passes after our common physical adaptation; *Artic.*: accepted with a movable joint. The per-input columns come from a clean timing run on 32 subset inputs with one RTX 5090 per worker, AffordCraft with its library's collision geometry built once.
+Single-photograph construction from the full image (Table 1 of the paper). The export and gate columns are percentages of the *N* inputs. *Native*: passes the physical gate as delivered; *Adapted*: passes after our common physical adaptation; *Artic.*: accepted with a movable joint. *Corr.*, *Ready*: share of the 200 labeled inputs with a task-correct and a task-ready asset. The time and cost columns come from 200 timed inputs per method, every timed input counted: median and mean time per input, pass within five minutes, median GPU minutes per accepted and per task-ready asset (an estimate), and total GPU minutes per accepted asset over all timed inputs.
 
-| Method | *N* | Export | Native | Adapted | Artic. | Median time (s) | Pass in 5 min (%) | GPU min per pass |
-| :-- | --: | --: | --: | --: | --: | --: | --: | --: |
-| ***Generative reconstruction or mesh generation from one RGB image*** | | | | | | | | |
-| PhysX-Anything | 2,000 | 97.85 | 44.55 | 30.10 | 16.35 | 303.3 | 34.4 | 11.3 |
-| PhysX-Omni | 2,000 | 98.05 | 36.50 | 26.60 | 16.35 | 464.6 | 15.6 | 21.2 |
-| PAct | 2,000 | 94.60 | 23.70 | 16.80 | 14.65 | 108.8 | 15.6 | 7.7 |
-| PartCrafter | 2,000 | **99.95** | – | 6.10 | 0.00 | 230.0‡ | 3.1‡ | 62.8‡ |
-| TRELLIS.2 | 2,000 | 98.80 | – | 23.60 | 0.00 | 393.9‡ | 3.1‡ | 27.8‡ |
-| ***Library retrieval or general agent*** | | | | | | | | |
-| Articulate-Anything | 200 | 81.00 | – | **35.00** | 35.00 | 349.6‡§ | 16.0‡§ | 16.6‡§ |
-| GPT-6 Astra agent | 200 | 99.50 | 34.50 | 22.00 | 27.00 | 1423.0§ | 6.0§ | 68.7§ |
-| **AffordCraft (ours)** | 2,000 | 85.15 | **85.15** | – | **56.60** | **40.0** | **53.1** | **0.8** |
+| Method | *N* | Export | Native | Adapted | Artic. | Corr. | Ready | Median time (s) | Mean time (s) | Pass in 5 min (%) | GPU min per pass | GPU min per ready | GPU min per pass, total |
+| :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
+| ***Generative reconstruction or mesh generation from one RGB image*** | | | | | | | | | | | | | |
+| PhysX-Anything | 2,000 | 97.85 | 46.55 | 31.45 | 17.25 | 7.50 | 6.50 | 525.2 | 601.8 | 12.5 | 18.8 | 167.8 | 19.5 |
+| PhysX-Omni | 2,000 | 98.05 | 36.50 | 26.65 | 16.35 | 11.50 | 10.00 | 489.6 | 545.5 | 13.0 | 22.4 | 102.8 | 25.3 |
+| PAct | 2,000 | 94.60 | 26.40 | 17.60 | 16.20 | 2.50 | 2.51 | 79.7 | **90.2** | 28.0 | 5.0 | 61.4 | 5.4 |
+| PartCrafter | 2,000 | **99.95** | – | 6.10¶ | 0.00 | 3.00 | 3.00 | 304.4‡ | 345.7‡ | 6.5‡ | 83.2‡ | 194.1‡ | 76.8‡ |
+| TRELLIS.2 | 2,000 | 98.80 | – | 27.55 | 0.00 | 9.00 | 9.00 | 447.8‡ | 541.9‡ | 3.5‡ | 27.1‡ | 88.8‡ | 30.6‡ |
+| ***Library retrieval or general agent*** | | | | | | | | | | | | | |
+| Articulate-Anything | 200 | 81.00 | – | **35.00** | 35.00 | 28.00 | 16.50 | 409.9‡§ | 477.9‡§ | 16.0‡§ | 19.5‡§ | 41.4‡§ | 22.8‡§ |
+| GPT-6 Astra agent | 200 | 99.50 | 34.50 | 22.00 | 27.00 | 31.50 | 27.50 | 1423.0§ | 1935.0§ | 6.0§ | 68.7§ | 101.2§ | 93.5§ |
+| **AffordCraft (ours)** | 2,000 | 85.65 | **85.65** | – | **56.25** | **62.50** | **53.50** | **44.1** | 175.5 | **71.5** | **0.86** | **1.3** | **3.5** |
 
-<sub>‡ adapted path (no physical parameters); § timed in the method's own API run; – not applicable. The two API-based routes run on a registered 200-input subset that keeps every category. `python analysis/tables/tables_comparison.py` regenerates this table from `analysis/results/`.</sub>
+<sub>‡ adapted path; § own API run; ¶ separate free bodies (one rigid body: 25.45%); – not applicable. The two API-based routes run on a registered 200-input subset that keeps every category. `python analysis/tables/tables_main.py` regenerates this table from `analysis/results/`.</sub>
 
 ## 📝 Citation
 
@@ -201,4 +216,4 @@ For questions, please open an issue or email the corresponding author, [Yongchao
 
 ## ⚖️ License
 
-The code in this repository is released under the [MIT License](LICENSE). The input manifests and the library index only reference third-party collections (Open Images, COCO, PartNet-Mobility, Objaverse, Google Scanned Objects, YCB); their images and assets are not redistributed here and remain under their own licenses and terms. The external methods that the wrappers in [`baselines/`](baselines/) run are referenced, not copied, and keep their original licenses.
+The code in this repository is released under the [MIT License](LICENSE). The input manifests and the library index only reference third-party collections (Open Images, COCO, PartNet-Mobility, Objaverse, Google Scanned Objects, YCB), which remain under their own licenses and terms. The human annotation is the exception: the 200 photographs shown to the annotators, in [`analysis/results/task_readiness/media/photos/`](analysis/results/task_readiness/media/photos/), are Open Images works under CC BY 2.0, with license and source page in [`PHOTO_ATTRIBUTION.csv`](analysis/results/task_readiness/PHOTO_ATTRIBUTION.csv); the renderings and motion animations next to them show the evaluated assets. The external methods that the wrappers in [`baselines/`](baselines/) run are referenced, not copied, and keep their original licenses. `policy/stronger_learners/isaaclab_port/push/isaaclab.python.headless.physics.kit.in` is a variant of an [Isaac Lab](https://github.com/isaac-sim/IsaacLab) app file and stays under the Isaac Lab framework's BSD-3-Clause license.

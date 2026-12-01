@@ -2,6 +2,8 @@
 
 import time
 from .contracts import ConstructionPolicy, clean_model_input, semantic_eligible, fingerprint
+from .contracts import RETRIEVAL_ORDER_VARIANTS, task_verification
+from .mechanism import requirement, satisfies, summary
 
 
 class InfrastructureBlocked(RuntimeError):
@@ -114,17 +116,36 @@ class BudgetedConstruction:
                 if len(unique) == self.policy.candidates:
                     break
             result["candidate_pool_size"] = len(unique)
+            if self.policy.selection_checks:
+                result["retrieval_details"] = getattr(self.backend, "retrieval_details", None)
             result["ordered_candidate_pool"] = [
                 {
                     "candidate_id": c["candidate_id"],
                     "retrieval_score": c.get("retrieval_score"),
                     "category": c.get("category"),
+                    **({"category_original": c["category_original"]} if "category_original" in c else {}),
                 }
                 for c in unique
             ]
+            # Task verification (selection checks): the entry to be built must carry the part the instruction
+            # names; decline when no pooled entry does.
+            req = (
+                requirement(case.get("instruction"), getattr(self.backend, "mechanism_vocab", frozenset()))
+                if self.policy.selection_checks and task_verification(self.policy.variant)
+                else None
+            )
+            if self.policy.selection_checks:
+                result["task_requirement"] = req
+            mech_ok = {}
+            if req is not None:
+                mech_ok = {str(c["candidate_id"]): satisfies(c, req, self.policy) for c in unique}
+                result["pool_entries_with_required_mechanism"] = sum(v[0] for v in mech_ok.values())
+                if not result["pool_entries_with_required_mechanism"]:
+                    result["failure_reason"] = "required_mechanism_not_in_candidate_pool"
+                    return result
             for offset in range(0, len(unique), self.policy.batch_size):
                 batch = unique[offset : offset + self.policy.batch_size]
-                if self.policy.variant == "without_multimodal_selection":
+                if self.policy.variant in RETRIEVAL_ORDER_VARIANTS:
                     # Retrieval order stands in for selection: every candidate is eligible, no model call.
                     assessments = [
                         {
@@ -142,7 +163,17 @@ class BudgetedConstruction:
                         {"phase": "multimodal_ranking", "runtime_seconds": 0.0, "timing_status": "skipped_by_variant"}
                     )
                 else:
-                    assessments = measured("multimodal_ranking", self.backend.rank, safe, grounding, batch)
+                    assessments = measured(
+                        "multimodal_ranking",
+                        self.backend.rank,
+                        safe,
+                        grounding,
+                        (
+                            [{**c, "movable_parts": summary(c, self.policy)} for c in batch]
+                            if self.policy.selection_checks
+                            else batch
+                        ),
+                    )
                 assessments, normalization = normalize_assessments(assessments, batch)
                 if normalization["normalized"]:
                     result.setdefault("selector_normalizations", []).append({"batch_offset": offset, **normalization})
@@ -155,6 +186,18 @@ class BudgetedConstruction:
                         entry["status"] = "semantic_rejection"
                         entry["seconds"] = time.perf_counter() - t
                         continue
+                    if req is not None and not mech_ok[str(assessment["candidate_id"])][0]:
+                        entry["status"] = "task_requirement_unmet"
+                        entry["mechanism_check"] = mech_ok[str(assessment["candidate_id"])][1]
+                        entry["seconds"] = time.perf_counter() - t
+                        continue
+                    if req is not None:
+                        entry["mechanism_check"] = mech_ok[str(assessment["candidate_id"])][1]
+                    if self.policy.selection_checks and time.perf_counter() - start > self.policy.time_budget_seconds:
+                        entry["status"] = "time_budget_exhausted"
+                        entry["seconds"] = time.perf_counter() - t
+                        result["failure_reason"] = "time_budget_exhausted"
+                        return result
                     asset = measured(
                         "asset_construction", self.backend.build, safe, grounding, by_id[assessment["candidate_id"]]
                     )

@@ -34,6 +34,16 @@ copies the prompt and action contracts from `single_asset/configs/training_confi
    (dataset, feature cache, bootstrap head) -> DAgger round 1 -> training round 1 -> evaluation -> DAgger round 2 ->
    training round 2 -> evaluation -> failure-mode analysis. See `scenes/README.md`.
 
+## Additional policy studies
+
+Appendix "Additional policy studies"; each folder has its own README with design, commands, inputs and provenance.
+
+| Folder | Question | Paper |
+|---|---|---|
+| `unseen_assets/` | Does a head trained on more of the method's assets succeed on library assets it never saw, and does it matter that the method chose the training assets? | Tables `k-unseen`, `k-heads` |
+| `heldout_objects/` | On objects outside the library, does a head trained on the method's asset (built from a photograph of the object) beat one trained on a random library entry of the same category, or on an external method's asset? | Tables `l-heldout`, `l-errors` |
+| `stronger_learners/` | Learners stronger than the frozen-backbone head (PPO in an Isaac Lab port of the tasks, LoRA fine-tuning of the backbone) on the same tasks and success rules | Tables `ppo`, `lora` |
+
 ## Environment
 
 `AFFORDCRAFT_RUNS` (run root), `AFFORDCRAFT_ISAAC_PYTHON` (Isaac Sim python: 5.1 for the scenes; the registered

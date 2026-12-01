@@ -21,6 +21,11 @@ python scripts/prepare_inputs.py single --open-images /datasets/openimages_v7 --
 python scripts/prepare_inputs.py subset --single runs/inputs/single_inputs.json --output runs/inputs/subset_200.json
 python scripts/prepare_inputs.py category --single runs/inputs/single_inputs.json --output runs/inputs/category_548.json
 python scripts/prepare_inputs.py cluttered --coco /datasets/coco/val2017 --output runs/inputs/scenes
+# selection study: the 118 inputs of the subset with a named part, as listed and with the part phrase reworded
+python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list specified \
+    --output runs/inputs/part_specified_118.json
+python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list reworded \
+    --output runs/inputs/part_reworded_118.json
 ```
 
 ## 3. Calibration and freezing
@@ -85,6 +90,29 @@ python scripts/export_final_results.py --run runs/exp1/merged --inputs runs/inpu
 
 Merging the paper's 40 shards this way reproduces its per-case records exactly (1,703 of 2,000 pass).
 
+### Configuration of Table 1 (cached timeouts)
+
+The AffordCraft row of Table 1 is a second complete run on the same 2,000 inputs in which a decomposition level that
+times out is cached as a timeout record (`--cache-timed-out-levels`; `docs/provenance.md`, Configurations). It started
+from the geometry cache of the run above plus 687 timeout records derived from the decomposition logs of the timing
+run, and ran one input per shard:
+
+```bash
+python scripts/install_timeout_records.py --cache runs/geometry_cache
+python scripts/freeze_experiment.py --inputs runs/inputs/single_inputs.json --cache-timed-out-levels \
+    --shard-count 2000 --output runs/definitions/exp1-cached.json --physics-controls ... --fixtures ... \
+    --pipeline-calibration ...
+for k in $(seq 0 1999); do
+  $SELECTOR scripts/run_pipeline.py --inputs runs/inputs/single_inputs.json --index runs/index/dinov2 \
+      --freeze runs/definitions/exp1-cached.json --shard-index $k --shard-count 2000 --gpu 0 \
+      --geometry-cache runs/geometry_cache --output runs/exp1-cached/shard-$k
+done
+```
+
+Unlike a cached decomposition, a timeout record can change a verdict: the level is not tried again under the same or
+a shorter cap. In the paper's run 1,713 of the 2,000 inputs pass; its per-input records are
+`analysis/results/campaign_cached_timeouts/per_input.jsonl`.
+
 ## 5. One-factor study
 
 Each condition removes or replaces one component (`affordcraft.contracts.VARIANTS`): `full`, `encoder_replacement`,
@@ -112,6 +140,37 @@ done
 The gate scores physics, not identity: `analysis/ablation_task_fidelity.py` counts an input as correct only when it passes
 with an asset of the requested category, and `analysis/tables/tables_ablation.py` writes Table 2 with exact McNemar
 tests on the paired inputs.
+
+### Selection study (selection checks)
+
+The selection study runs with `--selection-checks` (`docs/provenance.md`, Configurations): an instruction that names
+a part requires a candidate with that part and motion (task verification; an input whose pool has none ends with
+`required_mechanism_not_in_candidate_pool`), the selector sees each candidate's movable parts, and an input stops when
+1,800 s have passed before its next build. Its settings and conditions:
+
+| Setting | Inputs | Conditions |
+|---|---|---|
+| Category only | `subset_200.json` | `full`, `without_task_condition`, `without_multimodal_selection`, `category_retrieval_uninformed_selector`, `category_blind_instructed_selector`, `category_blind_retrieval_order`, `category_blind_image_only_selector` |
+| Shuffled labels | `subset_200.json` | `label_noise_30`, `label_noise_30_retrieval_order`, `label_noise_30_seed2`, `label_noise_30_seed2_retrieval_order` |
+| Part specified | `part_specified_118.json` | `full`, `without_multimodal_selection`, `retrieval_order_verified`, `without_task_verification` |
+| Part reworded | `part_reworded_118.json` | `full`, `retrieval_order_verified` |
+| Mechanism removed | `part_specified_118.json` | `mechanism_removed`, `mechanism_removed_retrieval_order`, `mechanism_removed_retrieval_order_verified`, `mechanism_removed_without_task_verification` |
+
+```bash
+inputs=runs/inputs/part_specified_118.json; v=mechanism_removed      # one condition of one setting
+python scripts/freeze_experiment.py --inputs $inputs --variant $v --selection-checks --shard-count 4 \
+    --output runs/definitions/selection-$v.json --physics-controls ... --fixtures ... --pipeline-calibration ...
+for k in 0 1 2 3; do
+  $SELECTOR scripts/run_pipeline.py --inputs $inputs --index runs/index/dinov2 \
+      --freeze runs/definitions/selection-$v.json --shard-index $k --shard-count 4 --gpu 0 \
+      --geometry-cache runs/geometry_cache --output runs/selection/$v/shard-$k
+done
+```
+
+The shuffled-label conditions relabel about 30% of the indexed entries with a visually close category (3,421 and
+3,317 of 11,351 for the two seeds; `analysis/results/selection_study/label_shuffle_seed*.json`); the mechanism-removed conditions remove every moving
+entry of the requested category from the library. The per-input outcomes of every run are
+`analysis/results/selection_study/cases.jsonl`.
 
 ## 6. Cluttered images (50 COCO images, 237 reference objects)
 
@@ -146,5 +205,13 @@ bound in a repetition loop; the second pass re-detected only those images (`--re
 - External image-to-asset routes: `baselines/` (running each method under the full-RGB protocol and exporting its
   native manifest) and `evaluation/` (the common physical gate in the native and adapted conditions, aggregation,
   clean-GPU timing, API cost).
-- Composed scenes and single-asset tasks with trained action heads: `policy/`.
-- Every table and data figure of the paper: `analysis/`.
+- External methods with their native up axis (PAct, TRELLIS.2, PartCrafter): `evaluation/gate/regate_upright.py` and
+  `evaluation/aggregate/regate_collect.py` (`evaluation/aggregate/counting_rules.md`).
+- Task readiness: `evaluation/task_readiness/annotation/` (protocol and scoring of the human annotation) and
+  `evaluation/task_readiness/actuation/` (two-stage actuation test in Isaac Sim; records in
+  `analysis/results/actuation/`).
+- Composed scenes and single-asset tasks with trained action heads: `policy/`; the additional policy studies:
+  `policy/unseen_assets/`, `policy/heldout_objects/`, `policy/stronger_learners/`.
+- Structure of the first choice on held-out objects: `scripts/structure_study/`.
+- Real-robot tasks: `realrobot/` (task numbers from a delivered asset, scaling rule).
+- Tables 1 to 19 and the data figures of the paper: `analysis/` (the other appendix tables: see its README).

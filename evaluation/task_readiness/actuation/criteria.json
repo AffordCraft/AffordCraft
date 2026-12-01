@@ -1,0 +1,133 @@
+{
+ "name": "actuation test: thresholds and rules",
+ "stage1_joint": {
+  "tested": "every enabled revolute or prismatic joint, at most 32 per asset (largest moving part first); revolute joints with a range over 360 deg or without limits are driven within +-90 deg of the start",
+  "degenerate_range": "range < 0.5 deg (revolute) or < 0.5 mm (prismatic): not driven; excluded from the all-joints rule, counts as not moving when it is a reference-part joint",
+  "moves": "status ok (finite, no explosion, no timeout) and sweep_fraction >= 0.80 and grounded-side drift <= 0.05 m and <= 5 deg during its stroke",
+  "clean": "moves and new interpenetration of the moving part with the rest of the asset <= 0.02 m on every stroke",
+  "stroke_enough": "swept >= 30 deg (revolute) or >= 0.05 m (prismatic)",
+  "sweep_fraction": "(upper hold position - lower hold position) / limit range",
+  "time_limit": "900 s per asset; a joint still being driven then ends the test of the asset (status timeout)",
+  "thresholds": {
+   "sweep_fraction_min": 0.8,
+   "grounded_drift_m_max": 0.05,
+   "grounded_drift_deg_max": 5.0,
+   "new_interpenetration_m_max": 0.02,
+   "stroke_revolute_deg_min": 30.0,
+   "stroke_prismatic_m_min": 0.05
+  }
+ },
+ "reference_part": {
+  "photo_inputs": "the adjudicated photograph label of the human annotation: target visible and of the category, part not 'none'; the part value (door, drawer, lid, screen, sash, button, knob, wheel, handle, or the free text of 'other') is the reference part. Inputs labelled 'none' are outside the reference-part population.",
+  "instruction_inputs": "inputs with a part-specified instruction: the part the instruction names (its primary part and motion), for every configuration",
+  "joints_ours": "AffordCraft assets (PartNet-Mobility entries, every configuration): joints whose child link carries a PartNet semantic label (catalog.json semantic_parts, joint_semantic hinge or slider) with a word in the reference part's word set. Label words: words() of affordcraft/mechanism.py (lower case, plural s stripped, the method's synonym and generic-word tables). Word set of an annotation option: part_option_words; of the free text of 'other' and of an instruction part: words() of the text.",
+  "joints_external": "the joint id(s) the annotators pick on the asset page for 'which coloured part is the [part]'; none picked = the asset has no such part",
+  "cross_check_ours": "the annotators' joint-id answer on our assets, reported next to the PartNet-label mapping",
+  "part_option_words": {
+   "door": [
+    "door"
+   ],
+   "drawer": [
+    "drawer"
+   ],
+   "lid": [
+    "lid"
+   ],
+   "screen": [
+    "screen"
+   ],
+   "sash": [
+    "window"
+   ],
+   "button": [
+    "button",
+    "key"
+   ],
+   "knob": [
+    "knob"
+   ],
+   "wheel": [
+    "wheel"
+   ],
+   "handle": [
+    "handle"
+   ]
+  }
+ },
+ "stage1_metrics": {
+  "main_reference_part_moves": "at least one joint of the reference part moves",
+  "reference_part_moves_clean": "at least one joint of the reference part is clean",
+  "reference_part_moves_stroke": "at least one joint of the reference part is clean and stroke_enough (reported for the large parts: door, drawer, lid, screen, sash, wheel, seat)",
+  "reference_part_moves_motion": "at least one joint of the reference part moves and has the reference motion type (only when the reference motion is revolute or prismatic)",
+  "secondary_all_joints": "every tested non-degenerate joint moves (at least one such joint); and clean; and the main joint (largest moving part) stroke_enough",
+  "secondary_main_joint_only": "the main joint moves",
+  "secondary_ignore_base": "every tested non-degenerate joint is finite and swept >= 0.80, whatever the base did",
+  "sweeps": {
+   "sweep_fraction_min": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+   ],
+   "new_interpenetration_m_max": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+   ]
+  }
+ },
+ "stage2": {
+  "name": "opening and closing with the gripper attached to the handle by a ball joint (no grasp; free-standing assets held at their start pose)",
+  "tested_joints": "every joint that moves in stage 1, has finite limits (not continuous, range <= 360 deg) and an opening stroke >= 20 deg or >= 0.05 m. The opening stroke is the distance from the joint's rest position to its opening-side limit (the limit farther from the rest position); a rest position within 0.5 deg / 1 mm of a limit (the settling noise) counts as at that limit, and the opening stroke is then compared with 20 deg / 0.05 m with a margin of 1e-6 (rad / m) for floating-point rounding. Eligibility is decided once, at job selection, from the rest position settled in stage 1; stage 2 does not check it again and tests the joint from its own settled start over the stroke left to the opening-side limit (see stroke). At most 6 joints per asset, largest moving part first.",
+  "stroke": "measured from the settled start of stage 2 to the opening-side limit (the opening stroke left), then capped: prismatic min(opening stroke left, 0.40 m); revolute min(opening stroke left, 90 deg, 0.40 m / r), r = distance of the handle point from the hinge axis. The hand travels at most 0.40 m along the opening path for every joint type, as for drawers.",
+  "success": "opens to >= 0.80 of the stroke and closes back to <= 0.20 of it, in any of up to 3 counted attempts (stances)",
+  "reference_part_metric": "inputs whose reference part is door, drawer, lid, screen or sash: success on at least one joint of the reference part; a reference part without a tested joint counts as failure, with the reason (part missing, does not move in stage 1, stroke < 20 deg / 5 cm)",
+  "secondary": "the main joint (largest moving part), per asset",
+  "not_claimed": "grasping, manipulation performance, unsupported free objects",
+  "outcomes": "success; did_not_open (opens < 0.80 of the stroke); did_not_close (opens >= 0.80, does not return to <= 0.20); sim_diverged (the joint position becomes non-finite: the simulation diverged; its own outcome, counted as not successful); no_reachable_placement (no stance passes the stance rule); no_valid_start (the gripper point was off the handle after the settle at every stance found). A record's status ok only means that an attempt ran; the result is its success field. Not counted: infrastructure errors; a joint whose opening stroke is below 20 deg / 5 cm (status stroke_too_small) is not tested.",
+  "stance": "candidate stances: approach directions in a fixed order, then distances, heights, lateral offsets and hand orientations; at most one stance per direction. A stance is used when IK reaches the handle at the start, middle and end of the opening path and, in each of these three arm configurations, no arm link (panda_link0 to panda_link7) intersects the asset's collision shapes: Lula's Franka collision spheres against the convex hulls of the asset's collision meshes (the shapes the simulation uses), the moving part placed at that point of its path. The hand and fingers are attached to the handle and do not collide with the asset.",
+  "stance_search_cap": "at most 2,000 IK checks per joint in the stance search",
+  "start_off_handle": "after the reset with the hand attached the robot settles for 0.5 s; when the gripper point is then more than 0.02 m from the handle the attempt is not counted and the next stance is searched. At most 3 counted attempts per joint.",
+  "time_limit": "900 s per joint (stance search and attempts)",
+  "path_following": "the hand target advances one step (2 deg / 0.012 m) along the joint's path when the gripper point is within min(0.02 m, 0.2 r) of it (prismatic: 0.02 m) and the joint is within two steps of the path point, or after 4 control periods (0.1 s each) without both. A phase ends at the path end when both hold, or after 300 control periods. The arm moves at most 0.06 rad per joint and control period towards the IK solution.",
+  "thresholds": {
+   "opening_stroke_revolute_deg_min": 20.0,
+   "opening_stroke_prismatic_m_min": 0.05,
+   "rest_at_limit_revolute_deg": 0.5,
+   "rest_at_limit_prismatic_m": 0.001,
+   "threshold_margin": 1e-06,
+   "joints_per_asset_max": 6,
+   "stroke_revolute_deg_max": 90.0,
+   "stroke_prismatic_m_max": 0.4,
+   "hand_travel_m_max": 0.4,
+   "open_fraction_min": 0.8,
+   "remaining_after_close_max": 0.2,
+   "counted_attempts_max": 3,
+   "ik_checks_max": 2000,
+   "settle_s": 0.5,
+   "gripper_off_handle_m_max": 0.02,
+   "path_step_revolute_deg": 2.0,
+   "path_step_prismatic_m": 0.012,
+   "position_tolerance_m": 0.02,
+   "position_tolerance_radius_fraction": 0.2,
+   "joint_lag_steps_max": 2,
+   "control_period_s": 0.1,
+   "control_periods_without_progress": 4,
+   "control_periods_per_phase_max": 300,
+   "arm_joint_step_rad_max": 0.06,
+   "time_limit_s": 900.0
+  }
+ },
+ "reporting": {
+  "denominators": "per method: assets tested; per input: the method's input set (2,000, or the 200-input subset for GPT-6 Astra agent and Articulate-Anything, paired with our 200-subset rows)",
+  "not_tested": "accepted assets whose USD file was not available are 'not tested': in neither numerator nor denominator; coverage table by category and joint type",
+  "tuning_assets": "every number with and without the tuning assets (the assets the thresholds and the protocol of a stage were set on: 160 for stage 1, 45 for stage 2)",
+  "intervals": "Wilson 95%",
+  "hinge_side_and_direction": "not judged by the actuation test; from the structure and motion items of the human annotation",
+  "reference_part_door_handles": "ours: a joint that the annotators' joint-id answer on our asset does not name as the reference part (for instance a door handle that PartNet labels rotation_door) is left out of the reference-part metric",
+  "search_cap": "next to the main numbers (2,000 IK checks): every joint whose stance search found no stance within 2,000 IK checks is searched again with the same candidate order up to 10,000 IK checks and, when a stance is found, tested by the same rules"
+ }
+}

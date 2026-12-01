@@ -3,7 +3,7 @@
 executed setup; copying the wrapper code of every registered run into <run root>/<method>/code is described in
 README.md). Files are written once ('x' / exist_ok=False); a lane manifest that exists must match exactly.
   lanes <method dir> <n_lanes> [--no-write]
-      <method dir>/lane-<k>/input_manifest.jsonl = the frozen 2,000-input manifest rows (unchanged) of the sample inputs
+      <method dir>/lane-<k>/input_manifest.jsonl = the 2,000-input manifest rows (unchanged) of the sample inputs
       whose sample index i has i % n_lanes == k, in sample order; <method dir>/lane_assignment.json. Lanes used in the
       paper's run: PhysX-Omni 4, PhysX-Anything 4, PAct 4 (--no-write: its lane runner writes its own lane manifests from
       the same rule), TRELLIS.2 2, PartCrafter 2.
@@ -13,17 +13,18 @@ README.md). Files are written once ('x' / exist_ok=False); a lane manifest that 
       runner code/run_partcrafter_lane.py with vlm_task replaced by the replay below, nothing else changed. The GPU
       stages (background removal, generation, export, render) are measured on the clean GPU, the VLM stage is the
       recorded API latency; no network call is made.
-Run root layout: <run root>/inputs/{sample32.json, input_manifest.jsonl (frozen 2,000-input manifest)}.
+Run root layout: <run root>/inputs/{sample32.json, input_manifest.jsonl (the 2,000-input manifest)}.
 usage: setup_timing_run.py [--root <run root>] lanes <method dir> <n> | partcrafter-replay <registered run> <method dir>
+The 200-input timing run uses both parts through make_timing_run.py (SAMPLE_FILE = sample.json, N_SAMPLE = 200).
 """
-import argparse, sys, os, json, hashlib, datetime, glob, socket
+import argparse, os, json, hashlib, datetime, glob, socket
 
 P = os.environ.get("AFFORDCRAFT_PROJECT_ROOT", "workspace")  # image paths of the manifest are relative to it
 RT = os.path.join(os.environ.get("AFFORDCRAFT_RUNS", "runs"), "clean_timing")
-FULL_SHA = (
-    "139981fed148e2875f0e43a3d6e1cd30736d1db3088e4303b80d7a2f5d85a0df"  # frozen 2,000-input manifest of the paper
-)
+FULL_SHA = "139981fed148e2875f0e43a3d6e1cd30736d1db3088e4303b80d7a2f5d85a0df"  # 2,000-input manifest of the paper
 SAMPLE_SHA = "c4a2d8bfac3c166ad62a440fd3a09206f912401fc8591ca62ddcafc4da6d33c4"  # sample32.json of the paper's run
+SAMPLE_FILE = "sample32.json"  # the run's sample in <run root>/inputs/
+N_SAMPLE = 32
 INPUT_SET = (
     "clean_timing_sample32: the first 32 inputs of the registered 200-input subset in sha256(input_id) "
     "order, kept in subset order (inputs/sample32.json)"
@@ -53,8 +54,8 @@ def dump_x(p, obj):
 
 def lanes(mdir, n, write=True):
     FULL = RT + "/inputs/input_manifest.jsonl"
-    SAMPLE = RT + "/inputs/sample32.json"
-    assert sha(FULL) == FULL_SHA, "frozen manifest drift"
+    SAMPLE = RT + "/inputs/" + SAMPLE_FILE
+    assert sha(FULL) == FULL_SHA, "manifest drift"
     assert sha(SAMPLE) == SAMPLE_SHA, "sample drift"
     man = {}
     for l in open(FULL):
@@ -62,7 +63,7 @@ def lanes(mdir, n, write=True):
             r = json.loads(l)
             man[r["source_id"]] = r
     sample = json.load(open(SAMPLE))["inputs"]
-    assert len(sample) == 32
+    assert len(sample) == N_SAMPLE
     part = {k: [] for k in range(n)}
     for i, c in enumerate(sample):
         r = man[c["input_id"]]
@@ -124,7 +125,7 @@ REPLAY_TASK = '''    REPLAY = json.load(open(os.path.join(root, "replay_table.js
 
 
 def partcrafter_replay(src, m):
-    SAMPLE = RT + "/inputs/sample32.json"
+    SAMPLE = RT + "/inputs/" + SAMPLE_FILE
     s = open(m + "/code/run_partcrafter_lane.py").read()
     a, b = s.index("    def vlm_task(row):"), s.index("    pool = ThreadPoolExecutor(")
     with open(m + "/code/run_partcrafter_lane_replay.py", "x") as f:

@@ -1,0 +1,868 @@
+{
+ "description": "Unseen library assets: every head with its training demonstrations and successes in 180 evaluation episodes (60 held-out assets x 3 seeds); by_type for the heads with per-episode records. Intervals in percent: Wilson, and from resampling assets (2,000 resamples).",
+ "per_type_episodes": {
+  "close_door": 81,
+  "close_drawer": 63,
+  "push_region": 36
+ },
+ "primary_top_minus_n1": {
+  "estimate": 0.1778,
+  "a": 0.4648,
+  "b": 0.287,
+  "ci95": [
+   0.1185,
+   0.237
+  ],
+  "p_sign_flip": 0.0001,
+  "assets": 60
+ },
+ "control_by_type_pooled": {
+  "1": {
+   "close_door": "70/243",
+   "close_drawer": "60/189",
+   "push_region": "34/108"
+  },
+  "5": {
+   "close_door": "66/243",
+   "close_drawer": "97/189",
+   "push_region": "56/108"
+  },
+  "10": {
+   "close_door": "97/243",
+   "close_drawer": "110/189",
+   "push_region": "69/108"
+  },
+  "20": {
+   "close_door": "82/243",
+   "close_drawer": "119/189",
+   "push_region": "51/108"
+  },
+  "40": {
+   "close_door": "91/243",
+   "close_drawer": "122/189",
+   "push_region": "54/108"
+  }
+ },
+ "affordcraft_minus_control": {
+  "1": {
+   "difference_pp": -1.7,
+   "ci95_pp": [
+    -7.8,
+    4.3
+   ],
+   "p_sign_flip_2000": 0.642
+  },
+  "5": {
+   "difference_pp": 3.9,
+   "ci95_pp": [
+    -4.1,
+    11.3
+   ],
+   "p_sign_flip_2000": 0.341
+  },
+  "10": {
+   "difference_pp": -3.5,
+   "ci95_pp": [
+    -11.1,
+    4.1
+   ],
+   "p_sign_flip_2000": 0.37
+  },
+  "20": {
+   "difference_pp": 3.7,
+   "ci95_pp": [
+    -3.0,
+    10.6
+   ],
+   "p_sign_flip_2000": 0.347
+  },
+  "40": {
+   "difference_pp": -3.0,
+   "ci95_pp": [
+    -9.1,
+    2.8
+   ],
+   "p_sign_flip_2000": 0.366,
+   "primary_10000_flips": {
+    "p": 0.3565,
+    "holm_p": 0.3565
+   }
+  }
+ },
+ "heads": [
+  {
+   "head": "p_d0_n1",
+   "group": "affordcraft",
+   "draw": 0,
+   "n_assets": 1,
+   "demonstrations": 360,
+   "successes": 59,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    26.3,
+    39.9
+   ],
+   "asset_resampling95_percent": [
+    22.2,
+    43.3
+   ],
+   "by_type": {
+    "close_door": "5/81",
+    "close_drawer": "33/63",
+    "push_region": "21/36"
+   },
+   "all_heldout_rate": 0.285
+  },
+  {
+   "head": "p_d1_n1",
+   "group": "affordcraft",
+   "draw": 1,
+   "n_assets": 1,
+   "demonstrations": 334,
+   "successes": 41,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    17.3,
+    29.4
+   ],
+   "asset_resampling95_percent": [
+    14.4,
+    31.1
+   ],
+   "by_type": {
+    "close_door": "11/81",
+    "close_drawer": "16/63",
+    "push_region": "14/36"
+   },
+   "all_heldout_rate": 0.1981
+  },
+  {
+   "head": "p_d2_n1",
+   "group": "affordcraft",
+   "draw": 2,
+   "n_assets": 1,
+   "demonstrations": 334,
+   "successes": 55,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    24.3,
+    37.6
+   ],
+   "asset_resampling95_percent": [
+    22.8,
+    38.3
+   ],
+   "by_type": {
+    "close_door": "23/81",
+    "close_drawer": "18/63",
+    "push_region": "14/36"
+   },
+   "all_heldout_rate": 0.2657
+  },
+  {
+   "head": "p_d0_n5",
+   "group": "affordcraft",
+   "draw": 0,
+   "n_assets": 5,
+   "demonstrations": 360,
+   "successes": 74,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    34.2,
+    48.4
+   ],
+   "asset_resampling95_percent": [
+    30.0,
+    52.2
+   ],
+   "by_type": {
+    "close_door": "23/81",
+    "close_drawer": "37/63",
+    "push_region": "14/36"
+   },
+   "all_heldout_rate": 0.3575
+  },
+  {
+   "head": "p_d1_n5",
+   "group": "affordcraft",
+   "draw": 1,
+   "n_assets": 5,
+   "demonstrations": 360,
+   "successes": 99,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    47.7,
+    62.1
+   ],
+   "asset_resampling95_percent": [
+    45.6,
+    63.9
+   ],
+   "by_type": {
+    "close_door": "34/81",
+    "close_drawer": "46/63",
+    "push_region": "19/36"
+   },
+   "all_heldout_rate": 0.4783
+  },
+  {
+   "head": "p_d2_n5",
+   "group": "affordcraft",
+   "draw": 2,
+   "n_assets": 5,
+   "demonstrations": 355,
+   "successes": 67,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    30.5,
+    44.5
+   ],
+   "asset_resampling95_percent": [
+    27.2,
+    46.7
+   ],
+   "by_type": {
+    "close_door": "10/81",
+    "close_drawer": "37/63",
+    "push_region": "20/36"
+   },
+   "all_heldout_rate": 0.3237
+  },
+  {
+   "head": "p_d0_n10",
+   "group": "affordcraft",
+   "draw": 0,
+   "n_assets": 10,
+   "demonstrations": 356,
+   "successes": 82,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    38.5,
+    52.8
+   ],
+   "asset_resampling95_percent": [
+    35.0,
+    56.1
+   ],
+   "by_type": {
+    "close_door": "16/81",
+    "close_drawer": "43/63",
+    "push_region": "23/36"
+   },
+   "all_heldout_rate": 0.3961
+  },
+  {
+   "head": "p_d1_n10",
+   "group": "affordcraft",
+   "draw": 1,
+   "n_assets": 10,
+   "demonstrations": 356,
+   "successes": 100,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    48.3,
+    62.6
+   ],
+   "asset_resampling95_percent": [
+    45.6,
+    65.0
+   ],
+   "by_type": {
+    "close_door": "41/81",
+    "close_drawer": "37/63",
+    "push_region": "22/36"
+   },
+   "all_heldout_rate": 0.4831
+  },
+  {
+   "head": "p_d2_n10",
+   "group": "affordcraft",
+   "draw": 2,
+   "n_assets": 10,
+   "demonstrations": 360,
+   "successes": 75,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    34.7,
+    49.0
+   ],
+   "asset_resampling95_percent": [
+    31.7,
+    51.7
+   ],
+   "by_type": {
+    "close_door": "24/81",
+    "close_drawer": "33/63",
+    "push_region": "18/36"
+   },
+   "all_heldout_rate": 0.3623
+  },
+  {
+   "head": "p_d0_n20",
+   "group": "affordcraft",
+   "draw": 0,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 94,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    45.0,
+    59.4
+   ],
+   "asset_resampling95_percent": [
+    41.1,
+    62.8
+   ],
+   "by_type": {
+    "close_door": "29/81",
+    "close_drawer": "47/63",
+    "push_region": "18/36"
+   },
+   "all_heldout_rate": 0.4541
+  },
+  {
+   "head": "p_d1_n20",
+   "group": "affordcraft",
+   "draw": 1,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 92,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    43.9,
+    58.3
+   ],
+   "asset_resampling95_percent": [
+    42.2,
+    60.0
+   ],
+   "by_type": {
+    "close_door": "32/81",
+    "close_drawer": "39/63",
+    "push_region": "21/36"
+   },
+   "all_heldout_rate": 0.4444
+  },
+  {
+   "head": "p_d2_n20",
+   "group": "affordcraft",
+   "draw": 2,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 86,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    40.6,
+    55.0
+   ],
+   "asset_resampling95_percent": [
+    37.2,
+    58.3
+   ],
+   "by_type": {
+    "close_door": "16/81",
+    "close_drawer": "48/63",
+    "push_region": "22/36"
+   },
+   "all_heldout_rate": 0.4155
+  },
+  {
+   "head": "p_d0_n40",
+   "group": "affordcraft",
+   "draw": 0,
+   "n_assets": 40,
+   "demonstrations": 336,
+   "successes": 87,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    41.1,
+    55.6
+   ],
+   "asset_resampling95_percent": [
+    38.9,
+    57.2
+   ],
+   "by_type": {
+    "close_door": "26/81",
+    "close_drawer": "40/63",
+    "push_region": "21/36"
+   },
+   "all_heldout_rate": 0.4203
+  },
+  {
+   "head": "p_d1_n40",
+   "group": "affordcraft",
+   "draw": 1,
+   "n_assets": 40,
+   "demonstrations": 336,
+   "successes": 75,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    34.7,
+    49.0
+   ],
+   "asset_resampling95_percent": [
+    31.7,
+    52.8
+   ],
+   "by_type": {
+    "close_door": "14/81",
+    "close_drawer": "38/63",
+    "push_region": "23/36"
+   },
+   "all_heldout_rate": 0.3623
+  },
+  {
+   "head": "p_d2_n40",
+   "group": "affordcraft",
+   "draw": 2,
+   "n_assets": 40,
+   "demonstrations": 336,
+   "successes": 89,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    42.2,
+    56.7
+   ],
+   "asset_resampling95_percent": [
+    40.6,
+    58.3
+   ],
+   "by_type": {
+    "close_door": "25/81",
+    "close_drawer": "43/63",
+    "push_region": "21/36"
+   },
+   "all_heldout_rate": 0.43
+  },
+  {
+   "head": "s_d0_n1",
+   "group": "affordcraft_demonstrations_grow",
+   "draw": 0,
+   "n_assets": 1,
+   "demonstrations": 30,
+   "successes": 50,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    21.8,
+    34.7
+   ],
+   "asset_resampling95_percent": [
+    18.3,
+    37.8
+   ],
+   "by_type": {
+    "close_door": "13/81",
+    "close_drawer": "32/63",
+    "push_region": "5/36"
+   },
+   "all_heldout_rate": 0.2415
+  },
+  {
+   "head": "s_d0_n5",
+   "group": "affordcraft_demonstrations_grow",
+   "draw": 0,
+   "n_assets": 5,
+   "demonstrations": 150,
+   "successes": 71,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    32.6,
+    46.7
+   ],
+   "asset_resampling95_percent": [
+    28.9,
+    50.0
+   ],
+   "by_type": {
+    "close_door": "17/81",
+    "close_drawer": "36/63",
+    "push_region": "18/36"
+   },
+   "all_heldout_rate": 0.343
+  },
+  {
+   "head": "s_d0_n10",
+   "group": "affordcraft_demonstrations_grow",
+   "draw": 0,
+   "n_assets": 10,
+   "demonstrations": 298,
+   "successes": 69,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    31.5,
+    45.6
+   ],
+   "asset_resampling95_percent": [
+    27.2,
+    49.4
+   ],
+   "by_type": {
+    "close_door": "11/81",
+    "close_drawer": "38/63",
+    "push_region": "20/36"
+   },
+   "all_heldout_rate": 0.3333
+  },
+  {
+   "head": "s_d0_n20",
+   "group": "affordcraft_demonstrations_grow",
+   "draw": 0,
+   "n_assets": 20,
+   "demonstrations": 598,
+   "successes": 89,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    42.2,
+    56.7
+   ],
+   "asset_resampling95_percent": [
+    38.3,
+    60.0
+   ],
+   "by_type": {
+    "close_door": "17/81",
+    "close_drawer": "46/63",
+    "push_region": "26/36"
+   },
+   "all_heldout_rate": 0.43
+  },
+  {
+   "head": "s_d0_n40",
+   "group": "affordcraft_demonstrations_grow",
+   "draw": 0,
+   "n_assets": 40,
+   "demonstrations": 1018,
+   "successes": 107,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    52.1,
+    66.3
+   ],
+   "asset_resampling95_percent": [
+    49.4,
+    68.9
+   ],
+   "by_type": {
+    "close_door": "29/81",
+    "close_drawer": "53/63",
+    "push_region": "25/36"
+   },
+   "all_heldout_rate": 0.5169
+  },
+  {
+   "head": "p_d0_n40#untrained",
+   "group": "untrained",
+   "draw": 0,
+   "n_assets": 40,
+   "demonstrations": 0,
+   "successes": 1,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    0.1,
+    3.1
+   ],
+   "asset_resampling95_percent": [
+    0.0,
+    1.7
+   ],
+   "by_type": {
+    "close_door": "0/81",
+    "close_drawer": "1/63",
+    "push_region": "0/36"
+   },
+   "all_heldout_rate": 0.0048
+  },
+  {
+   "head": "cp_d0_n1",
+   "group": "control",
+   "draw": 0,
+   "n_assets": 1,
+   "demonstrations": 360,
+   "successes": 88,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    41.7,
+    56.1
+   ],
+   "asset_resampling95_percent": [
+    38.3,
+    58.9
+   ]
+  },
+  {
+   "head": "cp_d1_n1",
+   "group": "control",
+   "draw": 1,
+   "n_assets": 1,
+   "demonstrations": 271,
+   "successes": 32,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    12.9,
+    24.0
+   ],
+   "asset_resampling95_percent": [
+    11.1,
+    25.6
+   ]
+  },
+  {
+   "head": "cp_d2_n1",
+   "group": "control",
+   "draw": 2,
+   "n_assets": 1,
+   "demonstrations": 271,
+   "successes": 44,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    18.7,
+    31.2
+   ],
+   "asset_resampling95_percent": [
+    16.7,
+    32.8
+   ]
+  },
+  {
+   "head": "cp_d0_n5",
+   "group": "control",
+   "draw": 0,
+   "n_assets": 5,
+   "demonstrations": 360,
+   "successes": 76,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    35.2,
+    49.5
+   ],
+   "asset_resampling95_percent": [
+    33.9,
+    51.1
+   ]
+  },
+  {
+   "head": "cp_d1_n5",
+   "group": "control",
+   "draw": 1,
+   "n_assets": 5,
+   "demonstrations": 353,
+   "successes": 80,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    37.4,
+    51.7
+   ],
+   "asset_resampling95_percent": [
+    34.4,
+    54.4
+   ]
+  },
+  {
+   "head": "cp_d2_n5",
+   "group": "control",
+   "draw": 2,
+   "n_assets": 5,
+   "demonstrations": 360,
+   "successes": 63,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    28.4,
+    42.2
+   ],
+   "asset_resampling95_percent": [
+    26.1,
+    43.9
+   ]
+  },
+  {
+   "head": "cp_d0_n10",
+   "group": "control",
+   "draw": 0,
+   "n_assets": 10,
+   "demonstrations": 360,
+   "successes": 95,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    45.5,
+    59.9
+   ],
+   "asset_resampling95_percent": [
+    43.3,
+    61.1
+   ]
+  },
+  {
+   "head": "cp_d1_n10",
+   "group": "control",
+   "draw": 1,
+   "n_assets": 10,
+   "demonstrations": 359,
+   "successes": 95,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    45.5,
+    59.9
+   ],
+   "asset_resampling95_percent": [
+    43.9,
+    61.1
+   ]
+  },
+  {
+   "head": "cp_d2_n10",
+   "group": "control",
+   "draw": 2,
+   "n_assets": 10,
+   "demonstrations": 360,
+   "successes": 86,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    40.6,
+    55.0
+   ],
+   "asset_resampling95_percent": [
+    39.4,
+    56.1
+   ]
+  },
+  {
+   "head": "cp_d0_n20",
+   "group": "control",
+   "draw": 0,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 75,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    34.7,
+    49.0
+   ],
+   "asset_resampling95_percent": [
+    32.8,
+    51.1
+   ]
+  },
+  {
+   "head": "cp_d1_n20",
+   "group": "control",
+   "draw": 1,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 98,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    47.1,
+    61.6
+   ],
+   "asset_resampling95_percent": [
+    45.0,
+    63.9
+   ]
+  },
+  {
+   "head": "cp_d2_n20",
+   "group": "control",
+   "draw": 2,
+   "n_assets": 20,
+   "demonstrations": 360,
+   "successes": 79,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    36.8,
+    51.2
+   ],
+   "asset_resampling95_percent": [
+    34.4,
+    53.3
+   ]
+  },
+  {
+   "head": "cp_d0_n40",
+   "group": "control",
+   "draw": 0,
+   "n_assets": 40,
+   "demonstrations": 348,
+   "successes": 94,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    45.0,
+    59.4
+   ],
+   "asset_resampling95_percent": [
+    43.9,
+    60.6
+   ]
+  },
+  {
+   "head": "cp_d1_n40",
+   "group": "control",
+   "draw": 1,
+   "n_assets": 40,
+   "demonstrations": 348,
+   "successes": 100,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    48.3,
+    62.6
+   ],
+   "asset_resampling95_percent": [
+    47.2,
+    63.3
+   ]
+  },
+  {
+   "head": "cp_d2_n40",
+   "group": "control",
+   "draw": 2,
+   "n_assets": 40,
+   "demonstrations": 348,
+   "successes": 73,
+   "episodes": 180,
+   "render_failures": 0,
+   "wilson95_percent": [
+    33.7,
+    47.9
+   ],
+   "asset_resampling95_percent": [
+    32.2,
+    49.4
+   ]
+  }
+ ]
+}

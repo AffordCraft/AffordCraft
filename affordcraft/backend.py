@@ -4,6 +4,9 @@ from pathlib import Path
 import hashlib, json, os, subprocess, sys, time, uuid
 from PIL import Image
 from .contracts import SupportContract, fingerprint
+from .contracts import CATEGORY_BLIND_VARIANTS, UNINFORMED_SELECTOR_VARIANTS, label_noise_level, mechanism_removed
+from .contracts import IMAGE_ONLY_SELECTOR_VARIANTS, label_noise_seed
+from .mechanism import vocabulary
 from .catalog import VisualEncoder, CatalogIndex, file_sha
 from .vision import LocalVisualBackend
 from .search import InfrastructureBlocked
@@ -128,13 +131,26 @@ class PhysicsServices:
 
 
 class RuntimeBackend:
-    def __init__(self, project, index_root, output, services, code_root, variant="full"):
+    def __init__(
+        self,
+        project,
+        index_root,
+        output,
+        services,
+        code_root,
+        variant="full",
+        selection_checks=False,
+        cache_timed_out_levels=False,
+    ):
         self.project = Path(project)
         self.out = Path(output)
         self.out.mkdir(parents=True, exist_ok=True)
         self.services = services
         self.code_root = Path(code_root)
         self.variant = variant
+        # Configuration switches of ConstructionPolicy (see affordcraft/contracts.py).
+        self.selection_checks = selection_checks
+        self.cache_timed_out_levels = cache_timed_out_levels
         model = paths.DINOV2_ROOT
         if variant == "encoder_replacement":
             from .catalog import CLIPImageEncoder
@@ -148,6 +164,10 @@ class RuntimeBackend:
             index_root,
             self.encoder,
         )
+        self.retrieval_details = None
+        self.mechanism_vocab = vocabulary(self.index.entries.values()) if selection_checks else frozenset()
+        if label_noise_level(variant):
+            self.index.apply_label_noise(label_noise_level(variant), seed=label_noise_seed(variant))
         self.vision = LocalVisualBackend(paths.QWEN3_VL, self.out / "model_calls")
         self.requests = {}
         self.serial = 0
@@ -166,13 +186,33 @@ class RuntimeBackend:
         bb = grounding["bbox_normalized"]
         crop = im.crop((int(bb[0] * w), int(bb[1] * h), int(bb[2] * w), int(bb[3] * h)))
         # Without task conditioning the requested category never touches retrieval or ranking.
-        category = None if self.variant == "without_task_condition" else grounding["category_for_retrieval"]
-        return self.index.retrieve(crop, category, limit)
+        category = None if self.variant in CATEGORY_BLIND_VARIANTS else grounding["category_for_retrieval"]
+        allowed = self._retrieval_filter(grounding)
+        return self.index.retrieve(crop, category, limit, allowed_ids=allowed)
 
     def rank(self, case, g, candidates):
         return self.vision.rank(
-            case, g, candidates, self.project, task_conditioned=self.variant != "without_task_condition"
+            case,
+            g,
+            candidates,
+            self.project,
+            task_conditioned=self.variant not in UNINFORMED_SELECTOR_VARIANTS,
+            movable_parts=self.selection_checks,
+            **({"candidate_text": False} if self.variant in IMAGE_ONLY_SELECTOR_VARIANTS else {}),
         )
+
+    def _retrieval_filter(self, grounding):
+        """Selection study: record the retrieval setting; mechanism_removed* conditions drop every moving entry of
+        the requested category from the library before ranking."""
+        details = {"variant": self.variant}
+        allowed = None
+        if mechanism_removed(self.variant):
+            allowed, removed = self.index.ids_without_category_mechanism(grounding["category_for_retrieval"])
+            details["mechanism_removed_entries"] = removed
+        if getattr(self.index, "label_noise", None):
+            details["label_noise"] = self.index.label_noise
+        self.retrieval_details = details
+        return allowed
 
     def _materialize(self, request):
         self.serial += 1
@@ -319,6 +359,8 @@ class RuntimeBackend:
             "task_metadata": meta,
             "variant": self.variant,
         }
+        if self.cache_timed_out_levels:
+            request["cache_timed_out_levels"] = True
         return self._materialize(request)
 
     def screen(self, asset, grounding):

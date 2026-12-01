@@ -1,0 +1,3152 @@
+{
+ "stage": "pair",
+ "annotators": [
+  "annotator_1",
+  "annotator_2",
+  "annotator_3"
+ ],
+ "items": {
+  "g_0059db0d230d": {
+   "key": {
+    "input_id": "openimages_87fc9b26afb5b4f2",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:9107:cbea6cc6"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_03263c9ad4ee": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:47088:f61a10a2"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:46481:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_0f1a25937fbe": {
+   "key": {
+    "input_id": "openimages_58ed56842aedd9c7",
+    "pair_source": "selection_study_part_specified_118_rtx5090",
+    "a": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-full",
+     "render_key": "lib:101102:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "render_key": "lib:100509:d5e77f61"
+    },
+    "instruction_part": {
+     "part": "wheel",
+     "motion": "rotation",
+     "phrase": "roll it on its wheels"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_0f7a70a75b55": {
+   "key": {
+    "input_id": "openimages_a62462153630add0",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_82492efff077414a894617eb75976358:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_3bc876c9546a4bad91074928453456c0:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "agree"
+  },
+  "g_128d64bdf1f8": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_134a1b644455": {
+   "key": {
+    "input_id": "openimages_1b4704f8c90a884c",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103044:f7748427"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103669:f7748427"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_16f5a8287790": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "status": "adjudicated"
+  },
+  "g_189d0ed27c1a": {
+   "key": {
+    "input_id": "openimages_12b9323540615016",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_6281df6bad2d49488e6e107ca2718cb4:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_9787f4e17deb43ab932c767da01f7a2f:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_20601864c37a": {
+   "key": {
+    "input_id": "openimages_3fbb97a48e7c2327",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_fe80eb65469d4eaaa6c2186f4a672406:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_50e290b42f5043bcac216346207e90ac:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_22f4c817edde": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:45670:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:47926:7f700146"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "status": "adjudicated"
+  },
+  "g_261fa03c5658": {
+   "key": {
+    "input_id": "openimages_17d8ee713303e2d3",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102852:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_1f6b478c21244d0eb3562d986c7fb8e4:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "agree"
+  },
+  "g_27e1e84f06cf": {
+   "key": {
+    "input_id": "openimages_720bb6cc50390263",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:20985:3cb54a49"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:26073:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "adjudicated"
+  },
+  "g_2a117a1ad706": {
+   "key": {
+    "input_id": "openimages_03ec91fe0cd40911",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:47235:7f700146"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:48253:f61a10a2"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_2ae7a61f11ff": {
+   "key": {
+    "input_id": "openimages_24a6868d667dffe8",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:103325:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103044:f7748427"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-abl-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_3140c630eb49": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:7366:f61a10a2"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:7310:d5e77f61"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_3470ebb3e0f0": {
+   "key": {
+    "input_id": "openimages_ff047e78ba9b3ecd",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:8936:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_3888e100e3c3": {
+   "key": {
+    "input_id": "openimages_c9203457ab97042a",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_15d6d94735e14e73964deb7ffb8a4354:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_e07de74e5be5434da249eb0c7202039c:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_389c1a8302d9": {
+   "key": {
+    "input_id": "openimages_241117d1be61a172",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:102186:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:102154:f61a10a2"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "adjudicated"
+  },
+  "g_3ac898beabe3": {
+   "key": {
+    "input_id": "openimages_09e617d9d3120b32",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_9f48d7f42afc49f0acc4c3705c0f8bcf:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_f2d2bccd73fe418f9bfdaafbd7fe7bde:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "agree"
+  },
+  "g_3b56a07b55b4": {
+   "key": {
+    "input_id": "openimages_18b41eb28eb9f837",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:26806:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_21e9c031f3e74612891befaad6e228d3:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "agree"
+  },
+  "g_3b7cc5af9423": {
+   "key": {
+    "input_id": "openimages_0a6bc386b28f2aac",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_525b9ac74fcd4c67a53a529f8aff4121:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:34617:09b2e454"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_3c47d8de5221": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "status": "agree"
+  },
+  "g_3ca39a843601": {
+   "key": {
+    "input_id": "openimages_3f6e15958d41abf9",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_ab1bfb776bff461986f8762efb6b1647:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_efef8bc49fb0435d926d0c3825eb842b:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_3e8a1ff25728": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102786:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:102714:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_42ea0e4fd370": {
+   "key": {
+    "input_id": "openimages_7315d2828ee3b420",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_77ec465b45574d12bf527a26ece473e8:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_41fa8e131cdd42b1bf371a620e312f22:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_4352c06ccdb8": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9386:cbea6cc6"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_4be2f38db006": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_50402fea4c14": {
+   "key": {
+    "input_id": "openimages_9bb741c2739076ed",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_b8b764f024984f35b6f98b3b11f6c51f:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:26899:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_518ad76c42e6": {
+   "key": {
+    "input_id": "openimages_8895948d050bcd3e",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:101060:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_568b4f1434784d179fd07022dd4c1469:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_56df5bccb792": {
+   "key": {
+    "input_id": "openimages_9a6fce7a0afd27b5",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_42da0122f2134a189767d0911b401c1c:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_736e3ea67480426da4013dbca5fb8d20:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "neither"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "neither"
+   },
+   "status": "agree"
+  },
+  "g_59ae98b541d8": {
+   "key": {
+    "input_id": "openimages_2540d6d0d881c2ba",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103092:4331d776"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103080:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_5c5936a54cdb": {
+   "key": {
+    "input_id": "openimages_aea23ba36c9007e2",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:45623:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:45621:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_5ec801d2d056": {
+   "key": {
+    "input_id": "openimages_58b5c1b5a4add461",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102018:7f700146"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:7179:bff9eb7d"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_614e625f5a3a": {
+   "key": {
+    "input_id": "openimages_40b7b3868028645f",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_9aa8d6f4d32a4d61876408a27ea4acea:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_3f829fe16712442ba627d3c7e0801437:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "adjudicated"
+  },
+  "g_6ae0eb9ca546": {
+   "key": {
+    "input_id": "openimages_327c05c138c4cd38",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_6ebab275b9574faeb8dfcc7d523a973e:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_efef8bc49fb0435d926d0c3825eb842b:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_6b05fb4c2881": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:103052:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:103311:c5d4360d"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_6d68cf4419a8": {
+   "key": {
+    "input_id": "openimages_3cedf0b8a8e5abf5",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_001d1b57e9df4273bede948b26429429:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_3fd793a9686b42a48f2e774ca49c7ef9:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_71ae2e9aa656": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "status": "agree"
+  },
+  "g_722f3ffdfe96": {
+   "key": {
+    "input_id": "openimages_241117d1be61a172",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:102186:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102182:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-abl-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_73769d83e958": {
+   "key": {
+    "input_id": "openimages_c75a17b9498a2f5a",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:19203:f0d8fb0e"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_ea81050ee61843658b2b95d94161a2b8:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_75c023044e88": {
+   "key": {
+    "input_id": "openimages_6425dde0e29af70c",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_596ed6a565d145af857952064bcce708:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:14127:3cb54a49"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_7628217ce779": {
+   "key": {
+    "input_id": "openimages_9eeefa5adc2d035d",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:21473:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_c42d069236174467a2fb536f7d42d7f0:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_76cd295abe39": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:45687:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:46981:f61a10a2"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "adjudicated"
+  },
+  "g_76d90ec4a3be": {
+   "key": {
+    "input_id": "openimages_2b65dab8d38362f5",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:46236:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:47443:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_76e9a858961e": {
+   "key": {
+    "input_id": "openimages_d03bc87602737363",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_1bc2987dfc054796b5ab09f1bff1e569:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:ycb_bleach_cleanser:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_7ede8c618467": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:45271:7f700146"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:46981:f61a10a2"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "adjudicated"
+  },
+  "g_7ef80091f9cb": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:100129:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:100676:fc10f607"
+    },
+    "instruction_part": {
+     "part": "lid",
+     "motion": "rotation",
+     "phrase": "open its hinged lid"
+    }
+   },
+   "annotator_1": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "status": "agree"
+  },
+  "g_815e152dc762": {
+   "key": {
+    "input_id": "openimages_a52f6f3295c54667",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103828:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103916:fc10f607"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_81d59c734cd6": {
+   "key": {
+    "input_id": "openimages_24cd7d22601e2c5f",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_95f1afb745b948fd9bac0908b6546d0c:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_8f67849acb6444978de8cfe9d6d2f761:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_84ac73df0816": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:9410:36c8ff04"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_8644c21deb95": {
+   "key": {
+    "input_id": "openimages_3213d548c3b49c51",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_9520ac8ad3e1424f85cbed8af58fe722:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_b37db59c7cce46b2a3e40969e6797117:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_8719cdd21016": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:9107:cbea6cc6"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_88f46c617570": {
+   "key": {
+    "input_id": "openimages_0d89ef73f4b4dda2",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_248f19938ab04761a15e35d9e24161ca:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:25160:fc10f607"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "neither"
+   },
+   "status": "adjudicated"
+  },
+  "g_8ae47c170935": {
+   "key": {
+    "input_id": "openimages_7ed083073a0ed613",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:12583:3cb54a49"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:12654:d5e77f61"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_8d0fe813091d": {
+   "key": {
+    "input_id": "openimages_9af571de94e3883f",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:101377:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:101384:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_8ffdbedb455a": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:100224:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:100676:fc10f607"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_907e686e0a0b": {
+   "key": {
+    "input_id": "openimages_1ec73cb9951dcf58",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:9410:36c8ff04"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_932cf2e0f9c0": {
+   "key": {
+    "input_id": "openimages_a29559e95000e3a3",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103916:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103917:2f397b40"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "adjudicated"
+  },
+  "g_a206465b3577": {
+   "key": {
+    "input_id": "openimages_241117d1be61a172",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102182:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:102154:f61a10a2"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "neither"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_a34bc55ed65f": {
+   "key": {
+    "input_id": "openimages_3fb99a237c0fa424",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_104f1d77d5434110803626b14358f513:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_42e02b8cb8884ce09380943e8dd90372:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_a601bc4d3a44": {
+   "key": {
+    "input_id": "openimages_c533c5cf9e9558b5",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103092:4331d776"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103080:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_a90dff3ee2dc": {
+   "key": {
+    "input_id": "openimages_7ed083073a0ed613",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:12583:3cb54a49"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:12654:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_acb8601895d3": {
+   "key": {
+    "input_id": "openimages_241117d1be61a172",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:102186:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:102154:f61a10a2"
+    },
+    "instruction_part": {
+     "part": "lid",
+     "motion": "translation",
+     "phrase": "lift off its lid"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-retrieval_order_verified"
+   },
+   "status": "adjudicated"
+  },
+  "g_ae67bc91743c": {
+   "key": {
+    "input_id": "openimages_47ab0e73c33bdefd",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:102660:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:102698:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_af5691971c36": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:47315:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:46556:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_b1edfdc03124": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:45271:7f700146"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:45687:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-abl-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_b969f0530b37": {
+   "key": {
+    "input_id": "openimages_a7e5d2727af4299d",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:11854:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:10280:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_b9c7f6cee0c3": {
+   "key": {
+    "input_id": "openimages_2908288f0c371f1f",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:4586:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:4564:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_bb0d0b7a97ad": {
+   "key": {
+    "input_id": "openimages_b965c3310317652e",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:102801:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:103339:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_bcdba0ae39de": {
+   "key": {
+    "input_id": "openimages_f0066ab0c5db60cc",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:101060:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_56814a55b82d45828675bc60c3947c49:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "agree"
+  },
+  "g_be91f909da8c": {
+   "key": {
+    "input_id": "openimages_61fe4d72b966141e",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9386:cbea6cc6"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_bf8e0e4dbd60": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "pair_source": "selection_study_part_specified_118_rtx5090",
+    "a": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-full",
+     "render_key": "lib:7236:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "render_key": "lib:7310:d5e77f61"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_bfa0fcec22da": {
+   "key": {
+    "input_id": "openimages_dcaf07749bc94f41",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_0772a648d4af4f56a74999169bcebd57:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_0c55bd8e29384070a72c33ef744d11be:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "adjudicated"
+  },
+  "g_c060679a08cc": {
+   "key": {
+    "input_id": "openimages_0c3acdb5c51c9dab",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:45271:7f700146"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:45670:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_c0cb6c54dab3": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102896:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103311:c5d4360d"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_c1e005552197": {
+   "key": {
+    "input_id": "openimages_71037fe3d8da73aa",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:11141:3cb54a49"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:11156:3cb54a49"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_c3e5e948906c": {
+   "key": {
+    "input_id": "openimages_12b9323540615016",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_e13b0d848e9e4fd4acfba9b061ce2d41:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_6281df6bad2d49488e6e107ca2718cb4:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_c8c7dfdf0067": {
+   "key": {
+    "input_id": "openimages_02186ead21c0e55a",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:103128:df821161"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103080:d0639252"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_ca4bc84e91d3": {
+   "key": {
+    "input_id": "openimages_283dafebe225590d",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:26073:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_c0ca5a0aa9a048b0adfd33864f738718:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "status": "agree"
+  },
+  "g_cac0985a5fee": {
+   "key": {
+    "input_id": "openimages_12b9323540615016",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_e13b0d848e9e4fd4acfba9b061ce2d41:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_9787f4e17deb43ab932c767da01f7a2f:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "adjudicated"
+  },
+  "g_d1ad65818b04": {
+   "key": {
+    "input_id": "openimages_1ef6f2ff4181b218",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_956a47ccc1a54a40a8711f3852d54433:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:20985:3cb54a49"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_dceb5c7c8add": {
+   "key": {
+    "input_id": "openimages_1414e8a63df6b45d",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_248f19938ab04761a15e35d9e24161ca:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:26899:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_dd7524049c52": {
+   "key": {
+    "input_id": "openimages_90ed579e04c8b872",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_7823190220bf43c5a4a9ee28e07b19f1:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103916:fc10f607"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-no-selector"
+   },
+   "status": "adjudicated"
+  },
+  "g_e0f89c26193d": {
+   "key": {
+    "input_id": "openimages_283dafebe225590d",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:26073:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_be0c2264afaa496f9d2c4f09c528f14f:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_e2c7a15e8ccf": {
+   "key": {
+    "input_id": "openimages_6e2ea48a2474adf1",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:4853:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:4571:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_e35814398578": {
+   "key": {
+    "input_id": "openimages_011a6221017dd3f4",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:7236:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:7310:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_e3d19684f186": {
+   "key": {
+    "input_id": "openimages_0b06b1b0df30c863",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102852:d0639252"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_1f6b478c21244d0eb3562d986c7fb8e4:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_e5863a6bb546": {
+   "key": {
+    "input_id": "openimages_b91dfaaa4182d2a4",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103312:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:102801:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_e6547a6fd69b": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9070:805c95ed"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_e6a16124a898": {
+   "key": {
+    "input_id": "openimages_78b957aaaef79d41",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:34178:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_41fa8e131cdd42b1bf371a620e312f22:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "agree"
+  },
+  "g_e85a28a7eb51": {
+   "key": {
+    "input_id": "openimages_2c79c6e855e43a45",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:103916:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:103814:c950c017"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_e93575d68eba": {
+   "key": {
+    "input_id": "openimages_6e2ea48a2474adf1",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:4586:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:4571:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "agree"
+  },
+  "g_e9c5d81de3cb": {
+   "key": {
+    "input_id": "openimages_b7dfec9ddcdf6210",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:9107:cbea6cc6"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:9127:36c8ff04"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_ea683c7e1d45": {
+   "key": {
+    "input_id": "openimages_4b00a3af27c5b2c6",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_5788085874a74fc7b7c13ee762747910:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_9787f4e17deb43ab932c767da01f7a2f:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "agree"
+  },
+  "g_ea77b1676f8f": {
+   "key": {
+    "input_id": "openimages_26d71e58792aa12c",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_38d6d1c01caa499cbbe2c4b2a037b073:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_326616aa3a3e47ca8be774684ea792b5:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_2": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection"
+   },
+   "status": "agree"
+  },
+  "g_f07284c40709": {
+   "key": {
+    "input_id": "openimages_eb959eb331e1d4ca",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:29921:3cb54a49"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:19898:f0d8fb0e"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_f7ddc070f875": {
+   "key": {
+    "input_id": "openimages_927e3a1efe86960a",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:103052:5eb47c77"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:102896:5eb47c77"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_f9368ee3a119": {
+   "key": {
+    "input_id": "openimages_283dafebe225590d",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:objaverse_be0c2264afaa496f9d2c4f09c528f14f:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:objaverse_c0ca5a0aa9a048b0adfd33864f738718:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": {
+    "pref": "neither"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_f96f1d9f1c43": {
+   "key": {
+    "input_id": "openimages_1c9ce9cbca587916",
+    "pair_source": "selection_study_part_specified_118_a100",
+    "a": {
+     "condition": "affordcraft-part_specified_118-a100-main-full",
+     "render_key": "lib:46981:f61a10a2"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "render_key": "lib:47926:7f700146"
+    },
+    "instruction_part": {
+     "part": "door",
+     "motion": "rotation",
+     "phrase": "open its door"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-part_specified_118-a100-main-full"
+   },
+   "status": "adjudicated"
+  },
+  "g_fa4a1b11a3d1": {
+   "key": {
+    "input_id": "openimages_13d3f1e5893726a2",
+    "pair_source": "selection_study_category_only_200_rtx5090",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:objaverse_f17cf7f2da59456d8d7e532e72b807c6:66673287"
+    },
+    "b": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "render_key": "lib:objaverse_3fd793a9686b42a48f2e774ca49c7ef9:66673287"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-category_only_200-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  },
+  "g_faef8806c9cb": {
+   "key": {
+    "input_id": "openimages_2499021935fff88f",
+    "pair_source": "module_study",
+    "a": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:4533:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-no-selector",
+     "render_key": "lib:4542:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "neither"
+   },
+   "annotator_2": {
+    "pref": "both"
+   },
+   "annotator_3": null,
+   "pair": [
+    "annotator_1",
+    "annotator_2"
+   ],
+   "final": {
+    "pref": "neither"
+   },
+   "status": "adjudicated"
+  },
+  "g_fb0a00ff5667": {
+   "key": {
+    "input_id": "openimages_6e2ea48a2474adf1",
+    "pair_source": "selection_study_full_vs_module_study_full",
+    "a": {
+     "condition": "affordcraft-category_only_200-rtx5090-main-full",
+     "render_key": "lib:4586:d5e77f61"
+    },
+    "b": {
+     "condition": "affordcraft-abl-full",
+     "render_key": "lib:4853:d5e77f61"
+    },
+    "instruction_part": null
+   },
+   "annotator_1": {
+    "pref": "affordcraft-abl-full"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-abl-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "affordcraft-abl-full"
+   },
+   "status": "agree"
+  },
+  "g_ff430cb7711b": {
+   "key": {
+    "input_id": "openimages_d8ae9d468540bf23",
+    "pair_source": "selection_study_part_specified_118_rtx5090",
+    "a": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-full",
+     "render_key": "lib:100224:fc10f607"
+    },
+    "b": {
+     "condition": "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "render_key": "lib:100676:fc10f607"
+    },
+    "instruction_part": {
+     "part": "lid",
+     "motion": "rotation",
+     "phrase": "open its hinged lid"
+    }
+   },
+   "annotator_1": {
+    "pref": "both"
+   },
+   "annotator_2": null,
+   "annotator_3": {
+    "pref": "affordcraft-part_specified_118-rtx5090-main-full"
+   },
+   "pair": [
+    "annotator_1",
+    "annotator_3"
+   ],
+   "final": {
+    "pref": "both"
+   },
+   "status": "adjudicated"
+  }
+ }
+}

@@ -1,0 +1,3327 @@
+{
+ "description": "Tasks of the unseen-library-asset study: task type, library entry, split (train: candidate training assets; heldout: evaluation assets), the actuated joint and the placement of the asset.",
+ "tasks": {
+  "door_103361": {
+   "type": "close_door",
+   "cid": "103361",
+   "category": "WashingMachine",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 1.0,
+   "width": 0.34254589315969497,
+   "height": 0.34247110038995743,
+   "yaw": 180.0,
+   "ext": [
+    0.4429212155055526,
+    0.4315215200185776,
+    0.5999999940395357
+   ],
+   "n_parts": 1
+  },
+  "door_10612": {
+   "type": "close_door",
+   "cid": "10612",
+   "category": "Refrigerator",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.43876381066959835,
+   "width": 0.21751387078733841,
+   "height": 0.7027858011696758,
+   "yaw": 180.0,
+   "ext": [
+    0.30811319594510994,
+    0.39084680089848356,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_10620": {
+   "type": "close_door",
+   "cid": "10620",
+   "category": "Refrigerator",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.43079377775096683,
+   "width": 0.1821088922745944,
+   "height": 0.7262132067362916,
+   "yaw": 180.0,
+   "ext": [
+    0.27678248745560546,
+    0.3660227508768322,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_11304": {
+   "type": "close_door",
+   "cid": "11304",
+   "category": "Refrigerator",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.4962825483346415,
+   "width": 0.27723359762233524,
+   "height": 0.5156073828175549,
+   "yaw": 180.0,
+   "ext": [
+    0.3388864268815881,
+    0.2846325101222352,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_12038": {
+   "type": "close_door",
+   "cid": "12038",
+   "category": "Refrigerator",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.41213317009037964,
+   "width": 0.2957126275096721,
+   "height": 0.7459188606532731,
+   "yaw": 180.0,
+   "ext": [
+    0.3526494724591602,
+    0.3183325169547984,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_12042": {
+   "type": "close_door",
+   "cid": "12042",
+   "category": "Refrigerator",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.9891210077706638,
+   "width": 0.23953539528456078,
+   "height": 0.7441380286239456,
+   "yaw": 180.0,
+   "ext": [
+    0.2640874361449227,
+    0.24487431548896677,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_12252": {
+   "type": "close_door",
+   "cid": "12252",
+   "category": "Refrigerator",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.34374200556651796,
+   "width": 0.36,
+   "height": 0.45597384832525817,
+   "yaw": 180.0,
+   "ext": [
+    0.38799344825345905,
+    0.36496778576657013,
+    0.5183867987210524
+   ],
+   "n_parts": 1
+  },
+  "door_26899": {
+   "type": "close_door",
+   "cid": "26899",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.5833333101537498,
+   "width": 0.25552408887474376,
+   "height": 0.2933795944003425,
+   "yaw": 270.0,
+   "ext": [
+    0.5287624288097051,
+    0.6999999999999998,
+    0.35016262505799023
+   ],
+   "n_parts": 1
+  },
+  "door_32174": {
+   "type": "close_door",
+   "cid": "32174",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6666666732894049,
+   "width": 0.2333333090154658,
+   "height": 0.2508337323947122,
+   "yaw": 180.0,
+   "ext": [
+    0.4666664448049314,
+    0.8,
+    0.493336483769978
+   ],
+   "n_parts": 1
+  },
+  "door_40417": {
+   "type": "close_door",
+   "cid": "40417",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_4",
+   "scale": 0.6666666732894051,
+   "width": 0.2350002972781688,
+   "height": 0.29939785097748395,
+   "yaw": 180.0,
+   "ext": [
+    0.2614380276014313,
+    0.8,
+    0.4641454265926822
+   ],
+   "n_parts": 4
+  },
+  "door_44826": {
+   "type": "close_door",
+   "cid": "44826",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6666666732894051,
+   "width": 0.3364753402667775,
+   "height": 0.4265755461883684,
+   "yaw": 180.0,
+   "ext": [
+    0.4929504706153657,
+    0.8,
+    0.6612537568932153
+   ],
+   "n_parts": 1
+  },
+  "door_45168": {
+   "type": "close_door",
+   "cid": "45168",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.35234026738121993,
+   "width": 0.36,
+   "height": 0.45702151159565135,
+   "yaw": 180.0,
+   "ext": [
+    0.5302850536479389,
+    0.3676595107944873,
+    0.7057604961761699
+   ],
+   "n_parts": 1
+  },
+  "door_45238": {
+   "type": "close_door",
+   "cid": "45238",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6117649243686302,
+   "width": 0.36,
+   "height": 0.42117701801468466,
+   "yaw": 180.0,
+   "ext": [
+    0.4964709029742091,
+    0.73411790194955,
+    0.6513532664760684
+   ],
+   "n_parts": 2
+  },
+  "door_45271": {
+   "type": "close_door",
+   "cid": "45271",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_3",
+   "scale": 0.6666666732894051,
+   "width": 0.23532023017923268,
+   "height": 0.2986019872261719,
+   "yaw": 180.0,
+   "ext": [
+    0.26833352337690747,
+    0.8,
+    0.46414500936016456
+   ],
+   "n_parts": 4
+  },
+  "door_45378": {
+   "type": "close_door",
+   "cid": "45378",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.648071542090256,
+   "width": 0.36,
+   "height": 0.6053038669695703,
+   "yaw": 180.0,
+   "ext": [
+    0.567859810053262,
+    0.7776858427826924,
+    0.7487904210101957
+   ],
+   "n_parts": 2
+  },
+  "door_45397": {
+   "type": "close_door",
+   "cid": "45397",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.6253693523584903,
+   "width": 0.36,
+   "height": 0.6106457410712375,
+   "yaw": 180.0,
+   "ext": [
+    0.5314654055451303,
+    0.7504432153752048,
+    0.7191747030273787
+   ],
+   "n_parts": 2
+  },
+  "door_45415": {
+   "type": "close_door",
+   "cid": "45415",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.34700262656012654,
+   "width": 0.36,
+   "height": 0.4076956330311998,
+   "yaw": 180.0,
+   "ext": [
+    0.27673578269493765,
+    0.6246047319448215,
+    0.4447943894317337
+   ],
+   "n_parts": 1
+  },
+  "door_45523": {
+   "type": "close_door",
+   "cid": "45523",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 0.45199548591810584,
+   "width": 0.36,
+   "height": 0.3732060801359265,
+   "yaw": 180.0,
+   "ext": [
+    0.3290034527734186,
+    0.7669482006212096,
+    0.4183353760340622
+   ],
+   "n_parts": 2
+  },
+  "door_45594": {
+   "type": "close_door",
+   "cid": "45594",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.4152004348498512,
+   "width": 0.26227906327369077,
+   "height": 0.413827125801992,
+   "yaw": 180.0,
+   "ext": [
+    0.27745099964475395,
+    0.2711168002991391,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_45621": {
+   "type": "close_door",
+   "cid": "45621",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.31938336983471144,
+   "width": 0.36,
+   "height": 0.40355356305259515,
+   "yaw": 180.0,
+   "ext": [
+    0.24655066797315653,
+    0.574890069509827,
+    0.40939130554940495
+   ],
+   "n_parts": 1
+  },
+  "door_45622": {
+   "type": "close_door",
+   "cid": "45622",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.3411137023693455,
+   "width": 0.36,
+   "height": 0.4629612008761809,
+   "yaw": 180.0,
+   "ext": [
+    0.541299546526037,
+    0.7504501208142069,
+    0.7191820858705692
+   ],
+   "n_parts": 2
+  },
+  "door_45632": {
+   "type": "close_door",
+   "cid": "45632",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.72880383409054,
+   "width": 0.36,
+   "height": 0.4537850532496643,
+   "yaw": 180.0,
+   "ext": [
+    0.4024605219849082,
+    0.72880383409054,
+    0.701724322276421
+   ],
+   "n_parts": 2
+  },
+  "door_45636": {
+   "type": "close_door",
+   "cid": "45636",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.3666745406627931,
+   "width": 0.36,
+   "height": 0.421486678561279,
+   "yaw": 180.0,
+   "ext": [
+    0.48664179436068244,
+    0.7333490813255862,
+    0.6506716263790822
+   ],
+   "n_parts": 2
+  },
+  "door_45662": {
+   "type": "close_door",
+   "cid": "45662",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4074561725266666,
+   "width": 0.36,
+   "height": 0.4211180769727481,
+   "yaw": 180.0,
+   "ext": [
+    0.3745150481998639,
+    0.733421115405256,
+    0.6507347578974649
+   ],
+   "n_parts": 2
+  },
+  "door_45670": {
+   "type": "close_door",
+   "cid": "45670",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.6102504204046447,
+   "width": 0.36,
+   "height": 0.4210410118827531,
+   "yaw": 180.0,
+   "ext": [
+    0.3743648718074142,
+    0.7323004972108218,
+    0.6497308627385461
+   ],
+   "n_parts": 2
+  },
+  "door_45687": {
+   "type": "close_door",
+   "cid": "45687",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6666666732894051,
+   "width": 0.33596356205357675,
+   "height": 0.426440081066383,
+   "yaw": 180.0,
+   "ext": [
+    0.49516151271444964,
+    0.8,
+    0.6612539158389362
+   ],
+   "n_parts": 1
+  },
+  "door_45689": {
+   "type": "close_door",
+   "cid": "45689",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.4444444415010052,
+   "width": 0.336164181688334,
+   "height": 0.4266506261489599,
+   "yaw": 180.0,
+   "ext": [
+    0.49404786133519757,
+    0.7999999999999999,
+    0.661264468158189
+   ],
+   "n_parts": 1
+  },
+  "door_45747": {
+   "type": "close_door",
+   "cid": "45747",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6249999751647324,
+   "width": 0.26865469824979044,
+   "height": 0.7123106396453962,
+   "yaw": 180.0,
+   "ext": [
+    0.2725403603599818,
+    0.5769234107663866,
+    0.7500000000000001
+   ],
+   "n_parts": 2
+  },
+  "door_45780": {
+   "type": "close_door",
+   "cid": "45780",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.7736474979197294,
+   "width": 0.36,
+   "height": 0.4270225700952311,
+   "yaw": 180.0,
+   "ext": [
+    0.3989884232985346,
+    0.7736474748632373,
+    0.6864155885856061
+   ],
+   "n_parts": 2
+  },
+  "door_45784": {
+   "type": "close_door",
+   "cid": "45784",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.5008501237797244,
+   "width": 0.36,
+   "height": 0.3904905094087249,
+   "yaw": 180.0,
+   "ext": [
+    0.3481935390064297,
+    0.36583801926537296,
+    0.6028689683187476
+   ],
+   "n_parts": 1
+  },
+  "door_45963": {
+   "type": "close_door",
+   "cid": "45963",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6107143316756373,
+   "width": 0.35999999999999993,
+   "height": 0.36000001293956396,
+   "yaw": 180.0,
+   "ext": [
+    0.21342865918596438,
+    0.7328571907304827,
+    0.4006285034410147
+   ],
+   "n_parts": 2
+  },
+  "door_45984": {
+   "type": "close_door",
+   "cid": "45984",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 1.0,
+   "width": 0.35939058277290314,
+   "height": 0.3898262083530426,
+   "yaw": 180.0,
+   "ext": [
+    0.3507777750492095,
+    0.36521756649017334,
+    0.6018456816673279
+   ],
+   "n_parts": 1
+  },
+  "door_46037": {
+   "type": "close_door",
+   "cid": "46037",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.9176472891577063,
+   "width": 0.36,
+   "height": 0.4211764965055956,
+   "yaw": 180.0,
+   "ext": [
+    0.3835295606475833,
+    0.7341178422653732,
+    0.6513524771796328
+   ],
+   "n_parts": 2
+  },
+  "door_46045": {
+   "type": "close_door",
+   "cid": "46045",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.5018177509742585,
+   "width": 0.35999999999999993,
+   "height": 0.39054554656891266,
+   "yaw": 180.0,
+   "ext": [
+    0.3498060206064584,
+    0.3665450464687619,
+    0.6040337227264049
+   ],
+   "n_parts": 1
+  },
+  "door_46084": {
+   "type": "close_door",
+   "cid": "46084",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.2621850718117586,
+   "width": 0.36,
+   "height": 0.4211768844446983,
+   "yaw": 180.0,
+   "ext": [
+    0.4881652922221489,
+    0.7341181885709657,
+    0.6513531607651275
+   ],
+   "n_parts": 2
+  },
+  "door_46134": {
+   "type": "close_door",
+   "cid": "46134",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.7353183868059068,
+   "width": 0.36,
+   "height": 0.6051059570506597,
+   "yaw": 180.0,
+   "ext": [
+    0.5291486346073235,
+    0.7353183868059068,
+    0.7079966881016235
+   ],
+   "n_parts": 2
+  },
+  "door_46145": {
+   "type": "close_door",
+   "cid": "46145",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_3",
+   "scale": 0.4,
+   "width": 0.21363696525804698,
+   "height": 0.2870193481445313,
+   "yaw": 180.0,
+   "ext": [
+    0.2689339309153761,
+    0.8,
+    0.4641451120376588
+   ],
+   "n_parts": 4
+  },
+  "door_46437": {
+   "type": "close_door",
+   "cid": "46437",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.999999985098839,
+   "width": 0.20829555134267655,
+   "height": 0.4839314746270854,
+   "yaw": 180.0,
+   "ext": [
+    0.12655895387293503,
+    0.8,
+    0.5468825914430232
+   ],
+   "n_parts": 2
+  },
+  "door_46480": {
+   "type": "close_door",
+   "cid": "46480",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.3407159258178358,
+   "width": 0.36,
+   "height": 0.46288751490225377,
+   "yaw": 180.0,
+   "ext": [
+    0.5308503351983662,
+    0.7495750124293367,
+    0.7183431145633357
+   ],
+   "n_parts": 2
+  },
+  "door_46490": {
+   "type": "close_door",
+   "cid": "46490",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.7866956413768164,
+   "width": 0.2622791870840559,
+   "height": 0.7459879835980032,
+   "yaw": 180.0,
+   "ext": [
+    0.27745157594105285,
+    0.5347690894911157,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_46655": {
+   "type": "close_door",
+   "cid": "46655",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4165526460447995,
+   "width": 0.194149851008216,
+   "height": 0.7124139879641497,
+   "yaw": 180.0,
+   "ext": [
+    0.18770301388905558,
+    0.4276115704654395,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_46981": {
+   "type": "close_door",
+   "cid": "46981",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.5191157047095574,
+   "width": 0.36,
+   "height": 0.45348388818228313,
+   "yaw": 180.0,
+   "ext": [
+    0.40400525064151555,
+    0.72962646464198,
+    0.7025163309485255
+   ],
+   "n_parts": 2
+  },
+  "door_47088": {
+   "type": "close_door",
+   "cid": "47088",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6171431047820092,
+   "width": 0.36,
+   "height": 0.47314296362112385,
+   "yaw": 180.0,
+   "ext": [
+    0.5142858094690482,
+    0.7405717551660874,
+    0.7097144822162815
+   ],
+   "n_parts": 2
+  },
+  "door_47133": {
+   "type": "close_door",
+   "cid": "47133",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4845134984476742,
+   "width": 0.36,
+   "height": 0.16422215048507213,
+   "yaw": 180.0,
+   "ext": [
+    0.12986354786266363,
+    0.3633851382753832,
+    0.279527030553343
+   ],
+   "n_parts": 1
+  },
+  "door_47182": {
+   "type": "close_door",
+   "cid": "47182",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.936939850989557,
+   "width": 0.18841838081906598,
+   "height": 0.6446864293630052,
+   "yaw": 180.0,
+   "ext": [
+    0.5635222015305442,
+    0.1955353760187142,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_47278": {
+   "type": "close_door",
+   "cid": "47278",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6111166260830018,
+   "width": 0.36,
+   "height": 0.42122260216471563,
+   "yaw": 180.0,
+   "ext": [
+    0.376510068734325,
+    0.7333399440145243,
+    0.650663124988954
+   ],
+   "n_parts": 2
+  },
+  "door_47315": {
+   "type": "close_door",
+   "cid": "47315",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6040262407185673,
+   "width": 0.36,
+   "height": 0.4204022816243286,
+   "yaw": 180.0,
+   "ext": [
+    0.2063003206736802,
+    0.36241579483501773,
+    0.422818379303828
+   ],
+   "n_parts": 1
+  },
+  "door_47443": {
+   "type": "close_door",
+   "cid": "47443",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.3,
+   "width": 0.16001205565407872,
+   "height": 0.24197405409067868,
+   "yaw": 180.0,
+   "ext": [
+    0.1580329343676565,
+    0.3967355310916901,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_47613": {
+   "type": "close_door",
+   "cid": "47613",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4151447089497848,
+   "width": 0.1966831331338851,
+   "height": 0.7462303824945588,
+   "yaw": 180.0,
+   "ext": [
+    0.20806067641725215,
+    0.39625310886438636,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_47651": {
+   "type": "close_door",
+   "cid": "47651",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.519628281592521,
+   "width": 0.36,
+   "height": 0.21384799406388844,
+   "yaw": 180.0,
+   "ext": [
+    0.16079653917754894,
+    0.3637397909203129,
+    0.3637398064064425
+   ],
+   "n_parts": 1
+  },
+  "door_47701": {
+   "type": "close_door",
+   "cid": "47701",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4982405448365576,
+   "width": 0.2622792733729479,
+   "height": 0.4138270651580364,
+   "yaw": 180.0,
+   "ext": [
+    0.2776387327048444,
+    0.53476909222377,
+    0.75
+   ],
+   "n_parts": 4
+  },
+  "door_47817": {
+   "type": "close_door",
+   "cid": "47817",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.3314155259587277,
+   "width": 0.36,
+   "height": 0.21417706485120908,
+   "yaw": 180.0,
+   "ext": [
+    0.1716454290026514,
+    0.3645570864561624,
+    0.3645568099014966
+   ],
+   "n_parts": 1
+  },
+  "door_47926": {
+   "type": "close_door",
+   "cid": "47926",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.44444444150100526,
+   "width": 0.23563235759316317,
+   "height": 0.29897722010660693,
+   "yaw": 180.0,
+   "ext": [
+    0.26583352325756415,
+    0.8,
+    0.46414498180717245
+   ],
+   "n_parts": 4
+  },
+  "door_48013": {
+   "type": "close_door",
+   "cid": "48013",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4166666639071923,
+   "width": 0.18928278024912726,
+   "height": 0.6688774332809617,
+   "yaw": 180.0,
+   "ext": [
+    0.21350572663436249,
+    0.4158023593107703,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_48271": {
+   "type": "close_door",
+   "cid": "48271",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.3627702152039126,
+   "width": 0.36,
+   "height": 0.5304603558959168,
+   "yaw": 180.0,
+   "ext": [
+    0.49749687200927734,
+    0.3974695817603434,
+    0.6549950839967958
+   ],
+   "n_parts": 1
+  },
+  "door_48381": {
+   "type": "close_door",
+   "cid": "48381",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.9375000209547583,
+   "width": 0.3050659093217289,
+   "height": 0.7429439461144195,
+   "yaw": 180.0,
+   "ext": [
+    0.28989602628182426,
+    0.6250004237517809,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_48452": {
+   "type": "close_door",
+   "cid": "48452",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6513064273384068,
+   "width": 0.36,
+   "height": 0.45403268915253275,
+   "yaw": 180.0,
+   "ext": [
+    0.3808251816344123,
+    0.36406267813705534,
+    0.4587933125715833
+   ],
+   "n_parts": 1
+  },
+  "door_48721": {
+   "type": "close_door",
+   "cid": "48721",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.4687392364865031,
+   "width": 0.18360658757763315,
+   "height": 0.2586478319705863,
+   "yaw": 180.0,
+   "ext": [
+    0.1467092621133626,
+    0.18587104944829352,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_48855": {
+   "type": "close_door",
+   "cid": "48855",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.3892502364362003,
+   "width": 0.36,
+   "height": 0.4659028343714219,
+   "yaw": 180.0,
+   "ext": [
+    0.5563352351600689,
+    0.7785004728724007,
+    0.746063123310946
+   ],
+   "n_parts": 2
+  },
+  "door_48859": {
+   "type": "close_door",
+   "cid": "48859",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4155207513993914,
+   "width": 0.21475722028080388,
+   "height": 0.7468127588048934,
+   "yaw": 180.0,
+   "ext": [
+    0.22718108435222725,
+    0.4399835550642816,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_49133": {
+   "type": "close_door",
+   "cid": "49133",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6808512547349944,
+   "width": 0.36,
+   "height": 0.6051061047941015,
+   "yaw": 180.0,
+   "ext": [
+    0.5291490320150288,
+    0.7353193437508627,
+    0.7079976220540639
+   ],
+   "n_parts": 2
+  },
+  "door_7236": {
+   "type": "close_door",
+   "cid": "7236",
+   "category": "Microwave",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.9399121321966097,
+   "width": 0.36,
+   "height": 0.2848218971605258,
+   "yaw": 180.0,
+   "ext": [
+    0.23171350164513174,
+    0.47509919940517453,
+    0.288996374146147
+   ],
+   "n_parts": 1
+  },
+  "door_7366": {
+   "type": "close_door",
+   "cid": "7366",
+   "category": "Microwave",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.9756684751362017,
+   "width": 0.36,
+   "height": 0.2722023766926143,
+   "yaw": 180.0,
+   "ext": [
+    0.35501273209413564,
+    0.4931762982607695,
+    0.37667698062276417
+   ],
+   "n_parts": 1
+  },
+  "door_8961": {
+   "type": "close_door",
+   "cid": "8961",
+   "category": "Door",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 0.3107906333869969,
+   "width": 0.22056305632357032,
+   "height": 0.6968171284861379,
+   "yaw": 180.0,
+   "ext": [
+    0.1366599228211754,
+    0.5128563879370006,
+    0.7499999999999999
+   ],
+   "n_parts": 2
+  },
+  "door_8997": {
+   "type": "close_door",
+   "cid": "8997",
+   "category": "Door",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6181997551355695,
+   "width": 0.34921217961646084,
+   "height": 0.7499999999999998,
+   "yaw": 180.0,
+   "ext": [
+    0.04182218208843867,
+    0.7088692240195104,
+    0.75
+   ],
+   "n_parts": 2
+  },
+  "door_9003": {
+   "type": "close_door",
+   "cid": "9003",
+   "category": "Door",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 1.0,
+   "width": 0.2550890524871648,
+   "height": 0.7133639752864838,
+   "yaw": 0.0,
+   "ext": [
+    0.1701548946119522,
+    0.2886625677347183,
+    0.7199999988079071
+   ],
+   "n_parts": 1
+  },
+  "door_9065": {
+   "type": "close_door",
+   "cid": "9065",
+   "category": "Door",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.33313074725152325,
+   "width": 0.35999999999999993,
+   "height": 0.6914801235644824,
+   "yaw": 180.0,
+   "ext": [
+    0.06606486452778007,
+    0.3638457250805684,
+    0.7037545256015193
+   ],
+   "n_parts": 1
+  },
+  "door_9070": {
+   "type": "close_door",
+   "cid": "9070",
+   "category": "Door",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.7433950486105066,
+   "width": 0.16510837808216738,
+   "height": 0.44392001337092407,
+   "yaw": 180.0,
+   "ext": [
+    0.500826399883873,
+    0.5016960239755,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_9127": {
+   "type": "close_door",
+   "cid": "9127",
+   "category": "Door",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.3125007827786168,
+   "width": 0.3292691352332965,
+   "height": 0.7317090353506637,
+   "yaw": 0.0,
+   "ext": [
+    0.05697228781196465,
+    0.36585472896967025,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "door_9410": {
+   "type": "close_door",
+   "cid": "9410",
+   "category": "Door",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.7808839416079911,
+   "width": 0.2870398092561816,
+   "height": 0.6171352527999894,
+   "yaw": 0.0,
+   "ext": [
+    0.11022989437079204,
+    0.40898510752744066,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_19836": {
+   "type": "close_drawer",
+   "cid": "19836",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.8461905326145973,
+   "width": 0.2727339909450658,
+   "height": 0.12070527528038139,
+   "yaw": 180.0,
+   "ext": [
+    0.6999999999999998,
+    0.7615714843968264,
+    0.4724991797701394
+   ],
+   "n_parts": 2
+  },
+  "drawer_19898": {
+   "type": "close_drawer",
+   "cid": "19898",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_3",
+   "scale": 0.666666673289405,
+   "width": 0.2428573692128794,
+   "height": 0.08095201433650666,
+   "yaw": 180.0,
+   "ext": [
+    0.3904762860106093,
+    0.8,
+    0.4476194823545166
+   ],
+   "n_parts": 6
+  },
+  "drawer_20043": {
+   "type": "close_drawer",
+   "cid": "20043",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 1.0,
+   "width": 0.22604184318333864,
+   "height": 0.05286438809707761,
+   "yaw": 180.0,
+   "ext": [
+    0.2770746648311616,
+    0.6999999880790712,
+    0.46666649729013454
+   ],
+   "n_parts": 2
+  },
+  "drawer_20279": {
+   "type": "close_drawer",
+   "cid": "20279",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.666666673289405,
+   "width": 0.2813186586530872,
+   "height": 0.10548390056176903,
+   "yaw": 180.0,
+   "ext": [
+    0.5359650108810767,
+    0.8,
+    0.36483517651592884
+   ],
+   "n_parts": 1
+  },
+  "drawer_20411": {
+   "type": "close_drawer",
+   "cid": "20411",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.9999999801317851,
+   "width": 0.45681815431876654,
+   "height": 0.2250002652406639,
+   "yaw": 180.0,
+   "ext": [
+    0.5045462150465208,
+    0.6272734278982197,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_20453": {
+   "type": "close_drawer",
+   "cid": "20453",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 1.0,
+   "width": 0.2031250074505806,
+   "height": 0.0781249292194845,
+   "yaw": 180.0,
+   "ext": [
+    0.37499974668026004,
+    0.7500000000000002,
+    0.3828124552965166
+   ],
+   "n_parts": 1
+  },
+  "drawer_20555": {
+   "type": "close_drawer",
+   "cid": "20555",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6481482368601484,
+   "width": 0.6354168485620387,
+   "height": 0.15277736945217849,
+   "yaw": 180.0,
+   "ext": [
+    0.4583333011394623,
+    0.7777778765056492,
+    0.7499999999999999
+   ],
+   "n_parts": 1
+  },
+  "drawer_20985": {
+   "type": "close_drawer",
+   "cid": "20985",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4444444562182016,
+   "width": 0.18510736187583499,
+   "height": 0.0497024502940298,
+   "yaw": 180.0,
+   "ext": [
+    0.49442732319374433,
+    0.7999999999999999,
+    0.19881425165638014
+   ],
+   "n_parts": 1
+  },
+  "drawer_22241": {
+   "type": "close_drawer",
+   "cid": "22241",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6250000217308607,
+   "width": 0.30175518362366316,
+   "height": 0.09343581599022316,
+   "yaw": 180.0,
+   "ext": [
+    0.6035103672473259,
+    0.4170323215138231,
+    0.7499999999999999
+   ],
+   "n_parts": 1
+  },
+  "drawer_22301": {
+   "type": "close_drawer",
+   "cid": "22301",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 1.0,
+   "width": 0.25294139236211777,
+   "height": 0.0794118866324427,
+   "yaw": 180.0,
+   "ext": [
+    0.5058822482824328,
+    0.4941183358084842,
+    0.700000025331974
+   ],
+   "n_parts": 1
+  },
+  "drawer_22339": {
+   "type": "close_drawer",
+   "cid": "22339",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.666666673289405,
+   "width": 0.2808510887707381,
+   "height": 0.04253512414828066,
+   "yaw": 180.0,
+   "ext": [
+    0.26382939282883633,
+    0.8,
+    0.45531929985005964
+   ],
+   "n_parts": 1
+  },
+  "drawer_22692": {
+   "type": "close_drawer",
+   "cid": "22692",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.2830579242833956,
+   "width": 0.707644810708489,
+   "height": 0.2266673265859597,
+   "yaw": 180.0,
+   "ext": [
+    0.6999999999999998,
+    0.7076448107084893,
+    0.49039789228815595
+   ],
+   "n_parts": 1
+  },
+  "drawer_24644": {
+   "type": "close_drawer",
+   "cid": "24644",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6666666401757143,
+   "width": 0.6528395750983724,
+   "height": 0.17959243338932862,
+   "yaw": 180.0,
+   "ext": [
+    0.6022335051602721,
+    0.8,
+    0.6857147341682619
+   ],
+   "n_parts": 1
+  },
+  "drawer_26503": {
+   "type": "close_drawer",
+   "cid": "26503",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 1.0,
+   "width": 0.1906248852610588,
+   "height": 0.05624991189688455,
+   "yaw": 180.0,
+   "ext": [
+    0.20000013709068312,
+    0.30000004172325145,
+    0.34999999776482593
+   ],
+   "n_parts": 1
+  },
+  "drawer_26525": {
+   "type": "close_drawer",
+   "cid": "26525",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.9375000209547582,
+   "width": 0.42749973038210853,
+   "height": 0.15000034226105377,
+   "yaw": 180.0,
+   "ext": [
+    0.5100001508742606,
+    0.6000002514571008,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_26657": {
+   "type": "close_drawer",
+   "cid": "26657",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 0.666666673289405,
+   "width": 0.3491376812794574,
+   "height": 0.05867461670115209,
+   "yaw": 180.0,
+   "ext": [
+    0.44800089248022357,
+    0.8,
+    0.49162573110685476
+   ],
+   "n_parts": 2
+  },
+  "drawer_26806": {
+   "type": "close_drawer",
+   "cid": "26806",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.9375000034924595,
+   "width": 0.4367305168387686,
+   "height": 0.06718911954085965,
+   "yaw": 180.0,
+   "ext": [
+    0.36050406418928543,
+    0.5434002654381106,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_27044": {
+   "type": "close_drawer",
+   "cid": "27044",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 1.0,
+   "width": 0.42356351017951965,
+   "height": 0.14254528842866432,
+   "yaw": 180.0,
+   "ext": [
+    0.42763686180114774,
+    0.560000002384186,
+    0.5396366715431216
+   ],
+   "n_parts": 1
+  },
+  "drawer_27189": {
+   "type": "close_drawer",
+   "cid": "27189",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.38888897645622617,
+   "width": 0.5375296690464598,
+   "height": 0.15720732262597492,
+   "yaw": 180.0,
+   "ext": [
+    0.6999999999999998,
+    0.650419924751106,
+    0.5958905667747345
+   ],
+   "n_parts": 1
+  },
+  "drawer_28668": {
+   "type": "close_drawer",
+   "cid": "28668",
+   "category": "Table",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.5984098184437414,
+   "width": 0.37111321167350614,
+   "height": 0.07263458940993002,
+   "yaw": 180.0,
+   "ext": [
+    0.6999999999999998,
+    0.6758547582544934,
+    0.7180917839158902
+   ],
+   "n_parts": 1
+  },
+  "drawer_29133": {
+   "type": "close_drawer",
+   "cid": "29133",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6667572515425293,
+   "width": 0.201881303675066,
+   "height": 0.1057636034790793,
+   "yaw": 180.0,
+   "ext": [
+    0.46969143052899776,
+    0.8,
+    0.34043282031268485
+   ],
+   "n_parts": 2
+  },
+  "drawer_29921": {
+   "type": "close_drawer",
+   "cid": "29921",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.9615384233303571,
+   "width": 0.4615381463216027,
+   "height": 0.18749936598427264,
+   "yaw": 180.0,
+   "ext": [
+    0.5604805345374898,
+    0.6057684283990445,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_30663": {
+   "type": "close_drawer",
+   "cid": "30663",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6676923228459953,
+   "width": 0.134326249383573,
+   "height": 0.12168183708339973,
+   "yaw": 180.0,
+   "ext": [
+    0.42843810531161675,
+    0.8,
+    0.3870838001877749
+   ],
+   "n_parts": 3
+  },
+  "drawer_32174": {
+   "type": "close_drawer",
+   "cid": "32174",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6666666732894049,
+   "width": 0.2338291330519233,
+   "height": 0.0966668535934574,
+   "yaw": 180.0,
+   "ext": [
+    0.4666664448049314,
+    0.8,
+    0.493336483769978
+   ],
+   "n_parts": 1
+  },
+  "drawer_32324": {
+   "type": "close_drawer",
+   "cid": "32324",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 1.0,
+   "width": 0.2782610559370369,
+   "height": 0.07652157172560692,
+   "yaw": 180.0,
+   "ext": [
+    0.43826051056385074,
+    0.7999999821186068,
+    0.5568533390760423
+   ],
+   "n_parts": 3
+  },
+  "drawer_32625": {
+   "type": "close_drawer",
+   "cid": "32625",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.666666673289405,
+   "width": 0.16695557203844757,
+   "height": 0.18341573509986944,
+   "yaw": 180.0,
+   "ext": [
+    0.2666670110490625,
+    0.8,
+    0.5573329980903169
+   ],
+   "n_parts": 4
+  },
+  "drawer_34617": {
+   "type": "close_drawer",
+   "cid": "34617",
+   "category": "Table",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 1.0,
+   "width": 0.2296877996996045,
+   "height": 0.04507615417242061,
+   "yaw": 180.0,
+   "ext": [
+    0.22272699326276812,
+    0.7000000178813935,
+    0.3075757995247842
+   ],
+   "n_parts": 2
+  },
+  "drawer_40417": {
+   "type": "close_drawer",
+   "cid": "40417",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_3",
+   "scale": 0.6666666732894051,
+   "width": 0.2350003047287495,
+   "height": 0.09273207279773626,
+   "yaw": 180.0,
+   "ext": [
+    0.2614380276014313,
+    0.8,
+    0.4641454265926822
+   ],
+   "n_parts": 2
+  },
+  "drawer_44826": {
+   "type": "close_drawer",
+   "cid": "44826",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6666666732894051,
+   "width": 0.3363953365524147,
+   "height": 0.13245752088683369,
+   "yaw": 180.0,
+   "ext": [
+    0.4929504706153657,
+    0.8,
+    0.6612537568932153
+   ],
+   "n_parts": 1
+  },
+  "drawer_45168": {
+   "type": "close_drawer",
+   "cid": "45168",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.37442617143869206,
+   "width": 0.3825660585762195,
+   "height": 0.1492278644829044,
+   "yaw": 180.0,
+   "ext": [
+    0.5635251510828087,
+    0.39070567790327965,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_45238": {
+   "type": "close_drawer",
+   "cid": "45238",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_3",
+   "scale": 0.6666666732894051,
+   "width": 0.3923075635463751,
+   "height": 0.14102521182125016,
+   "yaw": 180.0,
+   "ext": [
+    0.5410257961624563,
+    0.8,
+    0.7098078003506643
+   ],
+   "n_parts": 2
+  },
+  "drawer_45271": {
+   "type": "close_drawer",
+   "cid": "45271",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6666666732894051,
+   "width": 0.2352568133200885,
+   "height": 0.0918893351345195,
+   "yaw": 180.0,
+   "ext": [
+    0.26833352337690747,
+    0.8,
+    0.46414500936016456
+   ],
+   "n_parts": 2
+  },
+  "drawer_45622": {
+   "type": "close_drawer",
+   "cid": "45622",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.3557308806813796,
+   "width": 0.767083767787163,
+   "height": 0.14616091766996017,
+   "yaw": 180.0,
+   "ext": [
+    0.5644949559652835,
+    0.7826079120551798,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_45632": {
+   "type": "close_drawer",
+   "cid": "45632",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.7789424681685593,
+   "width": 0.771602502872382,
+   "height": 0.14914346217369986,
+   "yaw": 180.0,
+   "ext": [
+    0.4301481107416698,
+    0.7789424681685593,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_45636": {
+   "type": "close_drawer",
+   "cid": "45636",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.4,
+   "width": 0.3928890109062195,
+   "height": 0.14175899028778077,
+   "yaw": 180.0,
+   "ext": [
+    0.5308705572860762,
+    0.8,
+    0.7098083496093751
+   ],
+   "n_parts": 2
+  },
+  "drawer_45687": {
+   "type": "close_drawer",
+   "cid": "45687",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6666666732894051,
+   "width": 0.3361975683390853,
+   "height": 0.1313939703642723,
+   "yaw": 180.0,
+   "ext": [
+    0.49516151271444964,
+    0.8,
+    0.6612539158389362
+   ],
+   "n_parts": 1
+  },
+  "drawer_45689": {
+   "type": "close_drawer",
+   "cid": "45689",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.4444444415010052,
+   "width": 0.33650637774661923,
+   "height": 0.13174407262441798,
+   "yaw": 180.0,
+   "ext": [
+    0.49404786133519757,
+    0.7999999999999999,
+    0.661264468158189
+   ],
+   "n_parts": 1
+  },
+  "drawer_45784": {
+   "type": "close_drawer",
+   "cid": "45784",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6230833109263421,
+   "width": 0.4477694335463111,
+   "height": 0.14977331490760643,
+   "yaw": 180.0,
+   "ext": [
+    0.4331706688819819,
+    0.45512130971710735,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_45841": {
+   "type": "close_drawer",
+   "cid": "45841",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_3",
+   "scale": 0.9997573572911966,
+   "width": 0.6617203396146631,
+   "height": 0.2103259612758308,
+   "yaw": 180.0,
+   "ext": [
+    0.6999999999999998,
+    0.6721974854390325,
+    0.633812320636212
+   ],
+   "n_parts": 3
+  },
+  "drawer_45984": {
+   "type": "close_drawer",
+   "cid": "45984",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 1.0,
+   "width": 0.35931745171546936,
+   "height": 0.12327638268470764,
+   "yaw": 180.0,
+   "ext": [
+    0.3507777750492095,
+    0.36521756649017334,
+    0.6018456816673279
+   ],
+   "n_parts": 1
+  },
+  "drawer_46045": {
+   "type": "close_drawer",
+   "cid": "46045",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6230832800723718,
+   "width": 0.44699494037784665,
+   "height": 0.14899828870017726,
+   "yaw": 180.0,
+   "ext": [
+    0.43433753047870216,
+    0.45512158428957533,
+    0.7500000000000001
+   ],
+   "n_parts": 1
+  },
+  "drawer_46084": {
+   "type": "close_drawer",
+   "cid": "46084",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_3",
+   "scale": 0.28571429057997105,
+   "width": 0.3923073871613807,
+   "height": 0.1410257499733269,
+   "yaw": 180.0,
+   "ext": [
+    0.5319746055303834,
+    0.7999999999999999,
+    0.7098074080230067
+   ],
+   "n_parts": 2
+  },
+  "drawer_46145": {
+   "type": "close_drawer",
+   "cid": "46145",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_5",
+   "scale": 0.4,
+   "width": 0.2140322804450989,
+   "height": 0.0800832867622376,
+   "yaw": 180.0,
+   "ext": [
+    0.2689339309153761,
+    0.8,
+    0.4641451120376588
+   ],
+   "n_parts": 2
+  },
+  "drawer_46172": {
+   "type": "close_drawer",
+   "cid": "46172",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_10",
+   "scale": 0.29851108282633776,
+   "width": 0.39284851596512865,
+   "height": 0.12232284715376006,
+   "yaw": 180.0,
+   "ext": [
+    0.41601400864921945,
+    0.40030205153490755,
+    0.7500000000000001
+   ],
+   "n_parts": 11
+  },
+  "drawer_46466": {
+   "type": "close_drawer",
+   "cid": "46466",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.6232048684314339,
+   "width": 0.5121122023257199,
+   "height": 0.21405775716444206,
+   "yaw": 180.0,
+   "ext": [
+    0.4341841429481397,
+    0.520240896393088,
+    0.75
+   ],
+   "n_parts": 4
+  },
+  "drawer_46537": {
+   "type": "close_drawer",
+   "cid": "46537",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.6245686671220296,
+   "width": 0.5794053060067863,
+   "height": 0.24748682008439848,
+   "yaw": 180.0,
+   "ext": [
+    0.4283354746415063,
+    0.5865516986693958,
+    0.7500000000000001
+   ],
+   "n_parts": 3
+  },
+  "drawer_46653": {
+   "type": "close_drawer",
+   "cid": "46653",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_3",
+   "scale": 0.6218980621732393,
+   "width": 0.39284834096917925,
+   "height": 0.2467022874621449,
+   "yaw": 180.0,
+   "ext": [
+    0.4176552561602345,
+    0.40030221798186116,
+    0.75
+   ],
+   "n_parts": 3
+  },
+  "drawer_46762": {
+   "type": "close_drawer",
+   "cid": "46762",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.997127937647172,
+   "width": 0.5124991827899729,
+   "height": 0.21444458840548358,
+   "yaw": 180.0,
+   "ext": [
+    0.4336559480408949,
+    0.5202406282354087,
+    0.75
+   ],
+   "n_parts": 4
+  },
+  "drawer_46879": {
+   "type": "close_drawer",
+   "cid": "46879",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 0.41666665010982157,
+   "width": 0.2471661221120309,
+   "height": 0.0678252029289722,
+   "yaw": 180.0,
+   "ext": [
+    0.15890360488877286,
+    0.2659254912167593,
+    0.75
+   ],
+   "n_parts": 3
+  },
+  "drawer_46981": {
+   "type": "close_drawer",
+   "cid": "46981",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.5542031713433511,
+   "width": 0.7708290105873673,
+   "height": 0.14875644646123407,
+   "yaw": 180.0,
+   "ext": [
+    0.4313123049709406,
+    0.7789425304072833,
+    0.7499999999999999
+   ],
+   "n_parts": 1
+  },
+  "drawer_47088": {
+   "type": "close_drawer",
+   "cid": "47088",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_2",
+   "scale": 0.6521739941689025,
+   "width": 0.7717393845151049,
+   "height": 0.1467388143836495,
+   "yaw": 180.0,
+   "ext": [
+    0.5434782109804007,
+    0.7826088241007625,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_47178": {
+   "type": "close_drawer",
+   "cid": "47178",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.625000006208817,
+   "width": 0.3750002421438717,
+   "height": 0.24320667152684597,
+   "yaw": 180.0,
+   "ext": [
+    0.5534038375159483,
+    0.3913042174409251,
+    0.75
+   ],
+   "n_parts": 3
+  },
+  "drawer_47185": {
+   "type": "close_drawer",
+   "cid": "47185",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.8307778027532986,
+   "width": 0.44733347378900146,
+   "height": 0.1493380503945562,
+   "yaw": 180.0,
+   "ext": [
+    0.4384824738777742,
+    0.45512152545947704,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_47235": {
+   "type": "close_drawer",
+   "cid": "47235",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_4",
+   "scale": 0.666666673289405,
+   "width": 0.39342485588341813,
+   "height": 0.1534248754722364,
+   "yaw": 180.0,
+   "ext": [
+    0.2871234147461598,
+    0.8,
+    0.4383561058675857
+   ],
+   "n_parts": 6
+  },
+  "drawer_47296": {
+   "type": "close_drawer",
+   "cid": "47296",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.3747994780471949,
+   "width": 0.3700678435585628,
+   "height": 0.1961976899674446,
+   "yaw": 180.0,
+   "ext": [
+    0.5998613537549827,
+    0.4151626750724642,
+    0.75
+   ],
+   "n_parts": 3
+  },
+  "drawer_47466": {
+   "type": "close_drawer",
+   "cid": "47466",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_9",
+   "scale": 0.6250000062088172,
+   "width": 0.19303086405526476,
+   "height": 0.06504157622696535,
+   "yaw": 270.0,
+   "ext": [
+    0.22532814406184545,
+    0.27452711288657905,
+    0.75
+   ],
+   "n_parts": 10
+  },
+  "drawer_47926": {
+   "type": "close_drawer",
+   "cid": "47926",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_5",
+   "scale": 0.44444444150100526,
+   "width": 0.23555452137818259,
+   "height": 0.0919436740084246,
+   "yaw": 180.0,
+   "ext": [
+    0.26583352325756415,
+    0.8,
+    0.46414498180717245
+   ],
+   "n_parts": 2
+  },
+  "drawer_48063": {
+   "type": "close_drawer",
+   "cid": "48063",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_2",
+   "scale": 0.6491288364927791,
+   "width": 0.736452816520746,
+   "height": 0.130212709188557,
+   "yaw": 180.0,
+   "ext": [
+    0.44695225998805443,
+    0.7789546347442099,
+    0.7499999999999999
+   ],
+   "n_parts": 1
+  },
+  "drawer_48253": {
+   "type": "close_drawer",
+   "cid": "48253",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_1",
+   "scale": 0.6813373712452607,
+   "width": 0.5440987164202912,
+   "height": 0.2282353468460865,
+   "yaw": 180.0,
+   "ext": [
+    0.4381700286241672,
+    0.5865422961419507,
+    0.7499999999999999
+   ],
+   "n_parts": 3
+  },
+  "drawer_48497": {
+   "type": "close_drawer",
+   "cid": "48497",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_3",
+   "scale": 0.2343750052386896,
+   "width": 0.17220018350780425,
+   "height": 0.08399983124434578,
+   "yaw": 180.0,
+   "ext": [
+    0.15542251870980553,
+    0.48000014528632495,
+    0.75
+   ],
+   "n_parts": 8
+  },
+  "drawer_48517": {
+   "type": "close_drawer",
+   "cid": "48517",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_1",
+   "scale": 0.6666666401757144,
+   "width": 0.780444273136287,
+   "height": 0.2488889148279462,
+   "yaw": 180.0,
+   "ext": [
+    0.465777676670644,
+    0.8,
+    0.7111106828407178
+   ],
+   "n_parts": 3
+  },
+  "drawer_48740": {
+   "type": "close_drawer",
+   "cid": "48740",
+   "category": "StorageFurniture",
+   "split": "train",
+   "joint": "joint_0",
+   "scale": 0.34066868562263036,
+   "width": 0.5792457813832289,
+   "height": 0.24795809804747793,
+   "yaw": 180.0,
+   "ext": [
+    0.43262956858096063,
+    0.5865423367528227,
+    0.7499999999999999
+   ],
+   "n_parts": 3
+  },
+  "drawer_48855": {
+   "type": "close_drawer",
+   "cid": "48855",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 0.39130425858815127,
+   "width": 0.7450871038238244,
+   "height": 0.13073032445423352,
+   "yaw": 180.0,
+   "ext": [
+    0.5592709428102218,
+    0.7826085171763025,
+    0.75
+   ],
+   "n_parts": 1
+  },
+  "drawer_48876": {
+   "type": "close_drawer",
+   "cid": "48876",
+   "category": "StorageFurniture",
+   "split": "heldout",
+   "joint": "joint_0",
+   "scale": 1.0,
+   "width": 0.5016307979822159,
+   "height": 0.21431143581867218,
+   "yaw": 180.0,
+   "ext": [
+    0.37916673719883,
+    0.5086956173181534,
+    0.6504586338996888
+   ],
+   "n_parts": 3
+  },
+  "push_objaverse_001d1b57e9df42": {
+   "type": "push_region",
+   "cid": "objaverse_001d1b57e9df4273bede948b26429429",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.050916530191898346,
+    0.05091653764247894,
+    0.14999999955762178
+   ]
+  },
+  "push_objaverse_057932f264fe4f": {
+   "type": "push_region",
+   "cid": "objaverse_057932f264fe4f84b070fc3d9104fde8",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 0.7199999678134932,
+   "ext": [
+    0.18,
+    0.13999320477277613,
+    0.17448561119352526
+   ]
+  },
+  "push_objaverse_072d0468bb9744": {
+   "type": "push_region",
+   "cid": "objaverse_072d0468bb97447ab1ca7e3edea25f1f",
+   "category": "Chair",
+   "split": "train",
+   "scale": 0.8999999698251495,
+   "ext": [
+    0.08203870267291245,
+    0.18,
+    0.0558642574948135
+   ]
+  },
+  "push_objaverse_0772a648d4af4f": {
+   "type": "push_region",
+   "cid": "objaverse_0772a648d4af4f56a74999169bcebd57",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 0.7199999785423284,
+   "ext": [
+    0.18,
+    0.14371717501529527,
+    0.1582403476688162
+   ]
+  },
+  "push_objaverse_0815eb999f1448": {
+   "type": "push_region",
+   "cid": "objaverse_0815eb999f144886b882cb5e2153f6c3",
+   "category": "Clock",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.06329421699047089,
+    0.14999999850988388,
+    0.14954297244548798
+   ]
+  },
+  "push_objaverse_0a6298cc21954f": {
+   "type": "push_region",
+   "cid": "objaverse_0a6298cc21954fd59609834bc55663c7",
+   "category": "Drawer",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.07301545981317759,
+    0.03758629865478724,
+    0.06158715230412781
+   ]
+  },
+  "push_objaverse_0c2ec0a278fc4c": {
+   "type": "push_region",
+   "cid": "objaverse_0c2ec0a278fc4ce6b5ad63a3aa0280ad",
+   "category": "Notebook",
+   "split": "train",
+   "scale": 0.8999999865889551,
+   "ext": [
+    0.12257395110914183,
+    0.18,
+    0.020471369915137143
+   ]
+  },
+  "push_objaverse_0c55bd8e293840": {
+   "type": "push_region",
+   "cid": "objaverse_0c55bd8e29384070a72c33ef744d11be",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 0.72,
+   "ext": [
+    0.18,
+    0.1368018114566803,
+    0.15733339726924897
+   ]
+  },
+  "push_objaverse_0c770364d18042": {
+   "type": "push_region",
+   "cid": "objaverse_0c770364d18042148f398a0dcc722d9e",
+   "category": "Cup",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.04116418957710266,
+    0.04391316487453878
+   ]
+  },
+  "push_objaverse_1018cd118d4f47": {
+   "type": "push_region",
+   "cid": "objaverse_1018cd118d4f476bb8051a121485d27b",
+   "category": "Bottle",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.0883617028594017,
+    0.08835135027766228,
+    0.20000000670552254
+   ]
+  },
+  "push_objaverse_15986a1a263f40": {
+   "type": "push_region",
+   "cid": "objaverse_15986a1a263f40dcb7f861892f08fbcc",
+   "category": "Phone",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.043889570981264114,
+    0.024072864194749855
+   ]
+  },
+  "push_objaverse_1a8a309a90c044": {
+   "type": "push_region",
+   "cid": "objaverse_1a8a309a90c0441b92d078dd8435228c",
+   "category": "Phone",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.11999999731779099,
+    0.10360563918948174,
+    0.06914339680224657
+   ]
+  },
+  "push_objaverse_1bc2987dfc0547": {
+   "type": "push_region",
+   "cid": "objaverse_1bc2987dfc054796b5ab09f1bff1e569",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.09333953633904457,
+    0.09437743201851845,
+    0.19999999682113412
+   ]
+  },
+  "push_objaverse_1dd7467ee6b947": {
+   "type": "push_region",
+   "cid": "objaverse_1dd7467ee6b947e6b6cd03368c00a8e1",
+   "category": "Mug",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.12627360969781876,
+    0.10021255910396576,
+    0.1129881739616394
+   ]
+  },
+  "push_objaverse_1e23d9b649a643": {
+   "type": "push_region",
+   "cid": "objaverse_1e23d9b649a643528ce00de750e858de",
+   "category": "Bowl",
+   "split": "train",
+   "scale": 0.8265440311601111,
+   "ext": [
+    0.18,
+    0.17900367181216675,
+    0.09550233762245132
+   ]
+  },
+  "push_objaverse_266b1bfc504a40": {
+   "type": "push_region",
+   "cid": "objaverse_266b1bfc504a40bebb03fad1f7fd90fb",
+   "category": "Marker",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.047652922570705414,
+    0.05000000121071935,
+    0.049820331390947104
+   ]
+  },
+  "push_objaverse_27234b8a603d41": {
+   "type": "push_region",
+   "cid": "objaverse_27234b8a603d412c903b156c632b4f5e",
+   "category": "Box",
+   "split": "train",
+   "scale": 0.5142857230439479,
+   "ext": [
+    0.18,
+    0.15275094769258069,
+    0.060744475224094305
+   ]
+  },
+  "push_objaverse_28f3639867884b": {
+   "type": "push_region",
+   "cid": "objaverse_28f3639867884b1ab9357e990899d9d6",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05144438147544861,
+    0.05149143934249878,
+    0.15000000223517418
+   ]
+  },
+  "push_objaverse_2e5f007e3e1547": {
+   "type": "push_region",
+   "cid": "objaverse_2e5f007e3e1547598c75f0c399e9970a",
+   "category": "Phone",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.10772372409701347,
+    0.05067405663430691,
+    0.14999999850988388
+   ]
+  },
+  "push_objaverse_31b7048a2fbe4a": {
+   "type": "push_region",
+   "cid": "objaverse_31b7048a2fbe4a038a9f216f1a966bb2",
+   "category": "Mug",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.08000000193715096,
+    0.05537852644920349,
+    0.06045352267574344
+   ]
+  },
+  "push_objaverse_34c1665d16fd47": {
+   "type": "push_region",
+   "cid": "objaverse_34c1665d16fd470ba8a126583f1cd839",
+   "category": "Phone",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.09869234636425972,
+    0.14999999478459358,
+    0.07262346148490906
+   ]
+  },
+  "push_objaverse_384ae2f1edf44f": {
+   "type": "push_region",
+   "cid": "objaverse_384ae2f1edf44f76849cfbc0321aace4",
+   "category": "Camera",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.09977587312459946,
+    0.10922378674149513,
+    0.14999999478459358
+   ]
+  },
+  "push_objaverse_38d6d1c01caa49": {
+   "type": "push_region",
+   "cid": "objaverse_38d6d1c01caa499cbbe2c4b2a037b073",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.11414938047528267,
+    0.10794061794877052,
+    0.24999998998828232
+   ]
+  },
+  "push_objaverse_3ee00f7e146744": {
+   "type": "push_region",
+   "cid": "objaverse_3ee00f7e14674461af4241f5ef7ed039",
+   "category": "Desk",
+   "split": "train",
+   "scale": 0.6935991051410657,
+   "ext": [
+    0.08540063777223895,
+    0.18,
+    0.1250686093613707
+   ]
+  },
+  "push_objaverse_3f829fe1671244": {
+   "type": "push_region",
+   "cid": "objaverse_3f829fe16712442ba627d3c7e0801437",
+   "category": "Camera",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.12000000104308128,
+    0.04731117933988571,
+    0.055785848293453455
+   ]
+  },
+  "push_objaverse_3fd793a9686b42": {
+   "type": "push_region",
+   "cid": "objaverse_3fd793a9686b42a48f2e774ca49c7ef9",
+   "category": "Bottle",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.0501067116856575,
+    0.0501067079603672,
+    0.1498614400625229
+   ]
+  },
+  "push_objaverse_403bd381bc374b": {
+   "type": "push_region",
+   "cid": "objaverse_403bd381bc374b09a2a0c0849c0035f8",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 0.7999999878212946,
+   "ext": [
+    0.09822380393225277,
+    0.09809563010607901,
+    0.28
+   ]
+  },
+  "push_objaverse_4176a01b6d0b4d": {
+   "type": "push_region",
+   "cid": "objaverse_4176a01b6d0b4d13ad165c0df278a6b5",
+   "category": "Phone",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.09396734833717346,
+    0.12000000104308128,
+    0.04999840458185645
+   ]
+  },
+  "push_objaverse_44d7675cc83d45": {
+   "type": "push_region",
+   "cid": "objaverse_44d7675cc83d45149c6a48f95c891bcb",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 0.72,
+   "ext": [
+    0.18,
+    0.1220866870880127,
+    0.1720739409327507
+   ]
+  },
+  "push_objaverse_488908ebe8964b": {
+   "type": "push_region",
+   "cid": "objaverse_488908ebe8964bb38e78dc43258808ae",
+   "category": "Fishbowl",
+   "split": "train",
+   "scale": 0.9086209290087546,
+   "ext": [
+    0.18,
+    0.1455235072919271,
+    0.19989660915020643
+   ]
+  },
+  "push_objaverse_4d07a76bc1754c": {
+   "type": "push_region",
+   "cid": "objaverse_4d07a76bc1754ce0811e5d44fd4b34aa",
+   "category": "Knob",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.03258943930268288,
+    0.03999999907886241,
+    0.03258943845867179
+   ]
+  },
+  "push_objaverse_4f3edd9bf5fb4b": {
+   "type": "push_region",
+   "cid": "objaverse_4f3edd9bf5fb4b6ab11433cbd9e19c74",
+   "category": "Cup",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.036773836240172386,
+    0.040535395964980125
+   ]
+  },
+  "push_objaverse_57cd9f1e47634f": {
+   "type": "push_region",
+   "cid": "objaverse_57cd9f1e47634f4d90c0ac2d0247f73d",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.14999999850988388,
+    0.11002938076853752,
+    0.14952482207445428
+   ]
+  },
+  "push_objaverse_59a9055a9a294e": {
+   "type": "push_region",
+   "cid": "objaverse_59a9055a9a294e7cb5f79e102606c181",
+   "category": "SpeakerSteroEquipment",
+   "split": "train",
+   "scale": 0.8999999865889551,
+   "ext": [
+    0.06374815961348772,
+    0.18,
+    0.07574591840437175
+   ]
+  },
+  "push_objaverse_5b8a34ec3e9d4d": {
+   "type": "push_region",
+   "cid": "objaverse_5b8a34ec3e9d4d15bf7d868ff576c9b0",
+   "category": "Vase",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.06806204840540886,
+    0.06736370548605919,
+    0.12000000290572643
+   ]
+  },
+  "push_objaverse_5ca52fd352f741": {
+   "type": "push_region",
+   "cid": "objaverse_5ca52fd352f7419daaa2523bf586f64b",
+   "category": "Suitcase",
+   "split": "train",
+   "scale": 0.5454545484101476,
+   "ext": [
+    0.17999999999999997,
+    0.14914109878919596,
+    0.06648324872408806
+   ]
+  },
+  "push_objaverse_5cd13916f89e45": {
+   "type": "push_region",
+   "cid": "objaverse_5cd13916f89e4552a25efa27e03170b7",
+   "category": "Backpack",
+   "split": "heldout",
+   "scale": 0.5539846043990969,
+   "ext": [
+    0.18,
+    0.1124191978603004,
+    0.2326735265832085
+   ]
+  },
+  "push_objaverse_5ef8564938fe4d": {
+   "type": "push_region",
+   "cid": "objaverse_5ef8564938fe4de39fac93c3fd496015",
+   "category": "Vase",
+   "split": "train",
+   "scale": 0.6928513312654928,
+   "ext": [
+    0.18,
+    0.17144101957175534,
+    0.24249798246178547
+   ]
+  },
+  "push_objaverse_6acaac9c73214e": {
+   "type": "push_region",
+   "cid": "objaverse_6acaac9c73214edeb4145bb3d4d75906",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.15000000223517418,
+    0.0499967010691762,
+    0.08098873747439939
+   ]
+  },
+  "push_objaverse_6add0a1fa81942": {
+   "type": "push_region",
+   "cid": "objaverse_6add0a1fa81942acbb24504b130661c1",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.08869904279708862,
+    0.08869905024766922,
+    0.2500000074505806
+   ]
+  },
+  "push_objaverse_6c7affca797a4b": {
+   "type": "push_region",
+   "cid": "objaverse_6c7affca797a4bd29edf63c9120248fe",
+   "category": "Notebook",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.15775396674871445,
+    0.1430978886783123,
+    0.2199268825352192
+   ]
+  },
+  "push_objaverse_6dc7ad3cc7ed49": {
+   "type": "push_region",
+   "cid": "objaverse_6dc7ad3cc7ed490eacbcf168d652d6dc",
+   "category": "Box",
+   "split": "train",
+   "scale": 0.749999993480742,
+   "ext": [
+    0.18,
+    0.10482950044944074,
+    0.08332998396107319
+   ]
+  },
+  "push_objaverse_6eef299b1aac4f": {
+   "type": "push_region",
+   "cid": "objaverse_6eef299b1aac4ff29f238abca0f7cff3",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 0.72,
+   "ext": [
+    0.05286713093519211,
+    0.18,
+    0.05286713361740112
+   ]
+  },
+  "push_objaverse_713a1d5203a142": {
+   "type": "push_region",
+   "cid": "objaverse_713a1d5203a1423285c789fa0531ad62",
+   "category": "Kettle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.14999999478459358,
+    0.11376103013753891,
+    0.13370182365179062
+   ]
+  },
+  "push_objaverse_74977c16a33f4c": {
+   "type": "push_region",
+   "cid": "objaverse_74977c16a33f4c388d69380bbcff2283",
+   "category": "Joystick",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.09419526532292366,
+    0.11999999731779099,
+    0.04127628356218338
+   ]
+  },
+  "push_objaverse_7609bd23a74f40": {
+   "type": "push_region",
+   "cid": "objaverse_7609bd23a74f408694fb4847ae69b3dd",
+   "category": "SpeakerSteroEquipment",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.08548899739980698,
+    0.14999999850988388,
+    0.09857337176799774
+   ]
+  },
+  "push_objaverse_76b5e2b5f6e642": {
+   "type": "push_region",
+   "cid": "objaverse_76b5e2b5f6e6420aaf70fae98089015b",
+   "category": "Phone",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.050000000730506144,
+    0.050000000730506144,
+    0.02473388984799385
+   ]
+  },
+  "push_objaverse_773d387e68c141": {
+   "type": "push_region",
+   "cid": "objaverse_773d387e68c14127a0fb1101b0b9a751",
+   "category": "Phone",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.0620855987071991,
+    0.06348768621683121,
+    0.11992793262470514
+   ]
+  },
+  "push_objaverse_7d8debbdf94943": {
+   "type": "push_region",
+   "cid": "objaverse_7d8debbdf9494316a889c46ad2ec87c4",
+   "category": "Armor",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.07999999821186066,
+    0.03369222208857536,
+    0.06986528635025024
+   ]
+  },
+  "push_objaverse_7ddaf846feaf46": {
+   "type": "push_region",
+   "cid": "objaverse_7ddaf846feaf4646a964b6566113fa42",
+   "category": "Cup",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.041944656521081924,
+    0.06000000052154064,
+    0.05330575257539749
+   ]
+  },
+  "push_objaverse_7ec228e046b84b": {
+   "type": "push_region",
+   "cid": "objaverse_7ec228e046b84b89bf1edd74598e55b8",
+   "category": "Basket",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.11716485023498535,
+    0.09079426899552345,
+    0.04446137906052172
+   ]
+  },
+  "push_objaverse_81b3eaf9958b44": {
+   "type": "push_region",
+   "cid": "objaverse_81b3eaf9958b444781323c733255db0e",
+   "category": "Camera",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.15000000596046448,
+    0.09251249395310879,
+    0.09991220384836197
+   ]
+  },
+  "push_objaverse_827a5f28097049": {
+   "type": "push_region",
+   "cid": "objaverse_827a5f280970497f90d2b54dd7318c6a",
+   "category": "RouterComputerEquipment",
+   "split": "train",
+   "scale": 0.5142857120961559,
+   "ext": [
+    0.18,
+    0.10117793586934067,
+    0.1656996532606242
+   ]
+  },
+  "push_objaverse_828c8edf056d46": {
+   "type": "push_region",
+   "cid": "objaverse_828c8edf056d460faafa65870e8ffbf2",
+   "category": "Bowl",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.14999999850988388,
+    0.14992127940058708,
+    0.0696234330534935
+   ]
+  },
+  "push_objaverse_84a656c9a1d340": {
+   "type": "push_region",
+   "cid": "objaverse_84a656c9a1d3402aaccd1b83289b7b25",
+   "category": "CameraLens",
+   "split": "train",
+   "scale": 0.5999999836087231,
+   "ext": [
+    0.16697150310703482,
+    0.18,
+    0.13785439031963576
+   ]
+  },
+  "push_objaverse_8b7e0bc2035a49": {
+   "type": "push_region",
+   "cid": "objaverse_8b7e0bc2035a49719c45e4ee01114527",
+   "category": "Lamp",
+   "split": "train",
+   "scale": 0.9333332868292952,
+   "ext": [
+    0.15930046440172801,
+    0.1385386000587775,
+    0.28
+   ]
+  },
+  "push_objaverse_8c121413fdb642": {
+   "type": "push_region",
+   "cid": "objaverse_8c121413fdb642788e25ce6d4a22cd17",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.11013370904038311,
+    0.11085906298831105,
+    0.25
+   ]
+  },
+  "push_objaverse_8d89bff741d148": {
+   "type": "push_region",
+   "cid": "objaverse_8d89bff741d1486398a3a1bab4626abe",
+   "category": "Camera",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.10381067171692848,
+    0.10545038804411888,
+    0.15000000596046448
+   ]
+  },
+  "push_objaverse_963e794792af4a": {
+   "type": "push_region",
+   "cid": "objaverse_963e794792af4ae7bc8fe02a2028a97d",
+   "category": "Lamp",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.1258547306060791,
+    0.08936893194913864,
+    0.25000000081490725
+   ]
+  },
+  "push_objaverse_9ec63e9176d540": {
+   "type": "push_region",
+   "cid": "objaverse_9ec63e9176d540cc8a2dea1cf2c1a908",
+   "category": "Pen",
+   "split": "train",
+   "scale": 0.8181818503239936,
+   "ext": [
+    0.18,
+    0.1190774206454716,
+    0.021197104632723784
+   ]
+  },
+  "push_objaverse_9ff1333690904e": {
+   "type": "push_region",
+   "cid": "objaverse_9ff1333690904e8db55023e3abb275c4",
+   "category": "Display",
+   "split": "train",
+   "scale": 0.6000000357627889,
+   "ext": [
+    0.18,
+    0.04850106863683871,
+    0.12094616269744411
+   ]
+  },
+  "push_objaverse_a4d50eaeb01045": {
+   "type": "push_region",
+   "cid": "objaverse_a4d50eaeb0104533822220a2f2637ac3",
+   "category": "Phone",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.05999999959021807,
+    0.04740940220654011,
+    0.027516816393472254
+   ]
+  },
+  "push_objaverse_a5e9dfa969eb47": {
+   "type": "push_region",
+   "cid": "objaverse_a5e9dfa969eb47e886fb0063d7209511",
+   "category": "Cup",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.04999937675893307,
+    0.03516855463385582,
+    0.04196147061884403
+   ]
+  },
+  "push_objaverse_ad2546804e8845": {
+   "type": "push_region",
+   "cid": "objaverse_ad2546804e8845b09e5db7c6db16b704",
+   "category": "Mug",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05999999865889549,
+    0.04262376204133034,
+    0.045027002692222595
+   ]
+  },
+  "push_objaverse_b6d7a6e9690c4a": {
+   "type": "push_region",
+   "cid": "objaverse_b6d7a6e9690c4aabad51c83b37435282",
+   "category": "Backpack",
+   "split": "heldout",
+   "scale": 0.9097840245011234,
+   "ext": [
+    0.18,
+    0.11602398151992041,
+    0.23984611965474104
+   ]
+  },
+  "push_objaverse_b89c9db0a6bb4a": {
+   "type": "push_region",
+   "cid": "objaverse_b89c9db0a6bb4ae3bb745bc3e7e4fe9a",
+   "category": "Phone",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.10083351284265518,
+    0.11999719589948654,
+    0.02331201685592532
+   ]
+  },
+  "push_objaverse_b8dd7b4730bb4d": {
+   "type": "push_region",
+   "cid": "objaverse_b8dd7b4730bb4d97b817ae136abefb0e",
+   "category": "Drawer",
+   "split": "train",
+   "scale": 0.5000000008278422,
+   "ext": [
+    0.18,
+    0.09020103901657964,
+    0.10727624612926814
+   ]
+  },
+  "push_objaverse_bb8e91efb9314d": {
+   "type": "push_region",
+   "cid": "objaverse_bb8e91efb9314d2f9f139f1ff565a1c3",
+   "category": "Box",
+   "split": "heldout",
+   "scale": 0.7683727394105085,
+   "ext": [
+    0.18,
+    0.1287538116189736,
+    0.1240415995855228
+   ]
+  },
+  "push_objaverse_c14060be925743": {
+   "type": "push_region",
+   "cid": "objaverse_c14060be9257436281dca96b55d118c4",
+   "category": "Stool",
+   "split": "train",
+   "scale": 0.5454545484101476,
+   "ext": [
+    0.17999999999999997,
+    0.07200001219185921,
+    0.1478856544996427
+   ]
+  },
+  "push_objaverse_c3170bfb1d0945": {
+   "type": "push_region",
+   "cid": "objaverse_c3170bfb1d0945f8b1c647afe1448904",
+   "category": "Camera",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.15000000596046448,
+    0.09364362992164388,
+    0.10731383040547371
+   ]
+  },
+  "push_objaverse_c4a455b25c7d48": {
+   "type": "push_region",
+   "cid": "objaverse_c4a455b25c7d4883878d0be82f602752",
+   "category": "Cup",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.04999999940628186,
+    0.03800112009048462,
+    0.029909517499618232
+   ]
+  },
+  "push_objaverse_cbbb9ae9490449": {
+   "type": "push_region",
+   "cid": "objaverse_cbbb9ae9490449c0ba3c78f8525a2e0f",
+   "category": "Phone",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.14999999850988388,
+    0.12139079719781876,
+    0.08609928516671062
+   ]
+  },
+  "push_objaverse_d38d1aa74aa648": {
+   "type": "push_region",
+   "cid": "objaverse_d38d1aa74aa6482ba574d9bb00088313",
+   "category": "Kettle",
+   "split": "heldout",
+   "scale": 0.72,
+   "ext": [
+    0.18,
+    0.13104187488555907,
+    0.1562182581424713
+   ]
+  },
+  "push_objaverse_d40aa57bd31348": {
+   "type": "push_region",
+   "cid": "objaverse_d40aa57bd3134878b573ba48cfa37f2f",
+   "category": "Mug",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.03704468812793493,
+    0.04877790813043248
+   ]
+  },
+  "push_objaverse_d6904dbdae8544": {
+   "type": "push_region",
+   "cid": "objaverse_d6904dbdae8544f580c87c3054695219",
+   "category": "Printer",
+   "split": "train",
+   "scale": 0.5000000008278422,
+   "ext": [
+    0.18,
+    0.13254889867793998,
+    0.1122200937937036
+   ]
+  },
+  "push_objaverse_da8efc70f6f441": {
+   "type": "push_region",
+   "cid": "objaverse_da8efc70f6f4411dbaca3928136d7bcc",
+   "category": "Camera",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.14999999850988388,
+    0.060872502624988556,
+    0.09957347810268402
+   ]
+  },
+  "push_objaverse_e21063cc530b46": {
+   "type": "push_region",
+   "cid": "objaverse_e21063cc530b4687a4e095c05ea35781",
+   "category": "Display",
+   "split": "train",
+   "scale": 0.8999999195337367,
+   "ext": [
+    0.06558653572918155,
+    0.18,
+    0.12510660252512074
+   ]
+  },
+  "push_objaverse_e2b0bc9174b346": {
+   "type": "push_region",
+   "cid": "objaverse_e2b0bc9174b3467da5ffaeddc44fca8f",
+   "category": "Mug",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.03496946766972542,
+    0.049950329470448196
+   ]
+  },
+  "push_objaverse_e5cd149f7ca34a": {
+   "type": "push_region",
+   "cid": "objaverse_e5cd149f7ca34a94a2704500d4d1bcfc",
+   "category": "Display",
+   "split": "train",
+   "scale": 0.5142857230439479,
+   "ext": [
+    0.18,
+    0.09424475485503256,
+    0.12246571136314036
+   ]
+  },
+  "push_objaverse_ef6a417648f544": {
+   "type": "push_region",
+   "cid": "objaverse_ef6a417648f544f091abdac3c1619681",
+   "category": "Keyboard",
+   "split": "train",
+   "scale": 0.8999999865889551,
+   "ext": [
+    0.18,
+    0.08823953213930827,
+    0.03647266758274037
+   ]
+  },
+  "push_objaverse_f3f4dc4232164b": {
+   "type": "push_region",
+   "cid": "objaverse_f3f4dc4232164bef83a39353d9ac60cd",
+   "category": "Bottle",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.17999999970197678,
+    0.12979806214571,
+    0.1698330193758011
+   ]
+  },
+  "push_objaverse_f49a08efb8a544": {
+   "type": "push_region",
+   "cid": "objaverse_f49a08efb8a544efb98d4d806b0d1c27",
+   "category": "Camera",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.1502765268087387,
+    0.059639690443873405,
+    0.08741905633360147
+   ]
+  },
+  "push_objaverse_f5e491d9fd684a": {
+   "type": "push_region",
+   "cid": "objaverse_f5e491d9fd684af997f3738c0697c00c",
+   "category": "SpeakerSteroEquipment",
+   "split": "train",
+   "scale": 1.0,
+   "ext": [
+    0.032348183915019035,
+    0.03387460857629776,
+    0.04999999888241291
+   ]
+  },
+  "push_objaverse_f974e3e7c83d49": {
+   "type": "push_region",
+   "cid": "objaverse_f974e3e7c83d493ab8ed26e812567880",
+   "category": "Pen",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.05000000074505806,
+    0.03431841544806957,
+    0.04461083700880408
+   ]
+  },
+  "push_objaverse_f9785251969c41": {
+   "type": "push_region",
+   "cid": "objaverse_f9785251969c41a1b22bbbf319d42d08",
+   "category": "Keyboard",
+   "split": "train",
+   "scale": 0.5951021609828895,
+   "ext": [
+    0.18000000000000002,
+    0.08314004345967724,
+    0.07469396339289744
+   ]
+  },
+  "push_objaverse_fad3c78c87454f": {
+   "type": "push_region",
+   "cid": "objaverse_fad3c78c87454f3296ba6fac46a69dd4",
+   "category": "RadioReceiver",
+   "split": "heldout",
+   "scale": 1.0,
+   "ext": [
+    0.14999999850988388,
+    0.08621479198336601,
+    0.056882595643401146
+   ]
+  },
+  "push_ycb_pudding_box": {
+   "type": "push_region",
+   "cid": "ycb_pudding_box",
+   "category": "Box",
+   "split": "train",
+   "scale": 0.5921109127538491,
+   "ext": [
+    0.1428156698969163,
+    0.18,
+    0.06154873461464935
+   ]
+  }
+ }
+}

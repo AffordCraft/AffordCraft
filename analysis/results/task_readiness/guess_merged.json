@@ -1,0 +1,1009 @@
+{
+ "stage": "guess",
+ "annotators": [
+  "annotator_1",
+  "annotator_3"
+ ],
+ "items": {
+  "s_0433c931fbef": {
+   "key": {
+    "input_id": "openimages_3fbb97a48e7c2327",
+    "render_key": "gen:articulate-anything:openimages_3fbb97a48e7c2327",
+    "methods": [
+     "articulate-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_089484fe2188": {
+   "key": {
+    "input_id": "openimages_032779c7949fd4ab",
+    "render_key": "gen:physx-anything:openimages_032779c7949fd4ab",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_092d5c567e04": {
+   "key": {
+    "input_id": "openimages_3cedf0b8a8e5abf5",
+    "render_key": "lib:objaverse_001d1b57e9df4273bede948b26429429:66673287",
+    "methods": [
+     "affordcraft",
+     "affordcraft-abl-full"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_0a51a2ecc387": {
+   "key": {
+    "input_id": "openimages_a29559e95000e3a3",
+    "render_key": "lib:103917:2f397b40",
+    "methods": [
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30_retrieval_order",
+     "affordcraft-part_specified_118-a100-main-full",
+     "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-a100-main-without_multimodal_selection",
+     "affordcraft-part_specified_118-a100-main-without_task_verification",
+     "affordcraft-part_specified_118-rtx5090-main-full",
+     "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-rtx5090-main-without_multimodal_selection",
+     "affordcraft-part_specified_118-rtx5090-main-without_task_verification",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "affordcraft-category_only_200-rtx5090-main-without_task_condition",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2_retrieval_order",
+     "affordcraft-abl-no-selector",
+     "affordcraft-abl-no-task-condition"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_0b412ab847f6": {
+   "key": {
+    "input_id": "openimages_0cc863049519f490",
+    "render_key": "lib:objaverse_22353ccdad8a43ec99698f89b1d7bea7:66673287",
+    "methods": [
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_1d4bc4e678c7": {
+   "key": {
+    "input_id": "openimages_c61fbb3b55f656be",
+    "render_key": "lib:103545:fc10f607",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order_verified"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_1dc2f65d0206": {
+   "key": {
+    "input_id": "openimages_3213d548c3b49c51",
+    "render_key": "lib:45948:7f700146",
+    "methods": [
+     "affordcraft-abl-clip"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_257da6524d1e": {
+   "key": {
+    "input_id": "openimages_0ee01b8b1c343b2e",
+    "render_key": "lib:objaverse_c0ca5a0aa9a048b0adfd33864f738718:66673287",
+    "methods": [
+     "affordcraft",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30_retrieval_order",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-category_only_200-rtx5090-main-full",
+     "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2_retrieval_order",
+     "affordcraft-abl-full",
+     "affordcraft-abl-no-selector"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_2901007e0329": {
+   "key": {
+    "input_id": "openimages_a52f6f3295c54667",
+    "render_key": "gen:articulate-anything:openimages_a52f6f3295c54667",
+    "methods": [
+     "articulate-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_2cfe1f76a2b3": {
+   "key": {
+    "input_id": "openimages_b79ee19cc605140a",
+    "render_key": "lib:objaverse_49b13505943f4c97a12b797772458ecf:66673287",
+    "methods": [
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_35013ca2b81a": {
+   "key": {
+    "input_id": "openimages_05042cfa44abe4f6",
+    "render_key": "lib:31249:3403551a",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-main-mechanism_removed",
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order_verified"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_36037abe33fd": {
+   "key": {
+    "input_id": "openimages_12b9323540615016",
+    "render_key": "lib:objaverse_0e4323816a78466a8fa2c677e7cdeaf1:66673287",
+    "methods": [
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_3843fa3074dd": {
+   "key": {
+    "input_id": "openimages_2b2c4fe6d63a13e4",
+    "render_key": "lib:objaverse_8dcf0048e5ae4befa57309ff356b413f:66673287",
+    "methods": [
+     "affordcraft-abl-clip"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_3e9083e7df69": {
+   "key": {
+    "input_id": "openimages_4aeacd5097937b8a",
+    "render_key": "gen:pact:openimages_4aeacd5097937b8a:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_3ff85de753db": {
+   "key": {
+    "input_id": "openimages_44f6da86951211ce",
+    "render_key": "gen:gpt6-astra-agent:openimages_44f6da86951211ce",
+    "methods": [
+     "gpt6-astra-agent"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_4579216474c3": {
+   "key": {
+    "input_id": "openimages_2b2c4fe6d63a13e4",
+    "render_key": "lib:objaverse_039c6026571943d6ac45c6816bcc7ff1:66673287",
+    "methods": [
+     "affordcraft",
+     "affordcraft-category_only_200-rtx5090-main-category_blind_instructed_selector",
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30_retrieval_order",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-category_only_200-rtx5090-main-full",
+     "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "affordcraft-category_only_200-rtx5090-main-without_task_condition",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_instructed_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order",
+     "affordcraft-abl-full",
+     "affordcraft-abl-no-selector",
+     "affordcraft-abl-no-task-condition"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_474e322da825": {
+   "key": {
+    "input_id": "openimages_eb959eb331e1d4ca",
+    "render_key": "gen:articulate-anything:openimages_eb959eb331e1d4ca",
+    "methods": [
+     "articulate-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_53b794376520": {
+   "key": {
+    "input_id": "openimages_8617bac4c133b7f4",
+    "render_key": "lib:objaverse_cf18a24f7a9040b080290e07f43a6958:66673287",
+    "methods": [
+     "affordcraft-category_only_200-a100-added-category_blind_instructed_selector"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_5a57e30db892": {
+   "key": {
+    "input_id": "openimages_78b957aaaef79d41",
+    "render_key": "lib:27619:d0639252",
+    "methods": [
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_5b2f4e2f8ffc": {
+   "key": {
+    "input_id": "openimages_023d647cfdaca6d1",
+    "render_key": "gen:physx-omni:openimages_023d647cfdaca6d1",
+    "methods": [
+     "physx-omni"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_5bc7ec948ac7": {
+   "key": {
+    "input_id": "openimages_19b9a87786eb4c85",
+    "render_key": "gen:trellis2:openimages_19b9a87786eb4c85:up-90d7f91d",
+    "methods": [
+     "trellis2"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_5ec47da46d5f": {
+   "key": {
+    "input_id": "openimages_58ed56842aedd9c7",
+    "render_key": "lib:objaverse_4c47315a4ec34d21ab2302376be5eafd:66673287",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_without_task_verification"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_60a8cf104e8e": {
+   "key": {
+    "input_id": "openimages_241117d1be61a172",
+    "render_key": "gen:gpt6-astra-agent:openimages_241117d1be61a172",
+    "methods": [
+     "gpt6-astra-agent"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_6374d8c2ffb3": {
+   "key": {
+    "input_id": "openimages_001bdfc9d80eead2",
+    "render_key": "gen:physx-anything:openimages_001bdfc9d80eead2",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_6b59d907fe52": {
+   "key": {
+    "input_id": "openimages_06e90333a82a8361",
+    "render_key": "gen:physx-anything:openimages_06e90333a82a8361",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_6b92c97a6089": {
+   "key": {
+    "input_id": "openimages_1c83d79add8d8797",
+    "render_key": "gen:pact:openimages_1c83d79add8d8797:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_7968aa57358e": {
+   "key": {
+    "input_id": "openimages_6be11a3a6e6dfd31",
+    "render_key": "lib:objaverse_44c886e980324c16bb5e32e7c517c170:66673287",
+    "methods": [
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_7f0ce2bfaa7b": {
+   "key": {
+    "input_id": "openimages_3243876480654953",
+    "render_key": "lib:103361:0169e2ef",
+    "methods": [
+     "affordcraft",
+     "affordcraft-category_only_200-rtx5090-main-category_blind_instructed_selector",
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30",
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30_retrieval_order",
+     "affordcraft-part_specified_118-a100-main-full",
+     "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-a100-main-without_multimodal_selection",
+     "affordcraft-part_specified_118-a100-main-without_task_verification",
+     "affordcraft-part_specified_118-rtx5090-main-full",
+     "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-rtx5090-main-without_multimodal_selection",
+     "affordcraft-part_specified_118-rtx5090-main-without_task_verification",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-category_only_200-rtx5090-main-full",
+     "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "affordcraft-category_only_200-rtx5090-main-without_task_condition",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_instructed_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2_retrieval_order",
+     "affordcraft-abl-clip",
+     "affordcraft-abl-full",
+     "affordcraft-abl-no-selector",
+     "affordcraft-abl-no-task-condition"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_82020e7139c4": {
+   "key": {
+    "input_id": "openimages_720bb6cc50390263",
+    "render_key": "gen:pact:openimages_720bb6cc50390263:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_84e32fc839d2": {
+   "key": {
+    "input_id": "openimages_b79ee19cc605140a",
+    "render_key": "lib:12917:9a2e77e9",
+    "methods": [
+     "affordcraft-part_specified_118-rtx5090-main-full",
+     "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-rtx5090-main-without_task_verification"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_850c0094e5ea": {
+   "key": {
+    "input_id": "openimages_a17f85e33b8bbeb5",
+    "render_key": "gen:pact:openimages_a17f85e33b8bbeb5:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_8808168dedca": {
+   "key": {
+    "input_id": "openimages_033f59103e633f72",
+    "render_key": "gen:physx-anything:openimages_033f59103e633f72",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_8e75a27f2d67": {
+   "key": {
+    "input_id": "openimages_1c83d79add8d8797",
+    "render_key": "lib:objaverse_e0bc8c1d5c8f4be0af37ea852d42d6d9:66673287",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_without_task_verification"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_9655de685e76": {
+   "key": {
+    "input_id": "openimages_c533c5cf9e9558b5",
+    "render_key": "lib:103080:d0639252",
+    "methods": [
+     "affordcraft-shuffled_labels_200-rtx5090-main-label_noise_30_retrieval_order",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2",
+     "affordcraft-abl-no-selector"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_97267aec1551": {
+   "key": {
+    "input_id": "openimages_13d3f1e5893726a2",
+    "render_key": "gen:physx-anything:openimages_13d3f1e5893726a2",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_9f4e2027f737": {
+   "key": {
+    "input_id": "openimages_44f6da86951211ce",
+    "render_key": "lib:objaverse_7fa519370312408fa882e1fc8cc9c339:66673287",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_without_task_verification"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_a4046c3354aa": {
+   "key": {
+    "input_id": "openimages_2908288f0c371f1f",
+    "render_key": "lib:4586:d5e77f61",
+    "methods": [
+     "affordcraft",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-abl-full"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_a858b1c5231f": {
+   "key": {
+    "input_id": "openimages_3243876480654953",
+    "render_key": "lib:12594:3cb54a49",
+    "methods": [
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_ab59857b9855": {
+   "key": {
+    "input_id": "openimages_79266540d328ba1d",
+    "render_key": "gen:physx-anything:openimages_79266540d328ba1d",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_c126e70f9624": {
+   "key": {
+    "input_id": "openimages_58ed56842aedd9c7",
+    "render_key": "lib:100509:d5e77f61",
+    "methods": [
+     "affordcraft",
+     "affordcraft-category_only_200-rtx5090-main-category_blind_instructed_selector",
+     "affordcraft-part_specified_118-a100-main-full",
+     "affordcraft-part_specified_118-a100-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-a100-main-without_multimodal_selection",
+     "affordcraft-part_specified_118-a100-main-without_task_verification",
+     "affordcraft-part_specified_118-rtx5090-main-retrieval_order_verified",
+     "affordcraft-part_specified_118-rtx5090-main-without_multimodal_selection",
+     "affordcraft-category_only_200-rtx5090-main-category_retrieval_uninformed_selector",
+     "affordcraft-category_only_200-rtx5090-main-full",
+     "affordcraft-category_only_200-rtx5090-main-without_multimodal_selection",
+     "affordcraft-category_only_200-rtx5090-main-without_task_condition",
+     "affordcraft-category_only_200-a100-added-category_blind_instructed_selector",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2",
+     "affordcraft-shuffled_labels_200-a100-added-label_noise_30_seed2_retrieval_order",
+     "affordcraft-abl-full",
+     "affordcraft-abl-no-selector",
+     "affordcraft-abl-no-task-condition"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_c86214dc5a46": {
+   "key": {
+    "input_id": "openimages_9e705554bc356134",
+    "render_key": "gen:pact:openimages_9e705554bc356134:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_cb1ced2265e7": {
+   "key": {
+    "input_id": "openimages_21b246ca3da40334",
+    "render_key": "gen:articulate-anything:openimages_21b246ca3da40334",
+    "methods": [
+     "articulate-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_dcd63704b006": {
+   "key": {
+    "input_id": "openimages_09e617d9d3120b32",
+    "render_key": "gen:physx-anything:openimages_09e617d9d3120b32",
+    "methods": [
+     "physx-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": {
+    "guess": "generated"
+   },
+   "status": "agree"
+  },
+  "s_df75bd0a0417": {
+   "key": {
+    "input_id": "openimages_2ace7ed94cce89ee",
+    "render_key": "lib:102896:5eb47c77",
+    "methods": [
+     "affordcraft-mechanism_removed_118-a100-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-rtx5090-main-mechanism_removed_retrieval_order",
+     "affordcraft-mechanism_removed_118-a100-added-mechanism_removed_retrieval_order"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_e77e2bb83ed9": {
+   "key": {
+    "input_id": "openimages_1af719ca7dc88e51",
+    "render_key": "gen:articulate-anything:openimages_1af719ca7dc88e51",
+    "methods": [
+     "articulate-anything"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_e81d0ffae408": {
+   "key": {
+    "input_id": "openimages_19b9a87786eb4c85",
+    "render_key": "gen:gpt6-astra-agent:openimages_19b9a87786eb4c85",
+    "methods": [
+     "gpt6-astra-agent"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_ee69125e06a6": {
+   "key": {
+    "input_id": "openimages_93121159f9779350",
+    "render_key": "gen:physx-omni:openimages_93121159f9779350",
+    "methods": [
+     "physx-omni"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "generated"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_f5a7434b9ec5": {
+   "key": {
+    "input_id": "openimages_2dcab96f79ef52c4",
+    "render_key": "lib:objaverse_5ef95438498a4138a6d57cdb55cd84c2:66673287",
+    "methods": [
+     "affordcraft-category_only_200-rtx5090-main-category_blind_retrieval_order",
+     "affordcraft-category_only_200-a100-added-category_blind_image_only_selector",
+     "affordcraft-category_only_200-a100-added-category_blind_retrieval_order"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  },
+  "s_fc0ac9f32529": {
+   "key": {
+    "input_id": "openimages_050340fa7eb0092d",
+    "render_key": "gen:gpt6-astra-agent:openimages_050340fa7eb0092d",
+    "methods": [
+     "gpt6-astra-agent"
+    ]
+   },
+   "annotator_1": {
+    "guess": "library"
+   },
+   "annotator_3": {
+    "guess": "library"
+   },
+   "final": {
+    "guess": "library"
+   },
+   "status": "agree"
+  },
+  "s_fd67c88c74c0": {
+   "key": {
+    "input_id": "openimages_1f74ce3e07a2ffd4",
+    "render_key": "gen:pact:openimages_1f74ce3e07a2ffd4:up-90d7f91d",
+    "methods": [
+     "pact"
+    ]
+   },
+   "annotator_1": {
+    "guess": "generated"
+   },
+   "annotator_3": {
+    "guess": "unsure"
+   },
+   "final": null,
+   "status": "disagree"
+  }
+ }
+}

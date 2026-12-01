@@ -23,9 +23,24 @@ def main():
     a.add_argument("--variant", default="full", help="one-factor study variant (affordcraft.contracts.VARIANTS)")
     a.add_argument("--shard-count", type=int, default=1)
     a.add_argument("--cluttered", action="store_true", help="inputs are automatic detections of cluttered images")
+    # Configurations (affordcraft.contracts.ConstructionPolicy); without either flag the definition reproduces the
+    # module study.
+    a.add_argument(
+        "--cache-timed-out-levels",
+        action="store_true",
+        help="configuration of the main comparison: timed-out decomposition levels are cached",
+    )
+    a.add_argument(
+        "--selection-checks",
+        action="store_true",
+        help="configuration of the selection study: task verification, movable parts for the selector, time budget",
+    )
     args = a.parse_args()
     policy = ConstructionPolicy(
-        variant=args.variant, repairs_per_candidate=0 if args.variant == "without_repair" else 1
+        variant=args.variant,
+        repairs_per_candidate=0 if args.variant == "without_repair" else 1,
+        selection_checks=args.selection_checks,
+        cache_timed_out_levels=args.cache_timed_out_levels,
     )
     control = json.loads(Path(args.physics_controls).read_text())
     expected = {x["job_id"]: x["expected_pass"] for x in json.loads(Path(args.fixtures).read_text())}

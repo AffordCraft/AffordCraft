@@ -46,6 +46,8 @@ interpreter (`AFFORDCRAFT_RUNTIME_PYTHON`: numpy, scipy, trimesh, CoACD, mujoco,
 | external_gate_pipeline.py (with amendments 001-003) | evaluation/gate/external_gate_pipeline.py | 1175a3a019924210c6d42a09b5f97623e6e9a202ff6bb5d5887c502d4265e71c |
 | usd_post_edit.py | evaluation/gate/usd_post_edit.py | a13e1c0d9e603598a570d4862923d1a54e42189a087bf0caa0d043cd025afa68 |
 | external_native_manifest_contract.md | evaluation/gate/manifest_contract.md | 8e93c346d35962dcb8622980e806cf4ea882197a7b50de69ab7c0d72ac416578 |
+| regate.py (evaluation with the native up axis) | evaluation/gate/regate_upright.py | 46556287b5090617cbd4d08bdc88ca622b5148c47422476be98b82e0a4238083 |
+| upaxis_rule.json | evaluation/gate/upaxis_rule.json | 90d7f91d575957b43ec722343dbf4f00478b5b3ff29027160f5ccefe051c0ef2 |
 
 Earlier pipeline versions recorded in the gate runs: before amendment 002 `520f48add899ecda2f7dee73ea3b7de1bbc6601e7e0b68f6baf9ea74012f871b`
 (registered versions of the first gate runs: `498baba5...`, `99d454f6...`, `3529f0b4...`), after amendment 002

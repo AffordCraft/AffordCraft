@@ -74,3 +74,5 @@ GPU memory), `complete`, and one row per input.
 | finalize_20260924.py | evaluation/aggregate/finalize.py (`cutoff`) | 927bdb95d6fd1b321f9036eb3991de0fbc0757aa8aa950d7c1b5cb832ddea4fd |
 | finalize_pc073_20260925.py | evaluation/aggregate/finalize.py (`retry-exhausted`) | 86731df6ece10dc5b01b99b8e578b2d020fb0cc32bdace9b1b0d7e7968fba308 |
 | (constants of aggregate_external.py) | evaluation/aggregate/methods.json | -- |
+| regate_collect.py (collection of the up-axis re-evaluation) | evaluation/aggregate/regate_collect.py | a2f730fe534d8b3bbc4a5e0ab2fc7fb069d624b1849034c32f42e35ce48a9e8f |
+| (rule files of the collection) | evaluation/aggregate/counting_rules.md | -- |

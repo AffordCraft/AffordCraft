@@ -24,6 +24,16 @@ def main():
     a.add_argument(
         "--variant", default=None, help="calibration only; formal runs take the variant from the frozen definition"
     )
+    a.add_argument(
+        "--selection-checks",
+        action="store_true",
+        help="calibration only: configuration of the selection study (formal runs read it from the run definition)",
+    )
+    a.add_argument(
+        "--cache-timed-out-levels",
+        action="store_true",
+        help="calibration only: configuration of the main comparison (formal runs read it from the run definition)",
+    )
     args = a.parse_args()
     os.environ["CUDA_VISIBLE_DEVICES"] = str(args.gpu)
     os.environ["TOKENIZERS_PARALLELISM"] = "false"
@@ -60,9 +70,13 @@ def main():
             raise RuntimeError("Input scope differs from frozen definition")
         # The frozen definition, not the CLI, decides the study variant and construction budget.
         policy = ConstructionPolicy.from_definition(lock.get("construction"))
-    elif args.variant:
+    elif args.variant or args.selection_checks or args.cache_timed_out_levels:
+        variant = args.variant or "full"
         policy = ConstructionPolicy(
-            variant=args.variant, repairs_per_candidate=0 if args.variant == "without_repair" else 1
+            variant=variant,
+            repairs_per_candidate=0 if variant == "without_repair" else 1,
+            selection_checks=args.selection_checks,
+            cache_timed_out_levels=args.cache_timed_out_levels,
         )
     if policy.variant == "encoder_replacement" and "clip" not in Path(args.index).name:
         raise RuntimeError("encoder_replacement requires a CLIP-built index")
@@ -133,7 +147,14 @@ def main():
         model_start = time.perf_counter()
         backend_type = SceneRuntimeBackend if args.scene_mode else RuntimeBackend
         backend = backend_type(
-            paths.PROJECT_ROOT, args.index, out / "runtime", services, R, variant=policy.variant
+            paths.PROJECT_ROOT,
+            args.index,
+            out / "runtime",
+            services,
+            R,
+            variant=policy.variant,
+            selection_checks=policy.selection_checks,
+            cache_timed_out_levels=policy.cache_timed_out_levels,
         )
         method = BudgetedConstruction(backend, policy)
         if args.scene_mode:

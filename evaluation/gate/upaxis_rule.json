@@ -1,0 +1,24 @@
+{
+ "schema": "affordcraft.upaxis_rule",
+ "purpose": "one rotation per external method, applied once to the method's whole native export tree before the native USD and the URDF candidate are written; both gate conditions (regate_upright.py)",
+ "rotations": {
+  "Rx+90": {"axis": "x", "degrees": 90, "matrix_rows": [[1, 0, 0], [0, 0, -1], [0, 1, 0]], "maps": "+Y up -> +Z up; glTF front +Z -> -Y; proper rotation, no mirror"},
+  "I": {"matrix_rows": [[1, 0, 0], [0, 1, 0], [0, 0, 1]]}
+ },
+ "methods": {
+  "pact-v0.1": "Rx+90",
+  "trellis2-4b-v0.1": "Rx+90",
+  "partcrafter-v0.1": "Rx+90",
+  "physx-omni-v0.1": "I",
+  "physx-anything-v0.1": "I",
+  "articulate-anything-v0.1": "I",
+  "gpt6-astra-agent-v0.1": "I"
+ },
+ "where": "after the native export is parsed into links and joints: the tree hangs from one empty structural root by a fixed joint that carries the rotation; the native USD places the bodies by forward kinematics of that tree, and AffordCraft's build removes the boundary joint and keeps the pose",
+ "record": "every case gated under this rule writes up_rule.json beside case_result.json: sha256 of this file, method id, rotation name",
+ "equal_to": [
+  "affordcraft/build.py: rotation of Y-up glTF sources, rotation_matrix((pi / 2, 0, 0))",
+  "PAct modules/utils/part_utils.py: rot_matrix_inv ('to blender formats')",
+  "inverse of PAct modules/inference_utils.py rot_matrix and of the TRELLIS.2 o_voxel/postprocess.py to_glb axis swap"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "out": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/handover/collect",
+ "seed": 3200,
+ "episodes": 30,
+ "job": 2,
+ "budget": 1200,
+ "policies": {
+  "V1_s100": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/dev_V1_s100/checkpoint_manifest.json",
+  "V1_s0": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/V1_s0/checkpoint_manifest.json",
+  "V1_s1": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/V1_s1/checkpoint_manifest.json",
+  "V1_s2": "${AFFORDCRAFT_RUNS}/stronger_learners/visuomotor/runs/V1_s2/checkpoint_manifest.json"
+ },
+ "services_per_policy": 2,
+ "handover_args": [],
+ "fourth_run_infra": true,
+ "max_per_gpu": 2,
+ "gpus": [
+  0,
+  1,
+  2,
+  3
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "stage2_rule": "actuation_common.outcome; not counted: infrastructure, not_tested_stroke",
+ "added_test": {
+  "stage1_jobs": 28,
+  "stage1_records": 28,
+  "stage1_records_used": 28,
+  "usd_match": 28,
+  "stage2_jobs": 11,
+  "stage2_records": 11,
+  "stage2_outcomes": {
+   "success": 11
+  },
+  "stage2_records_used": 11
+ },
+ "criteria_sha256": "852bfccd7edfe12eb58713f75ccc3ed2e1d79ce179125d0143c540cc34583d30",
+ "deliveries": 829,
+ "sources": {
+  "affordcraft main_test": 106,
+  "affordcraft no_job": 61,
+  "affordcraft-table1 main_test_same_usd": 4,
+  "affordcraft-table1 rigid": 62,
+  "affordcraft-table1 table1_run": 102,
+  "articulate-anything main_test": 70,
+  "gpt6-astra-agent added_test": 12,
+  "gpt6-astra-agent main_test": 54,
+  "gpt6-astra-agent no_job": 15,
+  "pact added_test": 2,
+  "pact main_test": 29,
+  "pact no_job": 31,
+  "partcrafter method_without_joints": 14,
+  "physx-anything added_test": 6,
+  "physx-anything main_test": 33,
+  "physx-anything no_job": 77,
+  "physx-omni added_test": 8,
+  "physx-omni main_test": 34,
+  "physx-omni no_job": 50,
+  "trellis2 method_without_joints": 59
+ },
+ "problems": [],
+ "table1_run": {
+  "stage1_records": 102,
+  "stage1_by_status": {
+   "ok": 102
+  },
+  "stage1_jobs": 102,
+  "stage1_records_used": 102,
+  "stage1_records_unused": [],
+  "stage2_jobs": 86,
+  "stage2_records": 86,
+  "stage2_outcomes": {
+   "success": 84,
+   "no_reachable_placement": 1,
+   "sim_diverged": 1
+  },
+  "stage2_records_used": 86
+ },
+ "table1_deliveries": {
+  "deliveries": 168,
+  "articulated": 106,
+  "by_source": {
+   "table1_run": 102,
+   "rigid": 62,
+   "main_test_same_usd": 4
+  }
+ },
+ "ours_reference_joints": {
+  "affordcraft": {
+   "needs part, has joint": 53,
+   "needs part, no PartNet joint": 29
+  },
+  "affordcraft-table1": {
+   "needs part, no PartNet joint": 29,
+   "needs part, has joint": 54
+  }
+ },
+ "reference_metrics": {
+  "affordcraft": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 42,
+      "n": 101,
+      "pct": 41.6,
+      "ci": [
+       32.5,
+       51.3
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 30,
+      "part_missing": 18,
+      "part_does_not_move": 11
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 37,
+      "n": 95,
+      "pct": 38.9,
+      "ci": [
+       29.8,
+       49.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 30,
+      "part_missing": 18,
+      "part_does_not_move": 10
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 38,
+      "n": 71,
+      "pct": 53.5,
+      "ci": [
+       42.0,
+       64.6
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 20,
+      "part_missing": 10,
+      "part_does_not_move_in_stage1": 2,
+      "stage2_failed": 1
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 35,
+      "n": 68,
+      "pct": 51.5,
+      "ci": [
+       39.8,
+       62.9
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 20,
+      "part_missing": 10,
+      "part_does_not_move_in_stage1": 2,
+      "stage2_failed": 1
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "physx-anything": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 3,
+      "n": 101,
+      "pct": 3.0,
+      "ci": [
+       1.0,
+       8.4
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 78,
+      "part_missing": 18,
+      "part_does_not_move": 2
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 100,
+      "pct": 2.0,
+      "ci": [
+       0.6,
+       7.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 78,
+      "part_missing": 18,
+      "part_does_not_move": 2
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 1,
+      "n": 71,
+      "pct": 1.4,
+      "ci": [
+       0.2,
+       7.6
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 59,
+      "part_missing": 9,
+      "part_does_not_move_in_stage1": 2
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 1,
+      "n": 71,
+      "pct": 1.4,
+      "ci": [
+       0.2,
+       7.6
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 59,
+      "part_missing": 9,
+      "part_does_not_move_in_stage1": 2
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "pact": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 100,
+      "pct": 2.0,
+      "ci": [
+       0.6,
+       7.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 83,
+      "part_missing": 15
+     },
+     "left_out": {
+      "joint_id_not_labelled": 1
+     }
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 100,
+      "pct": 2.0,
+      "ci": [
+       0.6,
+       7.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 83,
+      "part_missing": 15
+     },
+     "left_out": {
+      "joint_id_not_labelled": 1
+     }
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 71,
+      "pct": 2.8,
+      "ci": [
+       0.8,
+       9.7
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 55,
+      "part_missing": 14
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 71,
+      "pct": 2.8,
+      "ci": [
+       0.8,
+       9.7
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 55,
+      "part_missing": 14
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "physx-omni": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 5,
+      "n": 101,
+      "pct": 5.0,
+      "ci": [
+       2.1,
+       11.1
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 79,
+      "part_missing": 13,
+      "part_does_not_move": 4
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 5,
+      "n": 100,
+      "pct": 5.0,
+      "ci": [
+       2.2,
+       11.2
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 79,
+      "part_missing": 12,
+      "part_does_not_move": 4
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 71,
+      "pct": 2.8,
+      "ci": [
+       0.8,
+       9.7
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 60,
+      "part_missing": 6,
+      "part_does_not_move_in_stage1": 2,
+      "stage2_failed": 1
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 2,
+      "n": 70,
+      "pct": 2.9,
+      "ci": [
+       0.8,
+       9.8
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 60,
+      "part_missing": 5,
+      "part_does_not_move_in_stage1": 2,
+      "stage2_failed": 1
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "gpt6-astra-agent": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 27,
+      "n": 101,
+      "pct": 26.7,
+      "ci": [
+       19.1,
+       36.1
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 63,
+      "part_missing": 4,
+      "part_does_not_move": 7
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 17,
+      "n": 90,
+      "pct": 18.9,
+      "ci": [
+       12.1,
+       28.2
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 63,
+      "part_missing": 3,
+      "part_does_not_move": 7
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 14,
+      "n": 71,
+      "pct": 19.7,
+      "ci": [
+       12.1,
+       30.4
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 45,
+      "stroke_below_20deg_5cm_or_beyond_cap": 1,
+      "stage2_failed": 2,
+      "part_missing": 4,
+      "part_does_not_move_in_stage1": 5
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 12,
+      "n": 68,
+      "pct": 17.6,
+      "ci": [
+       10.4,
+       28.4
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 45,
+      "stroke_below_20deg_5cm_or_beyond_cap": 1,
+      "stage2_failed": 2,
+      "part_missing": 3,
+      "part_does_not_move_in_stage1": 5
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "articulate-anything": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 14,
+      "n": 101,
+      "pct": 13.9,
+      "ci": [
+       8.4,
+       21.9
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 63,
+      "part_does_not_move": 21,
+      "part_missing": 3
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 8,
+      "n": 91,
+      "pct": 8.8,
+      "ci": [
+       4.5,
+       16.4
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 63,
+      "part_does_not_move": 18,
+      "part_missing": 2
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 10,
+      "n": 71,
+      "pct": 14.1,
+      "ci": [
+       7.8,
+       24.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 42,
+      "part_missing": 2,
+      "part_does_not_move_in_stage1": 15,
+      "stage2_failed": 2
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 9,
+      "n": 69,
+      "pct": 13.0,
+      "ci": [
+       7.0,
+       23.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 42,
+      "part_does_not_move_in_stage1": 15,
+      "stage2_failed": 2,
+      "part_missing": 1
+     },
+     "left_out": {}
+    }
+   }
+  },
+  "affordcraft-table1": {
+   "stage1": {
+    "with_tuning": {
+     "rate": {
+      "k": 44,
+      "n": 101,
+      "pct": 43.6,
+      "ci": [
+       34.3,
+       53.3
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 29,
+      "part_missing": 18,
+      "part_does_not_move": 10
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 44,
+      "n": 101,
+      "pct": 43.6,
+      "ci": [
+       34.3,
+       53.3
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 29,
+      "part_missing": 18,
+      "part_does_not_move": 10
+     },
+     "left_out": {}
+    }
+   },
+   "stage2": {
+    "with_tuning": {
+     "rate": {
+      "k": 39,
+      "n": 71,
+      "pct": 54.9,
+      "ci": [
+       43.4,
+       66.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 19,
+      "part_missing": 10,
+      "stroke_below_20deg_5cm_or_beyond_cap": 1,
+      "stage2_failed": 1,
+      "part_does_not_move_in_stage1": 1
+     },
+     "left_out": {}
+    },
+    "without_tuning": {
+     "rate": {
+      "k": 39,
+      "n": 71,
+      "pct": 54.9,
+      "ci": [
+       43.4,
+       66.0
+      ]
+     },
+     "why_not": {
+      "no_articulated_asset": 19,
+      "part_missing": 10,
+      "stroke_below_20deg_5cm_or_beyond_cap": 1,
+      "stage2_failed": 1,
+      "part_does_not_move_in_stage1": 1
+     },
+     "left_out": {}
+    }
+   }
+  }
+ }
+}

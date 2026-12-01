@@ -20,3 +20,5 @@ in `docs/setup.md`.
 | `detect_scene_objects.py` | selector | object discovery in whole cluttered images (no reference boxes) |
 | `check_retained_invariance.py` | selector | shows that the detection rules leave retained first-pass outputs unchanged |
 | `evaluate_scenes.py` | any | scores constructed detections against the 237 reference objects (same category, one-to-one, IoU >= 0.5) |
+| `install_timeout_records.py` | any | installs the timeout records of the configuration of Table 1 (`analysis/results/campaign_cached_timeouts/timeout_records.jsonl`) into a geometry cache |
+| `structure_study/` | selector, Isaac Sim 5.1 | structure of the first choice on held-out objects (see its README) |

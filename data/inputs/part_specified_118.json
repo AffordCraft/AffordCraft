@@ -1,0 +1,858 @@
+{
+  "description": "Part-specified instructions (selection study, Section 4.4 and the appendix on selection with more to check): the 118 inputs of the 200-input subset that an automatic (LLM) annotation marked as having a movable part, in input-id order. The instruction is the template with the category noun and the phrase of the annotated part and motion (category_overrides take precedence, keyed '<category>:<part>/<motion>'). The category-only instruction of each input is original_instruction_template with the same noun.",
+  "n": 118,
+  "template": "Construct an interactive simulation asset for the {noun} visible in this image so that a robot can {phrase}. Preserve its mechanism and natural support conditions.",
+  "original_instruction_template": "Construct an interactive simulation asset for the {noun} visible in this image. Preserve its mechanism and natural support conditions.",
+  "phrase_by_part_motion": {
+    "door/rotation": "open its door",
+    "drawer/translation": "pull out its drawer",
+    "lid/rotation": "open its hinged lid",
+    "lid/translation": "lift off its lid",
+    "cap/rotation": "unscrew its cap",
+    "cap/translation": "pull off its cap",
+    "screen/rotation": "fold open its screen",
+    "screen/translation": "slide open its screen",
+    "sash/translation": "slide open its window sash",
+    "wheel/rotation": "roll it on its wheels",
+    "seat/rotation": "swivel its seat",
+    "blade/rotation": "fold out its blade",
+    "button/translation": "press its button",
+    "key/translation": "press its keys",
+    "handle/rotation": "turn its handle",
+    "lens/rotation": "turn its lens ring",
+    "hand/rotation": "turn its hands",
+    "stand/rotation": "tilt it on its stand",
+    "tray/rotation": "fold down its tray"
+  },
+  "category_overrides": {
+    "Scissors:blade/rotation": "open its blades"
+  },
+  "inputs": [
+    {
+      "input_id": "openimages_001bdfc9d80eead2",
+      "category": "StorageFurniture",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_006af52d76f913db",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_00bf3b7340ae0a9f",
+      "category": "Toilet",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Toilet visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_011a6221017dd3f4",
+      "category": "Microwave",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Microwave visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_02186ead21c0e55a",
+      "category": "CoffeeMachine",
+      "part": "handle",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the CoffeeMachine visible in this image so that a robot can turn its handle. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_023d647cfdaca6d1",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_024093e576fdba61",
+      "category": "StorageFurniture",
+      "part": "drawer",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can pull out its drawer. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_02c356661aee6501",
+      "category": "Clock",
+      "part": "hand",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Clock visible in this image so that a robot can turn its hands. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_02d3d8579d152a67",
+      "category": "Chair",
+      "part": "seat",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Chair visible in this image so that a robot can swivel its seat. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_032779c7949fd4ab",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_03ec91fe0cd40911",
+      "category": "StorageFurniture",
+      "part": "drawer",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can pull out its drawer. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_045e545dd2c0b034",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_05042cfa44abe4f6",
+      "category": "StorageFurniture",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_06e90333a82a8361",
+      "category": "Suitcase",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Suitcase visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_0765e6dc62dcca57",
+      "category": "Pen",
+      "part": "cap",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Pen visible in this image so that a robot can pull off its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_0a7ffd65766a4741",
+      "category": "Window",
+      "part": "sash",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Window visible in this image so that a robot can slide open its window sash. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_0b06b1b0df30c863",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_0c3acdb5c51c9dab",
+      "category": "StorageFurniture",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_0cc863049519f490",
+      "category": "Kettle",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Kettle visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_12b9323540615016",
+      "category": "Knife",
+      "part": "blade",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Knife visible in this image so that a robot can fold out its blade. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_12d448f904b53f32",
+      "category": "Toilet",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Toilet visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_136486a8ec13f164",
+      "category": "Box",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_13d3f1e5893726a2",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1459f98b6a04c90e",
+      "category": "Refrigerator",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Refrigerator visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_15b23c508fc8b710",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_16407cf2533cf584",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_17d8ee713303e2d3",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1af719ca7dc88e51",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1c83d79add8d8797",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1c9ce9cbca587916",
+      "category": "StorageFurniture",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1ec73cb9951dcf58",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_1fd45dbdf423e354",
+      "category": "StorageFurniture",
+      "part": "drawer",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can pull out its drawer. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_212f8c09d85217f3",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_21b246ca3da40334",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_23a4a86fcab629c5",
+      "category": "Box",
+      "part": "lid",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can lift off its lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_241117d1be61a172",
+      "category": "TrashCan",
+      "part": "lid",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the TrashCan visible in this image so that a robot can lift off its lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2540d6d0d881c2ba",
+      "category": "CoffeeMachine",
+      "part": "handle",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the CoffeeMachine visible in this image so that a robot can turn its handle. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2623415850b406cf",
+      "category": "StorageFurniture",
+      "part": "drawer",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can pull out its drawer. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2908288f0c371f1f",
+      "category": "Display",
+      "part": "stand",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Display visible in this image so that a robot can tilt it on its stand. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_293d859331b7f36d",
+      "category": "Window",
+      "part": "sash",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Window visible in this image so that a robot can slide open its window sash. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2ace7ed94cce89ee",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2b0d24e40261ed1a",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can pull off its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2c79c6e855e43a45",
+      "category": "Phone",
+      "part": "screen",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can slide open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_2c9c2d81fff100a2",
+      "category": "Keyboard",
+      "part": "key",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Keyboard visible in this image so that a robot can press its keys. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_307e1c5a744030a1",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_310192cb7c99bd11",
+      "category": "Scissors",
+      "part": "blade",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Scissors visible in this image so that a robot can open its blades. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_3243876480654953",
+      "category": "WashingMachine",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the WashingMachine visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_3cedf0b8a8e5abf5",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_3d203d69d6211265",
+      "category": "Box",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_40b7b3868028645f",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_416573cfa754789f",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4427b53f2c6a7d7d",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_44f6da86951211ce",
+      "category": "WashingMachine",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the WashingMachine visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4519876dccf2ad06",
+      "category": "Kettle",
+      "part": "lid",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Kettle visible in this image so that a robot can lift off its lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_45a57476bc5ff4a8",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_47ab0e73c33bdefd",
+      "category": "Toilet",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Toilet visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_483cda6a77505e11",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4aeacd5097937b8a",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4b00a3af27c5b2c6",
+      "category": "Knife",
+      "part": "blade",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Knife visible in this image so that a robot can fold out its blade. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4d1dfc65ed11ff55",
+      "category": "Window",
+      "part": "sash",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Window visible in this image so that a robot can slide open its window sash. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_4fe2fb3816b91c44",
+      "category": "Remote",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Remote visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_5498ead4b3d9952b",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_58b5c1b5a4add461",
+      "category": "Oven",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Oven visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_58ed56842aedd9c7",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_5b11689076a3cc49",
+      "category": "Knife",
+      "part": "blade",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Knife visible in this image so that a robot can fold out its blade. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_61fe4d72b966141e",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_6270e63bf8e7714f",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_6330b50e38316f83",
+      "category": "StorageFurniture",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_6ee72e953b30a67b",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_71037fe3d8da73aa",
+      "category": "Laptop",
+      "part": "screen",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Laptop visible in this image so that a robot can fold open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_739f06c22d1f1edb",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_74142e7a66727260",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_76376948b28a6889",
+      "category": "Camera",
+      "part": "screen",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can fold open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_79266540d328ba1d",
+      "category": "Chair",
+      "part": "seat",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Chair visible in this image so that a robot can swivel its seat. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_7c2c67df70055383",
+      "category": "Camera",
+      "part": "lens",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can turn its lens ring. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_7ed083073a0ed613",
+      "category": "Dishwasher",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Dishwasher visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_87fc9b26afb5b4f2",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_8895948d050bcd3e",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_8bbed8778e82b2b8",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_90cc837d2f74f851",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_90ed579e04c8b872",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_9151418a44240085",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_9179c65d79619957",
+      "category": "Laptop",
+      "part": "screen",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Laptop visible in this image so that a robot can fold open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_9268b2e1b1192f3c",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_93121159f9779350",
+      "category": "Printer",
+      "part": "tray",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Printer visible in this image so that a robot can fold down its tray. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_969d53d50722a485",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_9e705554bc356134",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_9f596808ed3a82ac",
+      "category": "Camera",
+      "part": "lens",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can turn its lens ring. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a10ea74b5eb3c47d",
+      "category": "Refrigerator",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Refrigerator visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a17f85e33b8bbeb5",
+      "category": "Box",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a29559e95000e3a3",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a2b5188ba29e3245",
+      "category": "Knife",
+      "part": "blade",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Knife visible in this image so that a robot can fold out its blade. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a3196fa577444985",
+      "category": "Keyboard",
+      "part": "key",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Keyboard visible in this image so that a robot can press its keys. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a351fe3136692dcb",
+      "category": "Mouse",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Mouse visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a52f6f3295c54667",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a62462153630add0",
+      "category": "Suitcase",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Suitcase visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_a7e5d2727af4299d",
+      "category": "Laptop",
+      "part": "screen",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Laptop visible in this image so that a robot can fold open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_aea23ba36c9007e2",
+      "category": "StorageFurniture",
+      "part": "drawer",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the StorageFurniture visible in this image so that a robot can pull out its drawer. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_b79ee19cc605140a",
+      "category": "Keyboard",
+      "part": "key",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Keyboard visible in this image so that a robot can press its keys. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_b7dfec9ddcdf6210",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_b819103d6933da36",
+      "category": "Clock",
+      "part": "hand",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Clock visible in this image so that a robot can turn its hands. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_b8676463cd3f5dbe",
+      "category": "Camera",
+      "part": "lens",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can turn its lens ring. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_bd55ece1044ab937",
+      "category": "Phone",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Phone visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_bef1d1b7146ead5d",
+      "category": "Oven",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Oven visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_bfc02e93790bddb8",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_c533c5cf9e9558b5",
+      "category": "CoffeeMachine",
+      "part": "handle",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the CoffeeMachine visible in this image so that a robot can turn its handle. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_c61fbb3b55f656be",
+      "category": "Printer",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Printer visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_c6d29ba9e0714789",
+      "category": "WashingMachine",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the WashingMachine visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_d1a9733014ce4e89",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_d8ae9d468540bf23",
+      "category": "Box",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_dbcf1866b9c54b9c",
+      "category": "Laptop",
+      "part": "screen",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Laptop visible in this image so that a robot can fold open its screen. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_dbfd3450deea8b7a",
+      "category": "Bottle",
+      "part": "cap",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Bottle visible in this image so that a robot can unscrew its cap. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_dcaf07749bc94f41",
+      "category": "Kettle",
+      "part": "lid",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Kettle visible in this image so that a robot can lift off its lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_e63c4f1cf135149a",
+      "category": "Printer",
+      "part": "tray",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Printer visible in this image so that a robot can fold down its tray. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_f0066ab0c5db60cc",
+      "category": "Cart",
+      "part": "wheel",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Cart visible in this image so that a robot can roll it on its wheels. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_f29697bc4f499883",
+      "category": "Camera",
+      "part": "button",
+      "motion": "translation",
+      "instruction": "Construct an interactive simulation asset for the Camera visible in this image so that a robot can press its button. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_fa4d75b0728a87cc",
+      "category": "Box",
+      "part": "lid",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Box visible in this image so that a robot can open its hinged lid. Preserve its mechanism and natural support conditions."
+    },
+    {
+      "input_id": "openimages_ff047e78ba9b3ecd",
+      "category": "Door",
+      "part": "door",
+      "motion": "rotation",
+      "instruction": "Construct an interactive simulation asset for the Door visible in this image so that a robot can open its door. Preserve its mechanism and natural support conditions."
+    }
+  ]
+}

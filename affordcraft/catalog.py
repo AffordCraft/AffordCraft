@@ -213,15 +213,74 @@ class CatalogIndex:
         preferred = (
             []
             if category is None
-            else [
-                i
-                for i in ranked
-                if str(self.entries[self.ids[i]].get("category", "")).casefold() == str(category).casefold()
-            ]
+            else [i for i in ranked if str(self.label(self.ids[i])).casefold() == str(category).casefold()]
         )
         # Noisy catalog labels are a prior, not semantic ground truth: reserve 40%
         # of the fixed budget for category-blind visual alternatives.
         selected = preferred[:12]
         chosen = set(selected)
         selected += [i for i in ranked if i not in chosen][: 20 - len(selected)]
-        return [dict(self.entries[self.ids[i]], retrieval_score=float(scores[i])) for i in selected[:limit]]
+        return [self.annotated(i, float(scores[i])) for i in selected[:limit]]
+
+    # ---- selection study: shuffled labels and removed mechanisms ----
+    def label(self, cid):
+        """Catalog label used for the category preference; a label_noise condition may override it."""
+        return getattr(self, "label_override", {}).get(cid, self.entries[cid].get("category", ""))
+
+    def annotated(self, i, score):
+        cid = self.ids[i]
+        e = dict(self.entries[cid], retrieval_score=score)
+        override = getattr(self, "label_override", {})
+        if cid in override:
+            e["category_original"] = e.get("category")
+            e["category"] = override[cid]
+        return e
+
+    def apply_label_noise(self, level, seed=20260916, neighbours=3):
+        """Relabel a nested fraction of entries with a visually confusable category.
+
+        Entry k is relabelled when sha256(f"{seed}:{k}") read as a fraction is below `level`, so the 10% set lies
+        inside the 20% set and that inside the 30% set. Its new label is one of the `neighbours` categories whose
+        mean normalized feature is closest to the mean feature of its own category (chosen by the next hash byte).
+        Only retrieval and the labels shown to the selector change; scoring uses `category_original`."""
+        import hashlib
+
+        feats = np.asarray(self.features, dtype=np.float32)
+        rows = {k: i for i, k in enumerate(self.ids)}
+        members = {}
+        for k in self.ids:
+            members.setdefault(str(self.entries[k].get("category", "")), []).append(rows[k])
+        cats = sorted(members)
+        cent = np.stack([feats[members[c]].mean(0) for c in cats])
+        cent /= np.linalg.norm(cent, axis=1, keepdims=True)
+        sim = cent @ cent.T
+        near = {c: [cats[b] for b in np.argsort(-sim[a]) if b != a][:neighbours] for a, c in enumerate(cats)}
+        override = {}
+        for k in self.ids:
+            h = hashlib.sha256(f"{seed}:{k}".encode()).digest()
+            if int.from_bytes(h[:8], "big") / 2**64 < level:
+                options = near[str(self.entries[k].get("category", ""))]
+                override[k] = options[h[8] % len(options)]
+        self.label_override = override
+        self.label_noise = {
+            "level": level,
+            "seed": seed,
+            "neighbours": neighbours,
+            "relabelled": len(override),
+            "indexed_entries": len(self.ids),
+        }
+        return self.label_noise
+
+    def ids_without_category_mechanism(self, category):
+        """All indexed ids except entries whose catalog label is `category` and that move (revolute or prismatic)."""
+        c = str(category).casefold()
+        keep, removed = set(), 0
+        for k in self.ids:
+            e = self.entries[k]
+            if str(e.get("category", "")).casefold() == c and {"revolute", "prismatic"} & set(
+                e.get("motion_types") or []
+            ):
+                removed += 1
+            else:
+                keep.add(k)
+        return keep, removed

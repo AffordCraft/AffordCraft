@@ -49,7 +49,7 @@ another encoder or catalog.
 ## Checks
 
 ```bash
-python -m unittest discover -s tests          # CPU tests of the method (104 tests; needs numpy, scipy, trimesh, CoACD)
+python -m unittest discover -s tests          # CPU tests of the method (140 tests; needs numpy, scipy, trimesh, CoACD)
 $AFFORDCRAFT_RUNTIME_PYTHON scripts/coacd_health.py --output /tmp/coacd_health.json
 ```
 

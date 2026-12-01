@@ -1,0 +1,30 @@
+{
+ "visual_index": {
+  "wall_seconds": 266.2,
+  "used_index_offline_wall_seconds": 1190.1779193729162,
+  "rebuilt_offline_wall_seconds": 260.1603262820281,
+  "eligible_entries": 11351,
+  "raw_entries": 11372
+ },
+ "geometry_calibration": {
+  "note": "items of the library pre-build re-built on an idle machine; original = the same items in the pre-build",
+  "wall_seconds": 3719.9,
+  "processes": 8,
+  "threads_per_process": 6,
+  "items_ok": 82,
+  "clean_process_seconds": 6686.0,
+  "items_with_original_seconds": 79,
+  "original_process_seconds_same_items": 9547.1,
+  "median_clean_over_original": 0.619,
+  "sum_ratio_clean_over_original": 0.652
+ },
+ "geometry_prewarm": {
+  "items": 18236,
+  "process_hours": 635.2,
+  "threads_per_process": 6
+ },
+ "warm_cache": {
+  "levels": 80835,
+  "build_hours_sum": 389.2
+ }
+}

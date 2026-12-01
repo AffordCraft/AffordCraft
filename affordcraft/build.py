@@ -62,6 +62,18 @@ DECOMPOSITION_CASCADE = (
 AUDIT_TOLERANCE = 0.02
 MIN_LEVEL_SECONDS = 8.0
 LEGACY_KEY_SALT = b"coacd-0.05-32-seed20260916-surface-clean"
+# Configuration of the main comparison (ConstructionPolicy.cache_timed_out_levels): a level that times out is
+# cached as a timeout record with its cap and elapsed seconds. A later request for that level at the same or a
+# shorter cap returns the same timeout at once and charges the wait it replaces to the construction budget
+# (VIRTUAL_SECONDS moves the budget clock); there is no real wait. Off by default, which is the behaviour of the
+# module study, the selection study and the policy studies; scripts/materialize_asset.py switches it on.
+CACHE_TIMED_OUT_LEVELS = False
+NEGATIVE_CACHE_VERSION = "timeout-record-v1"
+VIRTUAL_SECONDS = [0.0]
+
+
+def budget_clock():
+    return time.perf_counter() + VIRTUAL_SECONDS[0]
 
 
 def parser(project):
@@ -427,6 +439,41 @@ def load_level(cache, key, level):
     return parts, {**data, "from_cache": True}
 
 
+def load_timeout(cache, key, level):
+    r = Path(cache) / key / f"level_{level}.timeout.json"
+    return json.loads(r.read_text()) if r.exists() else None
+
+
+def publish_timeout(cache, key, level, limit, seconds):
+    """Keeps the longest cap the level is known to exceed; atomic replace."""
+    old = load_timeout(cache, key, level)
+    if old is not None and old["limit_seconds"] >= limit:
+        return
+    path = Path(cache) / key
+    path.mkdir(parents=True, exist_ok=True)
+    tmp = path / f"level_{level}.timeout.json.tmp-{os.getpid()}-{time.time_ns()}"
+    tmp.write_text(
+        json.dumps(
+            {
+                "level": level,
+                "limit_seconds": limit,
+                "elapsed_seconds": seconds,
+                "cache_key": key,
+                "cascade": CASCADE_VERSION,
+                "record": NEGATIVE_CACHE_VERSION,
+                "source": "online_timeout",
+            },
+            indent=2,
+        )
+    )
+    os.replace(tmp, path / f"level_{level}.timeout.json")
+
+
+def log_negative(cache, event):
+    with open(Path(cache) / "negative_cache_events.jsonl", "a") as f:
+        f.write(json.dumps({**event, "pid": os.getpid(), "unix": time.time()}) + "\n")
+
+
 class Piece:
     """One supplied collision element: cleaned source, cache key and best audited hulls so far."""
 
@@ -469,6 +516,61 @@ class Piece:
         cached = load_level(cache, self.key, level["level"])
         if cached is not None:
             parts, record = cached
+        elif CACHE_TIMED_OUT_LEVELS:
+            cap = cap_fn()
+            negative = load_timeout(cache, self.key, level["level"])
+            if negative is not None and negative["limit_seconds"] >= cap:
+                # Known to exceed this cap: the same timeout as run_level, without the wait; the wait is charged
+                # to the budget.
+                charge = max(0.0, cap + negative["elapsed_seconds"] - negative["limit_seconds"])
+                VIRTUAL_SECONDS[0] += charge
+                parts = []
+                record = {
+                    "level": level["level"],
+                    "seconds": charge,
+                    "valid": False,
+                    "hull_count": None,
+                    "snapped_hulls": 0,
+                    "pass": False,
+                    "reason": "decomposition_level_timeout",
+                    "timeout": True,
+                    "negative_cache": True,
+                }
+                log_negative(
+                    cache,
+                    {
+                        "event": "hit",
+                        "cache_key": self.key,
+                        "level": level["level"],
+                        "cap": cap,
+                        "charged_seconds": charge,
+                        "record_limit_seconds": negative["limit_seconds"],
+                    },
+                )
+            else:
+                parts, record = run_level(self.source, self.components, level, cap)
+                if not record.get("timeout"):
+                    # Audited outcomes are stable and published as without the switch.
+                    names = [f"hull_{i:03}.ply" for i in range(len(parts))]
+                    publish_cache_dir(
+                        cache,
+                        f"{self.key}/level_{level['level']}",
+                        [(n, (lambda p, h=h: h.export(p))) for n, h in zip(names, parts)],
+                        {**record, "hulls": names, "cache_key": self.key, "cascade": CASCADE_VERSION},
+                        "result.json",
+                    )
+                else:
+                    publish_timeout(cache, self.key, level["level"], cap, record["seconds"])
+                    log_negative(
+                        cache,
+                        {
+                            "event": "timeout_recorded",
+                            "cache_key": self.key,
+                            "level": level["level"],
+                            "cap": cap,
+                            "elapsed_seconds": record["seconds"],
+                        },
+                    )
         else:
             parts, record = run_level(self.source, self.components, level, cap_fn())
             if not record.get("timeout"):
@@ -513,7 +615,9 @@ def decompose_link(link_collision, piece_meshes, cache, deadline=None):
     link_source = clean_source(link_collision)
 
     def remaining():
-        return None if deadline is None else deadline - time.perf_counter()
+        if deadline is None:
+            return None
+        return deadline - (budget_clock() if CACHE_TIMED_OUT_LEVELS else time.perf_counter())
 
     def cap_for(level):
         r = remaining()
@@ -638,7 +742,10 @@ def construct_asset(project, candidate, grounding, task_metadata, out, cache, re
     out = Path(out)
     out.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
-    deadline = None if budget_seconds is None else started + float(budget_seconds)
+    if budget_seconds is None:
+        deadline = None
+    else:
+        deadline = (budget_clock() if CACHE_TIMED_OUT_LEVELS else started) + float(budget_seconds)
     h, parser_ref = parser(project)
     support = SupportContract.from_task_metadata(task_metadata)
     refs = []

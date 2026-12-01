@@ -1,0 +1,29 @@
+{
+ "pick": {
+  "body_max_width": 0.065,
+  "body_margin": 0.02,
+  "body_max_depth": 0.04,
+  "rim_margin": 0.04,
+  "rim_depth": 0.02,
+  "lift": 0.05,
+  "approach_height": 0.05,
+  "speed_m_s": 0.02,
+  "max_open": 0.085
+ },
+ "task": {
+  "door_deg": 60.0,
+  "drawer_m": 0.15,
+  "door_speed_deg_s": 4.0,
+  "drawer_speed_m_s": 0.02,
+  "hold_s": 2.0,
+  "retreat_m": 0.08
+ },
+ "safety": {
+  "max_force_n": 25.0,
+  "max_tracking_m": 0.04,
+  "rate_hz": 50
+ },
+ "success": {
+  "open_fraction": 0.8
+ }
+}

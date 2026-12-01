@@ -1,0 +1,11 @@
+{
+ "scaled": {
+  "what": "uniform scale of the delivered asset: every length multiplied by k; directions and angles unchanged",
+  "k": "measured_max_m / estimated_max_m",
+  "measured_max_m": "the largest of the object's measured outer dimensions (measured_source)",
+  "estimated_max_m": "the largest number of AffordCraft's size estimate (grounding.size_m); the delivered asset's largest extent (vertex_extent) equals it; checked at generation: |max(vertex_extent) - estimated_max_m| <= 0.001 m, else stop",
+  "k_check": "k is recomputed at generation as measured_max_m / max(vertex_extent) of the asset data and must equal the k listed in the scale file within 5e-4, else stop",
+  "implementation": "asset_to_motion.py --scaled: asset_only_scale of the asset data multiplied by k, then the same code as for ours (joint choice, object frame, grasp rule, numbers in grasp_rule.json unchanged); a joint without a recorded range keeps the fixed 0.30 m default as for ours",
+  "not_used": "per-axis scaling; volume or geometric-mean matching; the object's other measured numbers (they stay for gt)"
+ }
+}

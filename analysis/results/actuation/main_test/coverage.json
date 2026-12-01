@@ -1,0 +1,49 @@
+{
+ "methods": {
+  "affordcraft": {
+   "articulated_passes": 1132,
+   "condition": "final",
+   "inputs": 2000
+  },
+  "articulate_anything": {
+   "articulated_passes": 70,
+   "condition": "adapted",
+   "track": "subset200",
+   "missing": 0,
+   "missing_ids": [],
+   "missing_reasons": []
+  },
+  "gpt6_agent": {
+   "articulated_passes": 54,
+   "condition": "native",
+   "track": "subset200",
+   "missing": 0,
+   "missing_ids": [],
+   "missing_reasons": []
+  },
+  "pact": {
+   "articulated_passes": 320,
+   "condition": "native_upright",
+   "track": "full2000",
+   "missing": 0,
+   "missing_ids": [],
+   "missing_reasons": []
+  },
+  "physx_anything": {
+   "articulated_passes": 327,
+   "condition": "native",
+   "track": "full2000",
+   "missing": 0,
+   "missing_ids": [],
+   "missing_reasons": []
+  },
+  "physx_omni": {
+   "articulated_passes": 327,
+   "condition": "native",
+   "track": "full2000",
+   "missing": 0,
+   "missing_ids": [],
+   "missing_reasons": []
+  }
+ }
+}

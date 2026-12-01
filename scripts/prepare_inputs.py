@@ -12,6 +12,8 @@ format of the frozen experiment definitions:
     cluttered  50 COCO images (model inputs) and their 237 reference objects     -> model_inputs.json, evaluation_only.json
     baselines  the two input files of the external-method wrappers (baselines/)   -> input_manifest_2000.jsonl,
                                                                                     subset_200_inputs.json
+    part       the 118 part-specified inputs of the selection study, instruction  -> part_specified_118.json
+               as listed; --list reworded for the reworded part phrases           -> part_reworded_118.json
 
 Examples:
     python scripts/prepare_inputs.py single --open-images /datasets/openimages_v7 --output runs/inputs/single_inputs.json
@@ -21,6 +23,10 @@ Examples:
     python scripts/prepare_inputs.py baselines --single runs/inputs/single_inputs.json
         --subset runs/inputs/subset_200.json --project-root $AFFORDCRAFT_PROJECT_ROOT --output $AFFORDCRAFT_RUNS/inputs
         (one command, wrapped here)
+    python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list specified
+        --output runs/inputs/part_specified_118.json
+    python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list reworded
+        --output runs/inputs/part_reworded_118.json
 
 `--open-images` must hold the images as <split>/<image id>.jpg (split = train or validation), as written by the official
 Open Images downloader. An image whose bytes differ from the recorded hash is refused unless --allow-hash-mismatch is
@@ -188,6 +194,30 @@ def baselines(args):
     write_new(out / "subset_200_inputs.json", subset_manifest)
 
 
+def part(args):
+    """The listed inputs' rows of the subset manifest with the listed instruction; the category-only instruction of
+    the row is kept as instruction_original."""
+    subset_manifest = json.loads(Path(args.subset).read_text(encoding="utf-8"))
+    name = {"specified": "part_specified_118.json", "reworded": "part_reworded_118.json"}[args.list]
+    by_id = {r["input_id"]: r for r in subset_manifest["inputs"]}
+    rows = []
+    for x in load(name)["inputs"]:
+        r = by_id[x["input_id"]]
+        if r["target_noun"] != x["category"]:
+            raise SystemExit(f"category differs for {x['input_id']}")
+        rows.append({**r, "instruction": x["instruction"], "instruction_original": r["instruction"]})
+    write_new(
+        args.output,
+        {
+            "inputs": rows,
+            "n": len(rows),
+            "source_sha256": sha(args.subset),
+            "instruction_table_sha256": sha(DATA / name),
+            "no_reference_boxes_or_masks": True,
+        },
+    )
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="command", required=True)
@@ -208,6 +238,10 @@ def main():
     p.add_argument("--subset", required=True, help="manifest written by the 'subset' command")
     p.add_argument("--project-root", required=True, help="root against which the wrappers resolve image paths")
     p.add_argument("--output", required=True, help="output folder (the wrappers read $AFFORDCRAFT_RUNS/inputs)")
+    p = sub.add_parser("part")
+    p.add_argument("--subset", required=True, help="manifest written by the 'subset' command")
+    p.add_argument("--list", choices=("specified", "reworded"), required=True)
+    p.add_argument("--output", required=True)
     args = ap.parse_args()
     commands = {
         "single": single,
@@ -215,6 +249,7 @@ def main():
         "category": category,
         "cluttered": cluttered,
         "baselines": baselines,
+        "part": part,
     }
     commands[args.command](args)
 

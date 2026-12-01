@@ -101,8 +101,8 @@ Outputs: `masks/<source_id>/` (adapter: `adapter.json`, `<id>_processed.png`, `<
 | original file | published path | sha256 of the original |
 |---|---|---|
 | `pact053_lane_runner.py` (renamed) | `lane_runner.py` | `b063e92891de3ee9424146966a19fdf4e021e57c3b9b277e99edc75a5c6f3655` |
-| `pact070_lane_runner.py` (remaining-1800 run copy; differs only in RUN_ID and docstring) | `lane_runner.py` | `6a8df50c14b38201b2432d5f67542c6f0a73a6affd5e7ceb791d69b2f08181f9` |
-| `a100_pact070_prepare.py` (excerpt: the input-list part) | `make_remaining_1800_list.py` | `047653143c1bb142f80f5871bc4876e8034659341def9c5dfa7e2d1a7dbb1e97` |
+| `pact070_lane_runner.py` (remaining-1800 run copy; differs only in the run-name constant and docstring) | `lane_runner.py` | `6a8df50c14b38201b2432d5f67542c6f0a73a6affd5e7ceb791d69b2f08181f9` |
+| preparation script of the remaining-1800 run (excerpt: the input-list part) | `make_remaining_1800_list.py` | `047653143c1bb142f80f5871bc4876e8034659341def9c5dfa7e2d1a7dbb1e97` |
 | `pact053_mask_adapter.py` (renamed) | `mask_adapter.py` | `b5fcef76ab5b7f8d359f1bb1162702d7767f76c6d595b439e6f42d2f087bca8d` |
 | `flash_attn/__init__.py` (import shim of the run environment) | `flash_attn_shim/flash_attn/__init__.py` (unchanged) | `7b5df227e60e2676aef97d2a0139cf1792f933f9dcacf3215e749c7c27ea1f6c` |
 | `pact070_mask_adapter.py` (remaining-1800 run copy; differs only in ADAPTER_ID) | `mask_adapter.py` | `0a301268638106971dce20211ce0f2befe87a6e69dd21fa6732bc6cc5dcaf096` |

@@ -4,7 +4,7 @@ import sys, unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from affordcraft.contracts import ConstructionPolicy, VARIANTS
+from affordcraft.contracts import ConstructionPolicy, SELECTION_CHECK_VARIANTS, VARIANTS
 from affordcraft.search import BudgetedConstruction
 
 
@@ -54,7 +54,16 @@ class Backend:
 class VariantPolicy(unittest.TestCase):
     def test_all_registered_variants_construct(self):
         for v in VARIANTS:
-            ConstructionPolicy(variant=v, repairs_per_candidate=0 if v == "without_repair" else 1)
+            ConstructionPolicy(
+                variant=v,
+                repairs_per_candidate=0 if v == "without_repair" else 1,
+                selection_checks=v in SELECTION_CHECK_VARIANTS,
+            )
+
+    def test_selection_study_variants_need_selection_checks(self):
+        for v in SELECTION_CHECK_VARIANTS:
+            with self.assertRaises(ValueError):
+                ConstructionPolicy(variant=v)
 
     def test_unknown_variant_rejected(self):
         with self.assertRaises(ValueError):
@@ -147,12 +156,29 @@ class BackendVariants(unittest.TestCase):
         b.variant = "without_scale_adaptation"
         b.task_metadata = {}
         b.project = Path("/nonexistent")
+        b.cache_timed_out_levels = False
         seen = {}
         b._materialize = lambda req: seen.update(req) or {"exported": False}
         b.build({"input_id": "x"}, {"size_m": [1, 1, 1], "size_confidence": 0.9}, {"candidate_id": "c", "source": {}})
         self.assertIsNone(seen["grounding"]["size_m"])
         self.assertEqual(seen["grounding"]["size_confidence"], 0.0)
         self.assertEqual(seen["variant"], "without_scale_adaptation")
+
+    def test_cache_timed_out_levels_reaches_the_build_request_only_when_on(self):
+        from affordcraft.backend import RuntimeBackend
+
+        for on in (False, True):
+            b = object.__new__(RuntimeBackend)
+            b.variant = "full"
+            b.task_metadata = {}
+            b.project = Path("/nonexistent")
+            b.cache_timed_out_levels = on
+            seen = {}
+            b._materialize = lambda req: seen.update(req) or {"exported": False}
+            b.build({"input_id": "x"}, {}, {"candidate_id": "c", "source": {}})
+            self.assertEqual("cache_timed_out_levels" in seen, on)
+            if on:
+                self.assertIs(seen["cache_timed_out_levels"], True)
 
     def test_without_installation_evidence_never_consults_dataset_metadata(self):
         from affordcraft.backend import RuntimeBackend
@@ -166,6 +192,7 @@ class BackendVariants(unittest.TestCase):
             b.task_metadata = {}
             b.project = Path("/nonexistent")
             b.requests = {}
+            b.cache_timed_out_levels = False
             b._materialize = lambda req: seen.update(req) or {"exported": False}
             with patch.object(B, "source_installation_evidence", return_value=None) as ev, patch.object(
                 B, "parser", return_value=(None, {})

@@ -27,6 +27,9 @@ def main():
         # One-factor variant: only level 0 of the cascade is available. Cache keys,
         # cleaning, snapping and audits are unchanged, so level-0 entries are shared with the full method.
         build_module.DECOMPOSITION_CASCADE = build_module.DECOMPOSITION_CASCADE[:1]
+    if request.get("cache_timed_out_levels"):
+        # Configuration of the main comparison: timed-out decomposition levels are cached as timeout records.
+        build_module.CACHE_TIMED_OUT_LEVELS = True
     try:
         result = construct_asset(
             request["project"],

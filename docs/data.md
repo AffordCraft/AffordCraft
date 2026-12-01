@@ -12,6 +12,10 @@ bytes differ from the recorded hash.
 | `subset_200.json` | the registered 200-input subset (seed 20260916; at least one input per source category, the rest in proportion to category size; drawn from the inputs alone, never from outcomes), in registered order. Used by the one-factor study and shared by all external methods |
 | `cluttered_scenes_50.json` | the 50 cluttered COCO images (COCO image id, image sha256, instruction); the model sees only the whole image and the instruction |
 | `cluttered_reference_objects.json` | the 237 annotated instances (category, normalized box) used only to score the cluttered-image experiment: same-category, one-to-one matching at IoU >= 0.5 (`scripts/evaluate_scenes.py`) |
+| `part_specified_118.json` | selection study: the 118 inputs of the subset that an automatic annotation marked as having a movable part, with the part-specified instruction (template, phrase per part and motion, and per input: id, category, part, motion, instruction) |
+| `part_reworded_118.json` | the same 118 inputs with each part phrase reworded so that no word of the task-verification word lists (`affordcraft/mechanism.py`) occurs in it |
+| `structure_objects_565.json` | structure comparison: the 565 library objects with a door, drawer or lid, their structure signature and main part, and the selection rule |
+| `structure_rewordings.json` | structure comparison with the part reworded: three rewordings per main-part key and the instruction of every object |
 
 Every single-object instruction has the form "Construct an interactive simulation asset for the `<category>` visible in
 this image. Preserve its mechanism and natural support conditions." No method receives a reference box or mask.
@@ -25,6 +29,14 @@ python scripts/prepare_inputs.py cluttered --coco /datasets/coco/val2017 /datase
 
 `category_548.json` holds every Window, Door and StorageFurniture input (263 + 145 + 140), the second track of the
 one-factor study.
+
+The two lists of the selection study are runnable manifests built from the subset manifest (`part` command); each row
+keeps the category-only instruction as `instruction_original`:
+
+```bash
+python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list specified --output runs/inputs/part_specified_118.json
+python scripts/prepare_inputs.py part --subset runs/inputs/subset_200.json --list reworded --output runs/inputs/part_reworded_118.json
+```
 
 The external-method wrappers (`baselines/`) read the same inputs in two other files; write them with
 

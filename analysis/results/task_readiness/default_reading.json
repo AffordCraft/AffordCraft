@@ -1,0 +1,217 @@
+{
+ "categories": {
+  "Bottle": {
+   "options": []
+  },
+  "Box": {
+   "options": [
+    {
+     "part": "lid",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Camera": {
+   "options": []
+  },
+  "Cart": {
+   "options": [
+    {
+     "part": "wheel",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Chair": {
+   "options": []
+  },
+  "Clock": {
+   "options": []
+  },
+  "CoffeeMachine": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    },
+    {
+     "part": "lid",
+     "motion": "revolute"
+    },
+    {
+     "part": "handle",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Dishwasher": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Display": {
+   "options": []
+  },
+  "Door": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Kettle": {
+   "options": [
+    {
+     "part": "lid",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Keyboard": {
+   "options": [
+    {
+     "part": "button",
+     "motion": "prismatic"
+    }
+   ]
+  },
+  "Knife": {
+   "options": []
+  },
+  "Lamp": {
+   "options": []
+  },
+  "Laptop": {
+   "options": [
+    {
+     "part": "screen",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Microwave": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Mouse": {
+   "options": []
+  },
+  "Oven": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Pen": {
+   "options": []
+  },
+  "Phone": {
+   "options": []
+  },
+  "Printer": {
+   "options": [
+    {
+     "part": "lid",
+     "motion": "revolute"
+    },
+    {
+     "part": "tray",
+     "motion": "prismatic"
+    }
+   ]
+  },
+  "Refrigerator": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Remote": {
+   "options": [
+    {
+     "part": "button",
+     "motion": "prismatic"
+    }
+   ]
+  },
+  "Scissors": {
+   "options": [
+    {
+     "part": "blade",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "StorageFurniture": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    },
+    {
+     "part": "drawer",
+     "motion": "prismatic"
+    }
+   ]
+  },
+  "Suitcase": {
+   "options": [
+    {
+     "part": "handle",
+     "motion": "prismatic"
+    }
+   ]
+  },
+  "Table": {
+   "options": []
+  },
+  "Toilet": {
+   "options": [
+    {
+     "part": "lid",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "TrashCan": {
+   "options": [
+    {
+     "part": "lid",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "WashingMachine": {
+   "options": [
+    {
+     "part": "door",
+     "motion": "revolute"
+    }
+   ]
+  },
+  "Window": {
+   "options": [
+    {
+     "part": "sash",
+     "motion": "revolute"
+    },
+    {
+     "part": "sash",
+     "motion": "prismatic"
+    }
+   ]
+  }
+ }
+}

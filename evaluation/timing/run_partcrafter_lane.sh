@@ -1,10 +1,12 @@
 #!/bin/bash
-# Clean-GPU timing: one PartCrafter lane on one exclusive RTX 5090 (the wrapper code of the registered subset run copied
-# to <run root>/partcrafter/code; the environment of the registered lane script without any API endpoint or key:
-# run_partcrafter_lane_replay.py replays the part count and the call time the registered run recorded, see
-# setup_timing_run.py partcrafter-replay), receipt; lane.wall.json. usage: run_partcrafter_lane.sh <lane> <gpu>
-# environment: TIMING_ROOT, PARTCRAFTER_PYTHON
+# Clean-GPU timing (32-input run and 200-input timing run): one PartCrafter lane on one exclusive RTX 5090 (the wrapper
+# code of the registered subset run copied to <run root>/partcrafter/code; the environment of the registered lane script
+# without any API endpoint or key: run_partcrafter_lane_replay.py replays the part count and the call time the registered
+# run recorded, see setup_timing_run.py partcrafter-replay), the wrapper's lane record; lane.wall.json.
+# usage: run_partcrafter_lane.sh <lane> <gpu>
+# environment: TIMING_ROOT, PARTCRAFTER_PYTHON, TIMING_GPU_RULE (timing_common.sh)
 set -u
+source "$(dirname "$0")/timing_common.sh"
 LANE=$1; GPU=$2
 RT=${TIMING_ROOT:-${AFFORDCRAFT_RUNS:-runs}/clean_timing}
 REV=$RT/partcrafter; L=$REV/lane-$LANE; TAG=clean$(hostname | tr -cd 'a-z0-9' | tail -c 6)g$GPU
@@ -16,10 +18,13 @@ mkdir -p $L/tmp; export TMPDIR=$L/tmp; cd $L
 exec >> $L/lane.log 2>&1
 { [ -s $REV/configuration.json ] && [ -s $REV/replay_table.json ] && [ -s $L/input_manifest.jsonl ]; } || { echo "configuration, replay table or lane manifest missing: refused"; exit 2; }
 exec 9>$L/.lanelock; flock -n 9 || { echo "$(date -Is) lane $LANE is running elsewhere on this machine: nothing to do"; exit 0; }
-n=$(grep -c . $L/input_manifest.jsonl); d=$(ls $L/cases/*/result.json 2>/dev/null | wc -l)
-[ "$d" -ge "$n" ] && { echo "$(date -Is) lane $LANE already complete ($d/$n): nothing to do"; exit 0; }
-USED=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i $GPU | tr -d ' ')
-{ [ -n "$USED" ] && [ "$USED" -lt 1024 ]; } || { echo "$(date -Is) gpu $GPU in use (${USED} MiB): refused, clean timing needs an exclusive GPU"; exit 3; }
+if [ "${TIMING_GPU_RULE:-memory}" = allocation ]; then
+  timing_done $L/lane.wall.json && { echo "$(date -Is) lane $LANE already has a wall record: nothing to do"; exit 0; }
+else
+  n=$(grep -c . $L/input_manifest.jsonl); d=$(ls $L/cases/*/result.json 2>/dev/null | wc -l)
+  [ "$d" -ge "$n" ] && { echo "$(date -Is) lane $LANE already complete ($d/$n): nothing to do"; exit 0; }
+fi
+timing_gpu_check $GPU || exit $?
 echo "$(date -Is) host=$(hostname) gpu=$GPU lane=$LANE tag=$TAG start (VLM answers replayed)"
 T0=$(date +%s.%N); rc=1
 for attempt in 1 2 3; do

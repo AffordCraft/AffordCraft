@@ -335,7 +335,7 @@ def summarize(ids, stage1, stage2, gates, label, device, e2e_note):
         # v2.9: when the first-precedence verdict is stale, the first non-stale verdict of the other gate run
         # (or stage) stands, unblocked before blocked; only when none exists is the case pending (the gate recomputes).
         def _stale(v):
-            # v2.9b: the sha rule is dropped. Every gate machine generates its own native_manifest.json for a case, and
+            # v2.9b: the sha rule is dropped. Every gate worker generates its own native_manifest.json for a case, and
             # the collected copy is whichever synced last, so a sha comparison says nothing about the
             # verdict (it flagged 194 of 200 subset verdicts as stale). What matters: a verdict that saw no asset while
             # the chosen geometry record (precedence in collect_omni) carries an emitted export.

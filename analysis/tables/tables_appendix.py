@@ -7,13 +7,14 @@
   tables/vla_failure_modes.tex per scene: outcome classes of the 100 held-out round-2 episodes from
                                scenes/fig7_export/failure_modes_round2.json (the classes the appendix text totals)
   tables/vla_hparams.tex       the action-head training configuration from scenes/round2/configuration.json
-  tables/subset200.tex         per category: inputs and passes of the 2,000-input campaign and of the registered 200-input subset
-                               (campaign/subset200_from_formal013.json, evidence_v2 by_category)
-  tables/campaign_timing.tex   recorded wall-clock of the 2,000-input campaign per phase, per phase group and end to end
-                               (evidence_v2 main_campaign.exp1.timing_seconds)
+  tables/subset200.tex         per category: inputs and passes of the run of Table 1 on all 2,000 inputs and on the
+                               registered 200-input subset (campaign_cached_timeouts/per_input.jsonl)
+  tables/campaign_timing.tex   recorded wall-clock of the run of Table 1 per phase, per phase group and end to end
+                               (phase timings of campaign_cached_timeouts/per_input.jsonl)
 Files are written with CRLF line endings like the other generated tables."""
 
-import json, math
+import json, math, statistics
+from collections import Counter, defaultdict
 from pathlib import Path
 import argparse
 
@@ -336,7 +337,7 @@ L = [
     r"\setlength{\tabcolsep}{4pt}",
     r"\renewcommand{\arraystretch}{1.08}",
     r"\caption{\textbf{Action-head configuration of the scene study.}",
-    "Values of the registered round-2 training run. The backbone is never",
+    r"Values of the training run evaluated in Section~\ref{sec:vla-demo}. The backbone is never",
     "finetuned; the untrained condition uses the same head at initialization.}",
     r"\label{tab:vla-hparams}",
     r"\begin{tabularx}{\linewidth}{@{}l Z@{}}",
@@ -348,16 +349,19 @@ for k, v in H:
     L.append(f"{k} & {v} \\\\")
 L += [r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
 write("vla_hparams.tex", L)
+# ---------------------------------------------------------------- the run of Table 1
+# One complete run of the method on all 2,000 inputs in the configuration of Table 1 (timed-out decompositions cached);
+# campaign_cached_timeouts/per_input.jsonl holds its terminal record per input.
+T1 = [json.loads(x) for x in open(IN / "campaign_cached_timeouts/per_input.jsonl", encoding="utf-8") if x.strip()]
+assert len(T1) == 2000 and len({r["input_id"] for r in T1}) == 2000
+assert sum(r["physical_pass"] for r in T1) == 1713 and sum(r["subset_200"] for r in T1) == 200
 # ---------------------------------------------------------------- 200-input subset composition
-S = load(IN / "campaign/subset200_from_formal013.json")
-E = load(IN / "campaign/evidence_v2_20260920-181120.json")["main_campaign"]["exp1"]["by_category"]
-assert (
-    S["subset_n"] == 200
-    and S["subset_physical_pass"] == 167
-    and sum(S["subset_inputs_by_category"].values()) == 200
-    and sum(S["subset_pass_by_category"].values()) == 167
-)
-cats = sorted(E, key=lambda k: (-E[k]["n"], k))
+N_ALL = Counter(r["category"] for r in T1)
+P_ALL = Counter(r["category"] for r in T1 if r["physical_pass"])
+N_SUB = Counter(r["category"] for r in T1 if r["subset_200"])
+P_SUB = Counter(r["category"] for r in T1 if r["subset_200"] and r["physical_pass"])
+assert sum(P_SUB.values()) == 168
+cats = sorted(N_ALL, key=lambda k: (-N_ALL[k], k))
 NAME = {
     "StorageFurniture": "Storage",
     "Refrigerator": "Fridge",
@@ -371,24 +375,20 @@ left, right = cats[:half], cats[half:]
 
 def row(k):
     if k is None:
-        return " & & & & "
-    return f"{NAME.get(k,k)} & {E[k]['n']} & {E[k]['physical_pass']} & {S['subset_inputs_by_category'].get(k,0)} & {S['subset_pass_by_category'].get(k,0)}"
+        return " &  &  &  & "
+    return f"{NAME.get(k,k)} & {N_ALL[k]} & {P_ALL[k]} & {N_SUB[k]} & {P_SUB[k]}"
 
 
 L = [
-    GEN
-    + " from campaign/subset200_from_formal013.json and campaign/evidence_v2_20260920-181120.json. Edit the generator, not the cells.",
+    GEN + " from campaign_cached_timeouts/per_input.jsonl (the run of Table 1). Edit the generator, not the cells.",
     r"\begin{table}[t]",
     r"\centering",
     r"\footnotesize",
     r"\setlength{\tabcolsep}{3pt}",
     r"\renewcommand{\arraystretch}{1.05}",
     r"\caption{\textbf{Composition of the 200-input subset.}",
-    "Per category: inputs and physical passes of the full 2,000-input campaign",
-    "and of the registered 200-input subset shared with the external methods",
-    "(seed 20260916, at least one input per category, the rest in proportion",
-    "to category size). The subset passes are a recount of the campaign",
-    "records on those inputs, not a new run.}",
+    r"Per category: inputs and physical passes of \method\ in Table~\ref{tab:main}, on all 2,000 inputs",
+    "and on the registered 200-input subset shared with the external methods.}",
     r"\label{tab:subset}",
     r"\begin{tabularx}{\linewidth}{@{}X r r r r @{\hspace{10pt}} X r r r r@{}}",
     r"\toprule",
@@ -400,73 +400,40 @@ L = [
 for i in range(half):
     L.append(row(left[i]) + " & " + row(right[i] if i < len(right) else None) + r" \\")
 L.append(r"\midrule")
-L.append(f"Total & 2,000 & 1,703 & 200 & 167 & & & & & \\\\")
+L.append(f"Total & 2,000 & {sum(P_ALL.values()):,} & 200 & {sum(P_SUB.values())} & & & & & \\\\")
 L += [r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
 write("subset200.tex", L)
 print("appendix tables written:", len(G), "assets;", tot)
-# ---------------------------------------------------------------- recorded campaign timing (exp1, verified final results)
-B = chr(92)
-RE = B * 2
-EV = load(IN / "campaign/evidence_v2_20260920-181120.json")["main_campaign"]
-X1 = EV["exp1"]
-T = X1["timing_seconds"]
-RS = EV["resources"]
-CN = EV["construction"]
-RC = load(IN / "campaign/timing_from_formal013.json")
-S2 = load(IN / "campaign/subset200_from_formal013.json")
-P9 = load(IN / "campaign/timing_p90_from_formal013.json")
-assert (
-    P9["per_case_sha256"] == RC["per_case_sha256"]
-    and P9["e2e"]["n"] == 2000
-    and abs(P9["e2e"]["p95_linear_interpolation"] - RC["e2e"]["p95_linear_interpolation"]) < 1e-6
-)
-assert RC["per_case_sha256"] == S2["per_case_sha256"] and RC["inputs"] == 2000 and RC["e2e"]["n"] == 2000
-assert (
-    X1["denominator"] == 2000
-    and X1["completed_cases"] == 2000
-    and X1["verified_final_results"] is True
-    and X1["physical_pass"] == 1703
-)
-assert "concurrent workers per GPU" in T["note"] and "pre-warmed geometry cache" in T["note"], T["note"]
-for k, v in RC["phases"].items():
-    assert abs(v["median"] - T["per_phase_median"][k]) < 1e-6 and abs(v["mean"] - T["per_phase_mean"][k]) < 1e-6, k
-for k, v in RC["groups"].items():
-    assert (
-        abs(v["median"] - T["per_case_group_median"][k]) < 1e-6 and abs(v["mean"] - T["per_case_group_mean"][k]) < 1e-6
-    ), k
-assert (
-    abs(RC["e2e"]["median"] - T["e2e_median"]) < 1e-6
-    and abs(RC["e2e"]["mean"] - T["e2e_mean"]) < 1e-6
-    and abs(RC["e2e"]["p95_linear_interpolation"] - T["e2e_p95"]) < 1e-6
-)
-assert (
-    abs(T["e2e_median"] - 85.0) < 0.01 and abs(T["e2e_mean"] - 602.39) < 0.01 and abs(T["e2e_p95"] - 2873.46) < 0.01
-), (T["e2e_median"], T["e2e_mean"], T["e2e_p95"])
-assert (
-    round(T["per_case_group_median"]["perception"], 1),
-    round(T["per_case_group_median"]["adaptation"], 1),
-    round(T["per_case_group_median"]["validation"], 1),
-) == (31.6, 67.3, 6.5)
-assert (CN["candidates"], CN["batch_size"], CN["materialization_timeout_seconds"]) == (20, 5, 600) and round(
-    T["considered_candidates_mean"], 1
-) == 2.9
-assert sum(X1["attempt_status_counts"].values()) == 5874 == RC["attempts"] and round(5874 / 2000, 3) == round(
-    T["considered_candidates_mean"], 3
-)
-assert (
-    RC["attempts_with_a_repair"] == X1["repairs_attempted"] == 179
-    and RC["repair_calls"] == RC["phases"]["repair"]["n"] == 3138
-)
-assert (RC["groups"]["perception"]["n"], RC["groups"]["adaptation"]["n"], RC["groups"]["validation"]["n"]) == (
-    2000,
-    1767,
-    1712,
-)
-assert (
-    round(RS["peak_gpu_memory_mib_per_worker_tree_median"] / 1024, 1),
-    round(RS["peak_gpu_memory_mib_per_worker_tree_max"] / 1024, 1),
-) == (29.0, 32.3)
-assert round(RS["model_load_seconds_median"], 1) == 16.2 and round(RS["offline_index_wall_seconds"]) == 1190
+# ---------------------------------------------------------------- recorded timing of the run of Table 1
+PHASE_GROUP = {
+    "grounding": "perception",
+    "retrieval": "perception",
+    "multimodal_ranking": "perception",
+    "asset_construction": "adaptation",
+    "repair": "adaptation",
+    "construction_physics": "validation",
+    "final_physics": "validation",
+}
+PHASES, GROUPS = defaultdict(list), defaultdict(list)
+for r in T1:
+    per_group = defaultdict(float)
+    for name, seconds in r["phase_timings"]:
+        PHASES[name].append(seconds)
+        per_group[PHASE_GROUP[name]] += seconds
+    for k, v in per_group.items():  # an input counts in a group when it reached one of its phases
+        GROUPS[k].append(v)
+E2E = sorted(r["total_wall_seconds"] for r in T1)
+
+
+def quantile_linear(xs, q):
+    i = (len(xs) - 1) * q
+    lo, hi = math.floor(i), math.ceil(i)
+    return xs[lo] + (xs[hi] - xs[lo]) * (i - lo)
+
+
+P90 = quantile_linear(E2E, 0.90)
+assert (round(statistics.median(E2E), 2), round(statistics.mean(E2E), 2), round(P90)) == (50.30, 180.69, 526)
+assert (len(GROUPS["perception"]), len(GROUPS["adaptation"]), len(GROUPS["validation"])) == (2000, 1767, 1722)
 PH = [
     ("grounding", "Grounding", "perception"),
     ("retrieval", "Retrieval", "perception"),
@@ -476,9 +443,8 @@ PH = [
     ("construction_physics", "Construction physics", "validation"),
     ("final_physics", "Final physics", "validation"),
 ]
-assert set(k for k, _, _ in PH) == set(T["per_phase_median"]) == set(T["per_phase_mean"]) == set(RC["phases"])
+assert set(k for k, _, _ in PH) == set(PHASES)
 GR = [("perception", "Perception"), ("adaptation", "Adaptation"), ("validation", "Validation")]
-assert set(k for k, _ in GR) == set(T["per_case_group_median"]) == set(RC["groups"])
 
 
 def sec(v):
@@ -491,47 +457,35 @@ def num(n):
 
 L = [
     GEN
-    + " from campaign/evidence_v2_20260920-181120.json (main_campaign.exp1.timing_seconds) and campaign/timing_from_formal013.json (execution counts; same verified per-case file). Edit the generator, not the cells.",
-    B + "begin{table}[t]",
-    B + "centering",
-    B + "footnotesize",
-    B + "setlength{" + B + "tabcolsep}{3pt}",
-    B + "renewcommand{" + B + "arraystretch}{1.05}",
-    B + "caption{" + B + "textbf{Recorded timing of the formal campaign.}",
-    "Wall-clock seconds over the 2,000 single-object inputs, from the verified",
-    "per-input records of a throughput run (concurrent workers per GPU,",
-    "pre-computed geometry cache), so not exclusive-device latencies. Phase",
-    "rows: median and mean over the $n$ recorded executions of the phase;",
-    "repair runs at most once per attempt, after a failed export or a failed",
-    f"construction check, and returned a repaired asset in {RC['attempts_with_a_repair']} attempts. Group",
+    + " from campaign_cached_timeouts/per_input.jsonl (phase timings of the run of Table 1). Edit the generator, not the cells.",
+    r"\begin{table}[t]",
+    r"\centering",
+    r"\footnotesize",
+    r"\setlength{\tabcolsep}{3pt}",
+    r"\renewcommand{\arraystretch}{1.05}",
+    r"\caption{\textbf{Recorded timing of the run of Table~\ref{tab:main}.}",
+    "Wall-clock seconds over the 2,000 single-object inputs, from the",
+    "per-input records of that run (one job per RTX 5090, pre-computed geometry cache). Phase",
+    "rows: median and mean over the $n$ recorded executions of the phase. Group",
     "rows: per input, over the $n$ inputs that reached the group. End to end:",
     "per input; the P90 is",
-    f"{P9['e2e']['p90_linear_interpolation']:,.0f} s.}}",
-    B + "label{tab:campaign-timing}",
-    B + "begin{tabularx}{" + B + "linewidth}{@{}X l r r r@{}}",
-    B + "toprule",
-    "Stage & Group & $n$ & Median (s) & Mean (s) " + RE,
-    B + "midrule",
+    f"{P90:,.0f}~s.}}",
+    r"\label{tab:campaign-timing}",
+    r"\begin{tabularx}{\linewidth}{@{}X l r r r@{}}",
+    r"\toprule",
+    r"Stage & Group & $n$ & Median (s) & Mean (s) \\",
+    r"\midrule",
 ]
 for k, lab, g in PH:
-    L.append(
-        f"{lab} & {g} & {num(RC['phases'][k]['n'])} & {sec(T['per_phase_median'][k])} & {sec(T['per_phase_mean'][k])} "
-        + RE
-    )
-L.append(B + "midrule")
+    v = PHASES[k]
+    L.append(f"{lab} & {g} & {num(len(v))} & {sec(statistics.median(v))} & {sec(statistics.mean(v))} \\\\")
+L.append(r"\midrule")
 for k, lab in GR:
-    L.append(
-        f"{lab}, per input & & {num(RC['groups'][k]['n'])} & {sec(T['per_case_group_median'][k])} & {sec(T['per_case_group_mean'][k])} "
-        + RE
-    )
-L.append(f"End to end, per input & & {num(RC['e2e']['n'])} & {sec(T['e2e_median'])} & {sec(T['e2e_mean'])} " + RE)
-L += [B + "bottomrule", B + "end{tabularx}", B + "end{table}"]
-write("campaign_timing.tex", L)
-print(
-    "campaign timing written; e2e p95",
-    round(T["e2e_p95"], 1),
-    "repair calls",
-    RC["repair_calls"],
-    "repaired",
-    RC["attempts_with_a_repair"],
+    v = GROUPS[k]
+    L.append(f"{lab}, per input &  & {num(len(v))} & {sec(statistics.median(v))} & {sec(statistics.mean(v))} \\\\")
+L.append(
+    f"End to end, per input &  & {num(len(E2E))} & {sec(statistics.median(E2E))} & {sec(statistics.mean(E2E))} \\\\"
 )
+L += [r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
+write("campaign_timing.tex", L)
+print("recorded timing written; e2e median", round(statistics.median(E2E), 2), "P90", round(P90, 1))
