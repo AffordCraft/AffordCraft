@@ -37,6 +37,7 @@
 
 ## 📰 News
 
+- **2026-12-02** — The updated paper is on arXiv as version 2: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
 - **2026-12-01** — Added the code, records and data of the updated paper: task readiness of every method (human annotation with its items, images and labels, and an actuation test), the evaluation of the external methods with their native up axis, the selection study, the policy studies on unseen assets, held-out objects and stronger learners, and the conversion used in the real-robot experiments.
 - **2026-10-05** — The paper is on arXiv: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
 - **2026-09-29** — Released the code, the evaluation harness, the external baselines and the analysis scripts; the [project page](https://affordcraft.github.io/) is online.
